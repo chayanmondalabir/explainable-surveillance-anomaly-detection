@@ -80,7 +80,7 @@ The script checks that every score equals scene part + object part + bias, that 
 Hardware used: a free Kaggle notebook (NVIDIA Tesla T4) for feature extraction and timings, a MacBook Air M4 for the laptop timings, and CPU for all classifier-side analyses. The full order of steps, inputs, outputs and approximate run times are in [docs/REPRODUCING.md](docs/REPRODUCING.md). In short:
 
 ```bash
-git clone https://github.com/<GITHUB-USER>/explainable-surveillance-anomaly-detection
+git clone https://github.com/chayanmondalabir/explainable-surveillance-anomaly-detection
 cd explainable-surveillance-anomaly-detection
 pip install -r requirements.txt
 
