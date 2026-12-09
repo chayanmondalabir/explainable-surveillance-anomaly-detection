@@ -6,7 +6,7 @@ This repository releases **identifiers, labels, groups, splits and trim boundari
 
 | Data | Link |
 |---|---|
-| UCF-Crime subset (340 clips, 1.4 GB) | `github.com/chayanmondalabir/explainable-surveillance-anomaly-detection/releases/download/v1.0.0/UCF-340.zip` (GitHub Release asset) |
+| UCF-Crime subset (340 clips, 1.4 GB) | `https://github.com/chayanmondalabir/explainable-surveillance-anomaly-detection/releases/download/v1.0.0/UCF-340.zip` (GitHub Release asset) |
 | ShanghaiTech Campus, test split | https://www.kaggle.com/datasets/nikanvasei/shanghaitech-campus-dataset-test |
 | Original UCF-Crime | project page of Sultani et al. |
 
