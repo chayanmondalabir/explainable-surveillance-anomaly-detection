@@ -1,0 +1,90 @@
+=== shanghaitech | edit = none | 199 clips ===
+/usr/local/lib/python3.13/dist-packages/deep_sort_realtime/embedder/embedder_pytorch.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+  shanghaitech/none: 5/10 clips | 7.7 min elapsed | about 8 min left
+  shanghaitech/none: 10/10 clips | 14.4 min elapsed | about 0 min left
+Saved /kaggle/working/step7a/shanghaitech_e2e_none.npz: 10/10 clips, 14.4 min
+
+=== shanghaitech | edit = bars | 199 clips ===
+  shanghaitech/bars: 5/199 clips | 3.2 min elapsed | about 126 min left
+  shanghaitech/bars: 10/199 clips | 7.0 min elapsed | about 133 min left
+  shanghaitech/bars: 15/199 clips | 15.5 min elapsed | about 191 min left
+  shanghaitech/bars: 20/199 clips | 20.2 min elapsed | about 181 min left
+  shanghaitech/bars: 25/199 clips | 30.5 min elapsed | about 212 min left
+  shanghaitech/bars: 30/199 clips | 42.1 min elapsed | about 237 min left
+  shanghaitech/bars: 35/199 clips | 54.4 min elapsed | about 255 min left
+  shanghaitech/bars: 40/199 clips | 66.3 min elapsed | about 264 min left
+  shanghaitech/bars: 45/199 clips | 76.8 min elapsed | about 263 min left
+  shanghaitech/bars: 50/199 clips | 88.5 min elapsed | about 264 min left
+  shanghaitech/bars: 55/199 clips | 98.9 min elapsed | about 259 min left
+  shanghaitech/bars: 60/199 clips | 109.9 min elapsed | about 255 min left
+  shanghaitech/bars: 65/199 clips | 115.4 min elapsed | about 238 min left
+  shanghaitech/bars: 70/199 clips | 120.9 min elapsed | about 223 min left
+  shanghaitech/bars: 75/199 clips | 129.5 min elapsed | about 214 min left
+  shanghaitech/bars: 80/199 clips | 141.9 min elapsed | about 211 min left
+  shanghaitech/bars: 85/199 clips | 148.8 min elapsed | about 200 min left
+  shanghaitech/bars: 90/199 clips | 158.6 min elapsed | about 192 min left
+  shanghaitech/bars: 95/199 clips | 172.1 min elapsed | about 188 min left
+  shanghaitech/bars: 100/199 clips | 182.2 min elapsed | about 180 min left
+  shanghaitech/bars: 105/199 clips | 194.0 min elapsed | about 174 min left
+  shanghaitech/bars: 110/199 clips | 204.3 min elapsed | about 165 min left
+  shanghaitech/bars: 115/199 clips | 217.5 min elapsed | about 159 min left
+  shanghaitech/bars: 120/199 clips | 231.8 min elapsed | about 153 min left
+  shanghaitech/bars: 125/199 clips | 237.9 min elapsed | about 141 min left
+  shanghaitech/bars: 130/199 clips | 245.5 min elapsed | about 130 min left
+  shanghaitech/bars: 135/199 clips | 256.5 min elapsed | about 122 min left
+  shanghaitech/bars: 140/199 clips | 263.4 min elapsed | about 111 min left
+  shanghaitech/bars: 145/199 clips | 274.0 min elapsed | about 102 min left
+  shanghaitech/bars: 150/199 clips | 282.7 min elapsed | about 92 min left
+  shanghaitech/bars: 155/199 clips | 292.8 min elapsed | about 83 min left
+  shanghaitech/bars: 160/199 clips | 306.8 min elapsed | about 75 min left
+  shanghaitech/bars: 165/199 clips | 318.4 min elapsed | about 66 min left
+  shanghaitech/bars: 170/199 clips | 330.1 min elapsed | about 56 min left
+  shanghaitech/bars: 175/199 clips | 340.6 min elapsed | about 47 min left
+  shanghaitech/bars: 180/199 clips | 358.5 min elapsed | about 38 min left
+  shanghaitech/bars: 185/199 clips | 366.7 min elapsed | about 28 min left
+  shanghaitech/bars: 190/199 clips | 379.6 min elapsed | about 18 min left
+  shanghaitech/bars: 195/199 clips | 387.1 min elapsed | about 8 min left
+Saved /kaggle/working/step7a/shanghaitech_e2e_bars.npz: 199/199 clips, 391.4 min
+
+=== shanghaitech | edit = timestamp | 199 clips ===
+  shanghaitech/timestamp: 5/199 clips | 2.7 min elapsed | about 105 min left
+  shanghaitech/timestamp: 10/199 clips | 6.3 min elapsed | about 119 min left
+  shanghaitech/timestamp: 15/199 clips | 9.6 min elapsed | about 117 min left
+  shanghaitech/timestamp: 20/199 clips | 11.6 min elapsed | about 104 min left
+  shanghaitech/timestamp: 25/199 clips | 15.2 min elapsed | about 106 min left
+  shanghaitech/timestamp: 30/199 clips | 19.5 min elapsed | about 110 min left
+  shanghaitech/timestamp: 35/199 clips | 24.6 min elapsed | about 115 min left
+  shanghaitech/timestamp: 40/199 clips | 29.6 min elapsed | about 118 min left
+  shanghaitech/timestamp: 45/199 clips | 35.0 min elapsed | about 120 min left
+  shanghaitech/timestamp: 50/199 clips | 40.4 min elapsed | about 121 min left
+  shanghaitech/timestamp: 55/199 clips | 45.2 min elapsed | about 118 min left
+  shanghaitech/timestamp: 60/199 clips | 52.3 min elapsed | about 121 min left
+  shanghaitech/timestamp: 65/199 clips | 56.0 min elapsed | about 115 min left
+  shanghaitech/timestamp: 70/199 clips | 57.3 min elapsed | about 106 min left
+  shanghaitech/timestamp: 75/199 clips | 61.2 min elapsed | about 101 min left
+  shanghaitech/timestamp: 80/199 clips | 66.4 min elapsed | about 99 min left
+  shanghaitech/timestamp: 85/199 clips | 68.4 min elapsed | about 92 min left
+  shanghaitech/timestamp: 90/199 clips | 71.8 min elapsed | about 87 min left
+  shanghaitech/timestamp: 95/199 clips | 77.9 min elapsed | about 85 min left
+  shanghaitech/timestamp: 100/199 clips | 82.9 min elapsed | about 82 min left
+  shanghaitech/timestamp: 105/199 clips | 88.5 min elapsed | about 79 min left
+  shanghaitech/timestamp: 110/199 clips | 93.1 min elapsed | about 75 min left
+  shanghaitech/timestamp: 115/199 clips | 102.0 min elapsed | about 75 min left
+  shanghaitech/timestamp: 120/199 clips | 110.1 min elapsed | about 72 min left
+  shanghaitech/timestamp: 125/199 clips | 111.7 min elapsed | about 66 min left
+  shanghaitech/timestamp: 130/199 clips | 113.4 min elapsed | about 60 min left
+  shanghaitech/timestamp: 135/199 clips | 117.2 min elapsed | about 56 min left
+  shanghaitech/timestamp: 140/199 clips | 120.2 min elapsed | about 51 min left
+  shanghaitech/timestamp: 145/199 clips | 125.4 min elapsed | about 47 min left
+  shanghaitech/timestamp: 150/199 clips | 129.4 min elapsed | about 42 min left
+  shanghaitech/timestamp: 155/199 clips | 135.9 min elapsed | about 39 min left
+  shanghaitech/timestamp: 160/199 clips | 143.5 min elapsed | about 35 min left
+  shanghaitech/timestamp: 165/199 clips | 147.5 min elapsed | about 30 min left
+  shanghaitech/timestamp: 170/199 clips | 152.3 min elapsed | about 26 min left
+  shanghaitech/timestamp: 175/199 clips | 158.1 min elapsed | about 22 min left
+  shanghaitech/timestamp: 180/199 clips | 169.5 min elapsed | about 18 min left
+  shanghaitech/timestamp: 185/199 clips | 172.2 min elapsed | about 13 min left
+  shanghaitech/timestamp: 190/199 clips | 177.0 min elapsed | about 8 min left
+  shanghaitech/timestamp: 195/199 clips | 180.1 min elapsed | about 4 min left
+Saved /kaggle/working/step7a/shanghaitech_e2e_timestamp.npz: 199/199 clips, 181.1 min

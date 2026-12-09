@@ -1,0 +1,48 @@
+shanghaitech_step2b.npz: <kaggle-input>/all-backbones/backbones/clip/shanghaitech_step2b.npz
+  ucf_crime_step2b.npz: <kaggle-input>/all-backbones/backbones/clip/ucf_crime_step2b.npz
+  shanghaitech_perturbed.npz: <kaggle-input>/3d-b-shortcut/step3d_clip_shortcut/shanghaitech_perturbed.npz
+  ucf_crime_perturbed.npz: <kaggle-input>/3d-b-shortcut/step3d_clip_shortcut/ucf_crime_perturbed.npz
+  ucf_crime_step2b.npz: <kaggle-input>/step-2b/step2b_features/ucf_crime_step2b.npz
+  shanghaitech_e2e_bars.npz: <kaggle-input>/step7a-e2e-edit-extract/step7a/shanghaitech_e2e_bars.npz
+  shanghaitech_e2e_timestamp.npz: <kaggle-input>/step7a-e2e-edit-extract/step7a/shanghaitech_e2e_timestamp.npz
+  shanghaitech_e2e_strip.npz: NOT FOUND
+  ucf_crime_e2e_bars.npz: NOT FOUND
+  ucf_crime_e2e_timestamp.npz: NOT FOUND
+  ucf_crime_e2e_strip.npz: NOT FOUND
+  [ShanghaiTech (leave-one-scene-out)/bars] e2e scene feature vs Step 3d-b feature: mean rel. diff 0.0000 (should be ~0) | crop feature changed vs clean: mean rel. diff 0.073, clips with no crop: clean 0, edited 0; mean crops 37.9
+  [ShanghaiTech (leave-one-scene-out)/timestamp] e2e scene feature vs Step 3d-b feature: mean rel. diff 0.0000 (should be ~0) | crop feature changed vs clean: mean rel. diff 0.060, clips with no crop: clean 0, edited 0; mean crops 36.9
+
+===== ShanghaiTech (leave-one-scene-out): 13 groups, 199 clips =====
+
+-- edit 'bars' --
+  bars      AUC: edited minus clean (e2e)      scene R0                   0.8444 | scene R0 clean             0.9359 | A-B  -0.0915 [-0.1653, +0.0247]
+  bars      share changed: e2e minus feature-level scene R0 e2e              33.6683 | scene R0 feature          33.6683 | A-B  +0.0000 [+0.0000, +0.0000]
+      scene R0: share of predictions changed: feature-level 33.7%, end-to-end 33.7%;  AUC clean 0.9359, feature 0.8444, e2e 0.8444
+  bars      AUC: edited minus clean (e2e)      both R0                    0.9293 | both R0 clean              0.9603 | A-B  -0.0309 [-0.0635, +0.0036]
+  bars      share changed: e2e minus feature-level both R0 e2e                9.0452 | both R0 feature            9.5477 | A-B  -0.5025 [-2.1277, +1.9358]
+      both R0: share of predictions changed: feature-level 9.5%, end-to-end 9.0%;  AUC clean 0.9603, feature 0.9406, e2e 0.9293
+  bars      AUC: edited minus clean (e2e)      final R1                   0.9336 | final R1 clean             0.9600 | A-B  -0.0264 [-0.0555, +0.0006]
+  bars      share changed: e2e minus feature-level final R1 e2e               7.5377 | final R1 feature           5.0251 | A-B  +2.5126 [+0.5461, +5.0847]
+      final R1: share of predictions changed: feature-level 5.0%, end-to-end 7.5%;  AUC clean 0.9600, feature 0.9452, e2e 0.9336
+  bars      AUC under e2e edit: scene+crops vs scene both R0                    0.9293 | scene R0                   0.8444 | A-B  +0.0849 [+0.0010, +0.1319]
+  bars      share changed (e2e): scene+crops vs scene both R0                    9.0452 | scene R0                  33.6683 | A-B -24.6231 [-38.6043, -4.8951]
+  bars      AUC under e2e edit: final vs both R0 final R1                   0.9336 | both R0                    0.9293 | A-B  +0.0043 [-0.0179, +0.0317]
+  bars      share changed (e2e): final vs both R0 final R1                   7.5377 | both R0                    9.0452 | A-B  -1.5075 [-3.8962, +2.0839]
+
+-- edit 'timestamp' --
+  timestamp AUC: edited minus clean (e2e)      scene R0                   0.9059 | scene R0 clean             0.9359 | A-B  -0.0301 [-0.0727, +0.0589]
+  timestamp share changed: e2e minus feature-level scene R0 e2e              19.5980 | scene R0 feature          19.5980 | A-B  +0.0000 [+0.0000, +0.0000]
+      scene R0: share of predictions changed: feature-level 19.6%, end-to-end 19.6%;  AUC clean 0.9359, feature 0.9059, e2e 0.9059
+  timestamp AUC: edited minus clean (e2e)      both R0                    0.9598 | both R0 clean              0.9603 | A-B  -0.0004 [-0.0295, +0.0254]
+  timestamp share changed: e2e minus feature-level both R0 e2e                8.0402 | both R0 feature            9.0452 | A-B  -1.0050 [-3.4683, +0.0000]
+      both R0: share of predictions changed: feature-level 9.0%, end-to-end 8.0%;  AUC clean 0.9603, feature 0.9622, e2e 0.9598
+  timestamp AUC: edited minus clean (e2e)      final R1                   0.9509 | final R1 clean             0.9600 | A-B  -0.0091 [-0.0306, +0.0047]
+  timestamp share changed: e2e minus feature-level final R1 e2e               4.0201 | final R1 feature           2.5126 | A-B  +1.5075 [-0.6214, +5.7906]
+      final R1: share of predictions changed: feature-level 2.5%, end-to-end 4.0%;  AUC clean 0.9600, feature 0.9553, e2e 0.9509
+  timestamp AUC under e2e edit: scene+crops vs scene both R0                    0.9598 | scene R0                   0.9059 | A-B  +0.0540 [-0.0302, +0.0929]
+  timestamp share changed (e2e): scene+crops vs scene both R0                    8.0402 | scene R0                  19.5980 | A-B -11.5578 [-21.2135, -1.7225]
+  timestamp AUC under e2e edit: final vs both R0 final R1                   0.9509 | both R0                    0.9598 | A-B  -0.0089 [-0.0400, +0.0225]
+  timestamp share changed (e2e): final vs both R0 final R1                   4.0201 | both R0                    8.0402 | A-B  -4.0201 [-8.9385, +0.6999]
+UCF-Crime files (Step 3c, 3d-b, 2b, 7a bars + timestamp + strip) not all found, skipped
+
+Saved /kaggle/working/step7b

@@ -1,0 +1,105 @@
+{
+ "checks": {
+  "shanghaitech": {
+   "outer_split_rebuilt_equals_stored": true,
+   "max_abs_diff_recomputed_vs_stored_score": 3.552713678800501e-15,
+   "inner_copies_stay_together": true,
+   "deletion_clips_with_>=2_crops": 199,
+   "refit_all_equal_stored": true
+  },
+  "ucf_crime": {
+   "outer_split_rebuilt_equals_stored": true,
+   "max_abs_diff_recomputed_vs_stored_score": 3.552713678800501e-15,
+   "inner_copies_stay_together": true,
+   "deletion_clips_with_>=2_crops": 318,
+   "n_groups": 333,
+   "n_multi_clip_groups": 7,
+   "refit_all_equal_stored": true
+  }
+ },
+ "files": {
+  "clips_shanghaitech.csv": {
+   "bytes": 9560,
+   "sha256": "7eb49e45ef92387d1d584a86d69686cdddd2f000ca584f98d150b665141aec38",
+   "rows": 199
+  },
+  "clips_ucf_crime.csv": {
+   "bytes": 23796,
+   "sha256": "6719eeb3c31eb450122ea0238230617b12ebbee35f492279ee8c9b0823dc26f3",
+   "rows": 340
+  },
+  "deletion_trajectories_shanghaitech.csv": {
+   "bytes": 160541,
+   "sha256": "0727ef99895e8da999514feab8fcfefbff1b27062b2a08e68741604f4add1176",
+   "rows": 3980
+  },
+  "deletion_trajectories_ucf_crime.csv": {
+   "bytes": 357814,
+   "sha256": "aeedfac93a83924f3ed66478c2ff2a84d89fc09c2cf546baf5bf32f93d8faffd",
+   "rows": 6360
+  },
+  "inner_selection_shanghaitech.csv": {
+   "bytes": 186,
+   "sha256": "bf7951677c87c9e4728804266a142e9ab6cc213c5054ee26444b0390f668d033",
+   "rows": 13
+  },
+  "inner_selection_ucf_crime.csv": {
+   "bytes": 98,
+   "sha256": "bde2ba4ce2a65c6bedbff7c9e3ff1695e8292e69d406bcf36413769d449b1220",
+   "rows": 5
+  },
+  "near_duplicate_groups_ucf_crime.csv": {
+   "bytes": 11064,
+   "sha256": "9c86eec0ebdae79dc89f34164624a5a1b640e9b4ba4f970e72c2ff5fe8a89640",
+   "rows": 333
+  },
+  "near_duplicate_pairs_ucf_crime.csv": {
+   "bytes": 414,
+   "sha256": "2ac22cd67bceb1583685947865d28191ba9f9eba89a260c5b3705f9a3ca7a4e4",
+   "rows": 7
+  },
+  "oof_scores_shanghaitech.csv": {
+   "bytes": 13065,
+   "sha256": "ef56f7c1161ceb1600cfb910937dbf9694ec92a7b89b470ca5e88c8f05c1697f",
+   "rows": 199
+  },
+  "oof_scores_ucf_crime.csv": {
+   "bytes": 27708,
+   "sha256": "5f312eb13d5241e99be8d590e79835cf23dcf303db01f6d20e66a2b938db8fb6",
+   "rows": 340
+  },
+  "shanghaitech_scene_counts.csv": {
+   "bytes": 157,
+   "sha256": "a1a8df876fd24c42aeae4397ea01a97ed88122d64b88f8225929a86b5e2ede88",
+   "rows": 13
+  },
+  "splits_inner_shanghaitech.csv": {
+   "bytes": 27409,
+   "sha256": "29314b0c69dc7aa2c711f6fb41d7d8656fdf3f4035fc6793555dd23c6d2bc1fa",
+   "rows": 2388
+  },
+  "splits_inner_ucf_crime.csv": {
+   "bytes": 36243,
+   "sha256": "da7909af8bdb6138aac00c803ed9bf3bb492cd09d66da00bc1a13777d3edab5d",
+   "rows": 1360
+  },
+  "splits_outer_shanghaitech.csv": {
+   "bytes": 39790,
+   "sha256": "6f2ba4298d6f06948b2754ba5b1a021b907d6a2c907b6ac44eb4d1a85819d92c",
+   "rows": 2587
+  },
+  "splits_outer_ucf_crime.csv": {
+   "bytes": 51745,
+   "sha256": "be65f68d206d0cef5d9df3db3cdfde4d394c34d3ad800a915777e4757e3cca96",
+   "rows": 1700
+  },
+  "models/model_coefficients_shanghaitech.npz": {
+   "bytes": 868262,
+   "sha256": "14245018cec556a09754e5206967bdbac6f09736671349a1572fd0b55e6b7d71"
+  },
+  "models/model_coefficients_ucf_crime.npz": {
+   "bytes": 339125,
+   "sha256": "8718a7f4d45ea63e7abfcee7a8bab0d5b2ab8ede903fb20341c8118c25b8f1bc"
+  }
+ }
+}

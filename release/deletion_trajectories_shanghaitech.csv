@@ -1,0 +1,3981 @@
+clip,label,alert,ordering,deleted_fraction,confidence_drop
+01_001,0,0,attribution (ours),0.1,2.7260154
+01_001,0,0,attribution (ours),0.2,3.2038022
+01_001,0,0,attribution (ours),0.3,3.3915915
+01_001,0,0,attribution (ours),0.5,4.4292902
+01_0015,1,0,attribution (ours),0.1,1.5122255
+01_0015,1,0,attribution (ours),0.2,1.8867069
+01_0015,1,0,attribution (ours),0.3,1.9155572
+01_0015,1,0,attribution (ours),0.5,1.4036638
+01_0025,1,1,attribution (ours),0.1,1.7086663
+01_0025,1,1,attribution (ours),0.2,1.2167643
+01_0025,1,1,attribution (ours),0.3,1.6516132
+01_0025,1,1,attribution (ours),0.5,2.4648392
+01_0027,1,1,attribution (ours),0.1,1.1925837
+01_0027,1,1,attribution (ours),0.2,2.5758888
+01_0027,1,1,attribution (ours),0.3,3.1519681
+01_0027,1,1,attribution (ours),0.5,5.3735926
+01_0028,1,1,attribution (ours),0.1,1.2707122
+01_0028,1,1,attribution (ours),0.2,1.4525537
+01_0028,1,1,attribution (ours),0.3,2.525861
+01_0028,1,1,attribution (ours),0.5,4.5026362
+01_004,0,0,attribution (ours),0.1,1.0178849
+01_004,0,0,attribution (ours),0.2,1.3335703
+01_004,0,0,attribution (ours),0.3,1.6503697
+01_004,0,0,attribution (ours),0.5,1.037065
+01_0051,1,1,attribution (ours),0.1,2.2538758
+01_0051,1,1,attribution (ours),0.2,3.1295311
+01_0051,1,1,attribution (ours),0.3,3.3452043
+01_0051,1,1,attribution (ours),0.5,5.4134954
+01_0052,1,1,attribution (ours),0.1,1.3085485
+01_0052,1,1,attribution (ours),0.2,2.2294718
+01_0052,1,1,attribution (ours),0.3,3.189074
+01_0052,1,1,attribution (ours),0.5,5.4490543
+01_0053,1,1,attribution (ours),0.1,1.2052755
+01_0053,1,1,attribution (ours),0.2,2.2551738
+01_0053,1,1,attribution (ours),0.3,3.0441561
+01_0053,1,1,attribution (ours),0.5,4.3913808
+01_0055,1,1,attribution (ours),0.1,1.553923
+01_0055,1,1,attribution (ours),0.2,2.4278238
+01_0055,1,1,attribution (ours),0.3,3.9104044
+01_0055,1,1,attribution (ours),0.5,5.6772668
+01_0056,1,1,attribution (ours),0.1,2.1430289
+01_0056,1,1,attribution (ours),0.2,2.8359168
+01_0056,1,1,attribution (ours),0.3,4.1469354
+01_0056,1,1,attribution (ours),0.5,4.948564
+01_006,0,0,attribution (ours),0.1,0.95734216
+01_006,0,0,attribution (ours),0.2,1.8106026
+01_006,0,0,attribution (ours),0.3,2.3489395
+01_006,0,0,attribution (ours),0.5,3.736391
+01_0064,1,1,attribution (ours),0.1,1.4607017
+01_0064,1,1,attribution (ours),0.2,2.7794886
+01_0064,1,1,attribution (ours),0.3,3.7980704
+01_0064,1,1,attribution (ours),0.5,5.7494355
+01_008,0,0,attribution (ours),0.1,2.4805016
+01_008,0,0,attribution (ours),0.2,2.8260433
+01_008,0,0,attribution (ours),0.3,3.1269995
+01_008,0,0,attribution (ours),0.5,2.7728323
+01_012,0,0,attribution (ours),0.1,1.4507411
+01_012,0,0,attribution (ours),0.2,2.6641299
+01_012,0,0,attribution (ours),0.3,2.8204916
+01_012,0,0,attribution (ours),0.5,2.6600812
+01_0135,1,0,attribution (ours),0.1,1.4304839
+01_0135,1,0,attribution (ours),0.2,2.5534914
+01_0135,1,0,attribution (ours),0.3,4.383004
+01_0135,1,0,attribution (ours),0.5,4.48332
+01_0136,1,0,attribution (ours),0.1,0.25131241
+01_0136,1,0,attribution (ours),0.2,0.62177688
+01_0136,1,0,attribution (ours),0.3,0.9481197
+01_0136,1,0,attribution (ours),0.5,0.87518965
+01_0139,1,1,attribution (ours),0.1,1.8097796
+01_0139,1,1,attribution (ours),0.2,3.0744237
+01_0139,1,1,attribution (ours),0.3,4.2580558
+01_0139,1,1,attribution (ours),0.5,6.6383227
+01_0141,1,0,attribution (ours),0.1,0.23597283
+01_0141,1,0,attribution (ours),0.2,0.18929033
+01_0141,1,0,attribution (ours),0.3,-1.0369063
+01_0141,1,0,attribution (ours),0.5,-1.5340382
+01_0162,1,0,attribution (ours),0.1,1.5623951
+01_0162,1,0,attribution (ours),0.2,1.6509588
+01_0162,1,0,attribution (ours),0.3,1.7367643
+01_0162,1,0,attribution (ours),0.5,2.2164395
+01_0177,1,0,attribution (ours),0.1,2.4878071
+01_0177,1,0,attribution (ours),0.2,2.8556892
+01_0177,1,0,attribution (ours),0.3,2.8504922
+01_0177,1,0,attribution (ours),0.5,2.6098829
+01_018,0,0,attribution (ours),0.1,0.5542844
+01_018,0,0,attribution (ours),0.2,1.1200606
+01_018,0,0,attribution (ours),0.3,1.1405004
+01_018,0,0,attribution (ours),0.5,1.1357725
+01_021,0,0,attribution (ours),0.1,1.7891141
+01_021,0,0,attribution (ours),0.2,2.0450762
+01_021,0,0,attribution (ours),0.3,2.309014
+01_021,0,0,attribution (ours),0.5,1.8903162
+01_026,0,0,attribution (ours),0.1,0.75526014
+01_026,0,0,attribution (ours),0.2,0.81146805
+01_026,0,0,attribution (ours),0.3,0.78210862
+01_026,0,0,attribution (ours),0.5,-0.080876498
+01_027,0,0,attribution (ours),0.1,2.1456177
+01_027,0,0,attribution (ours),0.2,2.764869
+01_027,0,0,attribution (ours),0.3,4.3242203
+01_027,0,0,attribution (ours),0.5,5.8741029
+01_028,0,0,attribution (ours),0.1,2.8114743
+01_028,0,0,attribution (ours),0.2,3.7533181
+01_028,0,0,attribution (ours),0.3,5.3103328
+01_028,0,0,attribution (ours),0.5,5.6650292
+01_030,0,0,attribution (ours),0.1,1.2506323
+01_030,0,0,attribution (ours),0.2,1.5224731
+01_030,0,0,attribution (ours),0.3,1.5290873
+01_030,0,0,attribution (ours),0.5,1.3148874
+01_032,0,0,attribution (ours),0.1,1.1521462
+01_032,0,0,attribution (ours),0.2,1.4833298
+01_032,0,0,attribution (ours),0.3,1.5218918
+01_032,0,0,attribution (ours),0.5,1.0476195
+01_034,0,0,attribution (ours),0.1,3.1903886
+01_034,0,0,attribution (ours),0.2,3.4946026
+01_034,0,0,attribution (ours),0.3,3.68832
+01_034,0,0,attribution (ours),0.5,3.4201219
+01_038,0,0,attribution (ours),0.1,0.53121898
+01_038,0,0,attribution (ours),0.2,0.74617704
+01_038,0,0,attribution (ours),0.3,0.61014688
+01_038,0,0,attribution (ours),0.5,0.11974612
+01_039,0,0,attribution (ours),0.1,2.2934333
+01_039,0,0,attribution (ours),0.2,2.1216654
+01_039,0,0,attribution (ours),0.3,2.0213699
+01_039,0,0,attribution (ours),0.5,1.9013638
+01_040,0,0,attribution (ours),0.1,2.3041461
+01_040,0,0,attribution (ours),0.2,2.6907114
+01_040,0,0,attribution (ours),0.3,2.9310224
+01_040,0,0,attribution (ours),0.5,2.137186
+01_043,0,0,attribution (ours),0.1,0.97945772
+01_043,0,0,attribution (ours),0.2,1.2785976
+01_043,0,0,attribution (ours),0.3,1.6328398
+01_043,0,0,attribution (ours),0.5,1.6440547
+01_045,0,0,attribution (ours),0.1,0.22049117
+01_045,0,0,attribution (ours),0.2,0.23019783
+01_045,0,0,attribution (ours),0.3,-0.28044321
+01_045,0,0,attribution (ours),0.5,-1.2284691
+01_047,0,0,attribution (ours),0.1,2.2908484
+01_047,0,0,attribution (ours),0.2,2.7978641
+01_047,0,0,attribution (ours),0.3,3.3355607
+01_047,0,0,attribution (ours),0.5,3.0246992
+01_050,0,0,attribution (ours),0.1,1.3078136
+01_050,0,0,attribution (ours),0.2,1.5616271
+01_050,0,0,attribution (ours),0.3,1.5574148
+01_050,0,0,attribution (ours),0.5,0.63278134
+01_052,0,0,attribution (ours),0.1,0.78224594
+01_052,0,0,attribution (ours),0.2,1.1471186
+01_052,0,0,attribution (ours),0.3,1.0013041
+01_052,0,0,attribution (ours),0.5,0.93695926
+01_053,0,0,attribution (ours),0.1,2.3988117
+01_053,0,0,attribution (ours),0.2,2.7627745
+01_053,0,0,attribution (ours),0.3,2.9414862
+01_053,0,0,attribution (ours),0.5,2.4641135
+01_055,0,0,attribution (ours),0.1,1.1553462
+01_055,0,0,attribution (ours),0.2,1.5142206
+01_055,0,0,attribution (ours),0.3,1.7966213
+01_055,0,0,attribution (ours),0.5,1.3067868
+01_056,0,0,attribution (ours),0.1,0.64575969
+01_056,0,0,attribution (ours),0.2,0.94549833
+01_056,0,0,attribution (ours),0.3,1.3506914
+01_056,0,0,attribution (ours),0.5,0.70452967
+01_057,0,0,attribution (ours),0.1,0.60742111
+01_057,0,0,attribution (ours),0.2,0.88924549
+01_057,0,0,attribution (ours),0.3,0.29993147
+01_057,0,0,attribution (ours),0.5,-0.30500585
+01_058,0,0,attribution (ours),0.1,0.84129419
+01_058,0,0,attribution (ours),0.2,0.93631545
+01_058,0,0,attribution (ours),0.3,0.83573217
+01_058,0,0,attribution (ours),0.5,0.11652017
+01_059,0,0,attribution (ours),0.1,0.50018913
+01_059,0,0,attribution (ours),0.2,0.27790729
+01_059,0,0,attribution (ours),0.3,0.028641224
+01_059,0,0,attribution (ours),0.5,-0.54525589
+01_061,0,0,attribution (ours),0.1,1.8184127
+01_061,0,0,attribution (ours),0.2,2.6827789
+01_061,0,0,attribution (ours),0.3,2.7211184
+01_061,0,0,attribution (ours),0.5,2.4363783
+01_064,0,0,attribution (ours),0.1,1.9488307
+01_064,0,0,attribution (ours),0.2,2.3588373
+01_064,0,0,attribution (ours),0.3,2.407587
+01_064,0,0,attribution (ours),0.5,2.116787
+01_065,0,0,attribution (ours),0.1,0.41818452
+01_065,0,0,attribution (ours),0.2,0.64109184
+01_065,0,0,attribution (ours),0.3,0.63077381
+01_065,0,0,attribution (ours),0.5,-0.051049415
+01_071,0,0,attribution (ours),0.1,1.430213
+01_071,0,0,attribution (ours),0.2,2.6119357
+01_071,0,0,attribution (ours),0.3,3.3322989
+01_071,0,0,attribution (ours),0.5,3.4994516
+01_072,0,0,attribution (ours),0.1,0.38996149
+01_072,0,0,attribution (ours),0.2,0.51225263
+01_072,0,0,attribution (ours),0.3,0.16466107
+01_072,0,0,attribution (ours),0.5,-0.090892583
+01_074,0,0,attribution (ours),0.1,1.3943428
+01_074,0,0,attribution (ours),0.2,1.7371163
+01_074,0,0,attribution (ours),0.3,2.0854835
+01_074,0,0,attribution (ours),0.5,0.74512791
+01_075,0,0,attribution (ours),0.1,0.53654399
+01_075,0,0,attribution (ours),0.2,0.66228465
+01_075,0,0,attribution (ours),0.3,0.81002768
+01_075,0,0,attribution (ours),0.5,-0.35255623
+01_076,0,0,attribution (ours),0.1,1.6802581
+01_076,0,0,attribution (ours),0.2,2.2619748
+01_076,0,0,attribution (ours),0.3,2.9584334
+01_076,0,0,attribution (ours),0.5,2.3398189
+01_077,0,0,attribution (ours),0.1,2.9653001
+01_077,0,0,attribution (ours),0.2,3.4597844
+01_077,0,0,attribution (ours),0.3,3.5029132
+01_077,0,0,attribution (ours),0.5,3.4945596
+01_078,0,0,attribution (ours),0.1,1.0048029
+01_078,0,0,attribution (ours),0.2,1.136989
+01_078,0,0,attribution (ours),0.3,1.1767321
+01_078,0,0,attribution (ours),0.5,1.7228558
+01_079,0,0,attribution (ours),0.1,0.63225329
+01_079,0,0,attribution (ours),0.2,0.64212536
+01_079,0,0,attribution (ours),0.3,0.87156081
+01_079,0,0,attribution (ours),0.5,-1.5595719
+01_080,0,0,attribution (ours),0.1,2.0300572
+01_080,0,0,attribution (ours),0.2,2.234362
+01_080,0,0,attribution (ours),0.3,2.1132084
+01_080,0,0,attribution (ours),0.5,0.55159039
+01_081,0,0,attribution (ours),0.1,1.54555
+01_081,0,0,attribution (ours),0.2,1.9881262
+01_081,0,0,attribution (ours),0.3,1.984053
+01_081,0,0,attribution (ours),0.5,1.7233706
+01_082,0,0,attribution (ours),0.1,0.60493839
+01_082,0,0,attribution (ours),0.2,0.93339267
+01_082,0,0,attribution (ours),0.3,0.98132058
+01_082,0,0,attribution (ours),0.5,0.55773644
+02_001,0,0,attribution (ours),0.1,0.29104051
+02_001,0,0,attribution (ours),0.2,0.029217011
+02_001,0,0,attribution (ours),0.3,-0.21080839
+02_001,0,0,attribution (ours),0.5,-5.0238863
+02_003,0,0,attribution (ours),0.1,0.77594622
+02_003,0,0,attribution (ours),0.2,1.4031711
+02_003,0,0,attribution (ours),0.3,1.5713747
+02_003,0,0,attribution (ours),0.5,-0.14030419
+02_007,0,0,attribution (ours),0.1,0.56778235
+02_007,0,0,attribution (ours),0.2,0.052897107
+02_007,0,0,attribution (ours),0.3,-0.26413953
+02_007,0,0,attribution (ours),0.5,-2.362303
+02_008,0,0,attribution (ours),0.1,0.16094853
+02_008,0,0,attribution (ours),0.2,0.1640388
+02_008,0,0,attribution (ours),0.3,-0.1148961
+02_008,0,0,attribution (ours),0.5,-1.7617821
+02_009,0,0,attribution (ours),0.1,0.48974503
+02_009,0,0,attribution (ours),0.2,0.64364909
+02_009,0,0,attribution (ours),0.3,0.75549199
+02_009,0,0,attribution (ours),0.5,-0.36579706
+02_012,0,0,attribution (ours),0.1,0.43791031
+02_012,0,0,attribution (ours),0.2,-0.077996847
+02_012,0,0,attribution (ours),0.3,0.24272751
+02_012,0,0,attribution (ours),0.5,-1.5760292
+02_015,0,0,attribution (ours),0.1,0.44758279
+02_015,0,0,attribution (ours),0.2,0.57937216
+02_015,0,0,attribution (ours),0.3,0.42711008
+02_015,0,0,attribution (ours),0.5,-0.50893026
+02_0161,1,1,attribution (ours),0.1,1.1382978
+02_0161,1,1,attribution (ours),0.2,2.475813
+02_0161,1,1,attribution (ours),0.3,3.6753534
+02_0161,1,1,attribution (ours),0.5,7.1753625
+03_002,0,1,attribution (ours),0.1,4.7158488
+03_002,0,1,attribution (ours),0.2,5.3758088
+03_002,0,1,attribution (ours),0.3,6.0594741
+03_002,0,1,attribution (ours),0.5,7.4584832
+03_0031,1,1,attribution (ours),0.1,2.6128883
+03_0031,1,1,attribution (ours),0.2,4.9038942
+03_0031,1,1,attribution (ours),0.3,4.9729744
+03_0031,1,1,attribution (ours),0.5,5.8911559
+03_0032,1,1,attribution (ours),0.1,2.0423619
+03_0032,1,1,attribution (ours),0.2,3.2086306
+03_0032,1,1,attribution (ours),0.3,1.7243171
+03_0032,1,1,attribution (ours),0.5,3.26027
+03_0033,1,1,attribution (ours),0.1,2.4242773
+03_0033,1,1,attribution (ours),0.2,3.2883849
+03_0033,1,1,attribution (ours),0.3,3.7518426
+03_0033,1,1,attribution (ours),0.5,5.7640732
+03_005,0,0,attribution (ours),0.1,2.1724398
+03_005,0,0,attribution (ours),0.2,2.9405926
+03_005,0,0,attribution (ours),0.3,3.2599119
+03_005,0,0,attribution (ours),0.5,2.8897919
+03_0059,1,1,attribution (ours),0.1,2.4034379
+03_0059,1,1,attribution (ours),0.2,1.732107
+03_0059,1,1,attribution (ours),0.3,3.4554077
+03_0059,1,1,attribution (ours),0.5,3.869275
+04_0004,1,1,attribution (ours),0.1,2.9667191
+04_0004,1,1,attribution (ours),0.2,3.7019736
+04_0004,1,1,attribution (ours),0.3,4.2939641
+04_0004,1,1,attribution (ours),0.5,5.6028564
+04_0011,1,1,attribution (ours),0.1,1.8751127
+04_0011,1,1,attribution (ours),0.2,2.4840264
+04_0011,1,1,attribution (ours),0.3,3.4183377
+04_0011,1,1,attribution (ours),0.5,5.3122946
+04_0012,1,1,attribution (ours),0.1,1.5200594
+04_0012,1,1,attribution (ours),0.2,2.3981061
+04_0012,1,1,attribution (ours),0.3,3.5607195
+04_0012,1,1,attribution (ours),0.5,5.0765201
+04_002,0,0,attribution (ours),0.1,0.62229119
+04_002,0,0,attribution (ours),0.2,0.97035631
+04_002,0,0,attribution (ours),0.3,1.1604863
+04_002,0,0,attribution (ours),0.5,-0.88280453
+04_0046,1,1,attribution (ours),0.1,2.0845266
+04_0046,1,1,attribution (ours),0.2,4.0635848
+04_0046,1,1,attribution (ours),0.3,4.5794428
+04_0046,1,1,attribution (ours),0.5,5.5742312
+04_005,0,0,attribution (ours),0.1,2.0588742
+04_005,0,0,attribution (ours),0.2,2.2334779
+04_005,0,0,attribution (ours),0.3,2.4657009
+04_005,0,0,attribution (ours),0.5,2.2194664
+04_007,0,1,attribution (ours),0.1,2.1568409
+04_007,0,1,attribution (ours),0.2,3.624517
+04_007,0,1,attribution (ours),0.3,4.3548776
+04_007,0,1,attribution (ours),0.5,6.1778028
+04_008,0,0,attribution (ours),0.1,2.5976815
+04_008,0,0,attribution (ours),0.2,3.082475
+04_008,0,0,attribution (ours),0.3,3.54213
+04_008,0,0,attribution (ours),0.5,3.025609
+04_011,0,1,attribution (ours),0.1,2.6345867
+04_011,0,1,attribution (ours),0.2,2.8339944
+04_011,0,1,attribution (ours),0.3,4.0927232
+04_011,0,1,attribution (ours),0.5,5.6658276
+04_014,0,1,attribution (ours),0.1,2.5672377
+04_014,0,1,attribution (ours),0.2,4.269368
+04_014,0,1,attribution (ours),0.3,5.4503099
+04_014,0,1,attribution (ours),0.5,9.6916471
+04_016,0,0,attribution (ours),0.1,1.132043
+04_016,0,0,attribution (ours),0.2,1.7312166
+04_016,0,0,attribution (ours),0.3,2.2818494
+04_016,0,0,attribution (ours),0.5,3.5573015
+04_017,0,0,attribution (ours),0.1,2.3432933
+04_017,0,0,attribution (ours),0.2,4.0070646
+04_017,0,0,attribution (ours),0.3,4.3500924
+04_017,0,0,attribution (ours),0.5,4.0657478
+04_018,0,0,attribution (ours),0.1,3.7477941
+04_018,0,0,attribution (ours),0.2,3.7906819
+04_018,0,0,attribution (ours),0.3,3.6372052
+04_018,0,0,attribution (ours),0.5,2.381548
+05_0017,1,1,attribution (ours),0.1,1.6852129
+05_0017,1,1,attribution (ours),0.2,2.1477531
+05_0017,1,1,attribution (ours),0.3,3.8111196
+05_0017,1,1,attribution (ours),0.5,5.6909379
+05_0019,1,1,attribution (ours),0.1,1.828992
+05_0019,1,1,attribution (ours),0.2,3.3971507
+05_0019,1,1,attribution (ours),0.3,3.9316866
+05_0019,1,1,attribution (ours),0.5,5.080768
+05_0023,1,1,attribution (ours),0.1,2.1213132
+05_0023,1,1,attribution (ours),0.2,3.4428742
+05_0023,1,1,attribution (ours),0.3,5.0920825
+05_0023,1,1,attribution (ours),0.5,5.3459247
+05_004,0,0,attribution (ours),0.1,0.94622578
+05_004,0,0,attribution (ours),0.2,1.5029645
+05_004,0,0,attribution (ours),0.3,2.1261672
+05_004,0,0,attribution (ours),0.5,3.380361
+05_005,0,0,attribution (ours),0.1,2.5157134
+05_005,0,0,attribution (ours),0.2,2.8403488
+05_005,0,0,attribution (ours),0.3,2.64328
+05_005,0,0,attribution (ours),0.5,0.87518415
+05_009,0,0,attribution (ours),0.1,3.1620197
+05_009,0,0,attribution (ours),0.2,4.1198413
+05_009,0,0,attribution (ours),0.3,4.2826824
+05_009,0,0,attribution (ours),0.5,2.6737164
+05_010,0,0,attribution (ours),0.1,3.3893022
+05_010,0,0,attribution (ours),0.2,3.4836931
+05_010,0,0,attribution (ours),0.3,3.0146393
+05_010,0,0,attribution (ours),0.5,-1.2404295
+05_013,0,0,attribution (ours),0.1,1.8073918
+05_013,0,0,attribution (ours),0.2,2.1592378
+05_013,0,0,attribution (ours),0.3,2.2026357
+05_013,0,0,attribution (ours),0.5,1.0690416
+05_016,0,0,attribution (ours),0.1,1.1416599
+05_016,0,0,attribution (ours),0.2,1.4976883
+05_016,0,0,attribution (ours),0.3,1.4854113
+05_016,0,0,attribution (ours),0.5,0.98190993
+05_018,0,0,attribution (ours),0.1,1.0134038
+05_018,0,0,attribution (ours),0.2,1.1192095
+05_018,0,0,attribution (ours),0.3,-0.056727081
+05_018,0,0,attribution (ours),0.5,-0.042739095
+05_021,0,0,attribution (ours),0.1,3.479473
+05_021,0,0,attribution (ours),0.2,3.5741335
+05_021,0,0,attribution (ours),0.3,3.7173295
+05_021,0,0,attribution (ours),0.5,4.3820379
+05_023,0,0,attribution (ours),0.1,3.5775326
+05_023,0,0,attribution (ours),0.2,3.9531203
+05_023,0,0,attribution (ours),0.3,3.9685332
+05_023,0,0,attribution (ours),0.5,3.6825582
+05_025,0,0,attribution (ours),0.1,1.8209045
+05_025,0,0,attribution (ours),0.2,1.7515281
+05_025,0,0,attribution (ours),0.3,1.5931833
+05_025,0,0,attribution (ours),0.5,0.85782966
+05_026,0,0,attribution (ours),0.1,1.8630477
+05_026,0,0,attribution (ours),0.2,2.1791963
+05_026,0,0,attribution (ours),0.3,2.3282558
+05_026,0,0,attribution (ours),0.5,1.2746115
+05_028,0,0,attribution (ours),0.1,2.1227739
+05_028,0,0,attribution (ours),0.2,2.9270978
+05_028,0,0,attribution (ours),0.3,3.0984494
+05_028,0,0,attribution (ours),0.5,3.2008405
+05_030,0,0,attribution (ours),0.1,0.96763724
+05_030,0,0,attribution (ours),0.2,1.17508
+05_030,0,0,attribution (ours),0.3,1.2351569
+05_030,0,0,attribution (ours),0.5,-0.59183508
+05_033,0,0,attribution (ours),0.1,2.0456593
+05_033,0,0,attribution (ours),0.2,2.3644796
+05_033,0,0,attribution (ours),0.3,2.6749898
+05_033,0,0,attribution (ours),0.5,1.3918674
+05_034,0,0,attribution (ours),0.1,2.4180093
+05_034,0,0,attribution (ours),0.2,3.3147969
+05_034,0,0,attribution (ours),0.3,3.607806
+05_034,0,0,attribution (ours),0.5,2.4156605
+05_038,0,0,attribution (ours),0.1,1.4375619
+05_038,0,0,attribution (ours),0.2,1.8112535
+05_038,0,0,attribution (ours),0.3,1.4306545
+05_038,0,0,attribution (ours),0.5,0.35882714
+05_039,0,0,attribution (ours),0.1,0.61663473
+05_039,0,0,attribution (ours),0.2,1.3698044
+05_039,0,0,attribution (ours),0.3,1.8779799
+05_039,0,0,attribution (ours),0.5,2.7927517
+05_041,0,0,attribution (ours),0.1,0.87536544
+05_041,0,0,attribution (ours),0.2,1.1410671
+05_041,0,0,attribution (ours),0.3,1.1619345
+05_041,0,0,attribution (ours),0.5,-0.5631144
+05_043,0,0,attribution (ours),0.1,1.1152192
+05_043,0,0,attribution (ours),0.2,1.5498007
+05_043,0,0,attribution (ours),0.3,1.6262528
+05_043,0,0,attribution (ours),0.5,0.70790998
+05_044,0,0,attribution (ours),0.1,0.92838171
+05_044,0,0,attribution (ours),0.2,1.2079487
+05_044,0,0,attribution (ours),0.3,1.4054784
+05_044,0,0,attribution (ours),0.5,0.58503439
+05_045,0,0,attribution (ours),0.1,2.2133366
+05_045,0,0,attribution (ours),0.2,2.7945687
+05_045,0,0,attribution (ours),0.3,2.5047084
+05_045,0,0,attribution (ours),0.5,1.3351968
+05_048,0,0,attribution (ours),0.1,0.99895577
+05_048,0,0,attribution (ours),0.2,0.71930559
+05_048,0,0,attribution (ours),0.3,0.34779932
+05_048,0,0,attribution (ours),0.5,-1.0205791
+05_049,0,0,attribution (ours),0.1,2.2529391
+05_049,0,0,attribution (ours),0.2,2.7392407
+05_049,0,0,attribution (ours),0.3,1.7949512
+05_049,0,0,attribution (ours),0.5,1.4137538
+05_054,0,0,attribution (ours),0.1,0.90008733
+05_054,0,0,attribution (ours),0.2,0.9246124
+05_054,0,0,attribution (ours),0.3,-0.18962179
+05_054,0,0,attribution (ours),0.5,-4.3455368
+05_056,0,0,attribution (ours),0.1,0.88242619
+05_056,0,0,attribution (ours),0.2,0.56818626
+05_056,0,0,attribution (ours),0.3,0.35269691
+05_056,0,0,attribution (ours),0.5,-0.45413745
+05_057,0,0,attribution (ours),0.1,0.94524733
+05_057,0,0,attribution (ours),0.2,1.1155763
+05_057,0,0,attribution (ours),0.3,1.2317694
+05_057,0,0,attribution (ours),0.5,0.61746183
+05_058,0,0,attribution (ours),0.1,0.52945676
+05_058,0,0,attribution (ours),0.2,0.4712456
+05_058,0,0,attribution (ours),0.3,0.71374442
+05_058,0,0,attribution (ours),0.5,-0.56830082
+05_060,0,0,attribution (ours),0.1,0.85041676
+05_060,0,0,attribution (ours),0.2,1.2178671
+05_060,0,0,attribution (ours),0.3,1.3593969
+05_060,0,0,attribution (ours),0.5,1.0497543
+05_061,0,0,attribution (ours),0.1,0.98855738
+05_061,0,0,attribution (ours),0.2,1.0590836
+05_061,0,0,attribution (ours),0.3,1.3972567
+05_061,0,0,attribution (ours),0.5,0.57539133
+05_062,0,0,attribution (ours),0.1,0.92108012
+05_062,0,0,attribution (ours),0.2,1.1677487
+05_062,0,0,attribution (ours),0.3,0.91991585
+05_062,0,0,attribution (ours),0.5,-0.42622535
+05_064,0,0,attribution (ours),0.1,1.1536601
+05_064,0,0,attribution (ours),0.2,1.4257404
+05_064,0,0,attribution (ours),0.3,1.4870041
+05_064,0,0,attribution (ours),0.5,-0.021959826
+05_065,0,0,attribution (ours),0.1,2.6039494
+05_065,0,0,attribution (ours),0.2,3.4556762
+05_065,0,0,attribution (ours),0.3,4.0047287
+05_065,0,0,attribution (ours),0.5,2.4725059
+06_003,0,0,attribution (ours),0.1,2.2946946
+06_003,0,0,attribution (ours),0.2,5.0073962
+06_003,0,0,attribution (ours),0.3,5.892719
+06_003,0,0,attribution (ours),0.5,6.2514164
+06_006,0,0,attribution (ours),0.1,0.87988175
+06_006,0,0,attribution (ours),0.2,1.3123843
+06_006,0,0,attribution (ours),0.3,1.4554959
+06_006,0,0,attribution (ours),0.5,-2.306497
+06_009,0,0,attribution (ours),0.1,0.63773826
+06_009,0,0,attribution (ours),0.2,0.75302021
+06_009,0,0,attribution (ours),0.3,0.80155921
+06_009,0,0,attribution (ours),0.5,-0.13513492
+06_011,0,0,attribution (ours),0.1,2.2442405
+06_011,0,0,attribution (ours),0.2,3.9532027
+06_011,0,0,attribution (ours),0.3,4.3060564
+06_011,0,0,attribution (ours),0.5,4.0492073
+06_0144,1,0,attribution (ours),0.1,0.92366233
+06_0144,1,0,attribution (ours),0.2,1.5841717
+06_0144,1,0,attribution (ours),0.3,0.9134529
+06_0144,1,0,attribution (ours),0.5,-0.49605844
+06_015,0,0,attribution (ours),0.1,3.2841629
+06_015,0,0,attribution (ours),0.2,4.3403416
+06_015,0,0,attribution (ours),0.3,4.4891611
+06_015,0,0,attribution (ours),0.5,4.8404019
+06_0153,1,1,attribution (ours),0.1,3.0936518
+06_0153,1,1,attribution (ours),0.2,4.8257147
+06_0153,1,1,attribution (ours),0.3,6.2755754
+06_0153,1,1,attribution (ours),0.5,7.2206283
+06_017,0,0,attribution (ours),0.1,4.5617544
+06_017,0,0,attribution (ours),0.2,4.8054149
+06_017,0,0,attribution (ours),0.3,5.057396
+06_017,0,0,attribution (ours),0.5,4.8753207
+06_018,0,0,attribution (ours),0.1,1.2822711
+06_018,0,0,attribution (ours),0.2,2.0562686
+06_018,0,0,attribution (ours),0.3,3.0313354
+06_018,0,0,attribution (ours),0.5,2.4682153
+06_020,0,0,attribution (ours),0.1,2.099202
+06_020,0,0,attribution (ours),0.2,3.1848516
+06_020,0,0,attribution (ours),0.3,4.6895355
+06_020,0,0,attribution (ours),0.5,8.6043978
+06_021,0,0,attribution (ours),0.1,5.1070185
+06_021,0,0,attribution (ours),0.2,5.5271359
+06_021,0,0,attribution (ours),0.3,6.4875818
+06_021,0,0,attribution (ours),0.5,5.0303216
+06_022,0,0,attribution (ours),0.1,3.5324575
+06_022,0,0,attribution (ours),0.2,3.9868416
+06_022,0,0,attribution (ours),0.3,2.825427
+06_022,0,0,attribution (ours),0.5,2.6514992
+06_026,0,0,attribution (ours),0.1,1.1501639
+06_026,0,0,attribution (ours),0.2,1.5394062
+06_026,0,0,attribution (ours),0.3,1.760872
+06_026,0,0,attribution (ours),0.5,1.5405382
+06_028,0,0,attribution (ours),0.1,1.9845108
+06_028,0,0,attribution (ours),0.2,1.9698432
+06_028,0,0,attribution (ours),0.3,2.250816
+06_028,0,0,attribution (ours),0.5,1.9127381
+06_029,0,0,attribution (ours),0.1,4.2617246
+06_029,0,0,attribution (ours),0.2,5.8439994
+06_029,0,0,attribution (ours),0.3,7.4760609
+06_029,0,0,attribution (ours),0.5,6.1444522
+06_030,0,0,attribution (ours),0.1,3.2729117
+06_030,0,0,attribution (ours),0.2,3.9530821
+06_030,0,0,attribution (ours),0.3,5.0195191
+06_030,0,0,attribution (ours),0.5,4.2543705
+07_0006,1,1,attribution (ours),0.1,2.1474188
+07_0006,1,1,attribution (ours),0.2,3.4767651
+07_0006,1,1,attribution (ours),0.3,4.0686606
+07_0006,1,1,attribution (ours),0.5,5.9907417
+07_0008,1,1,attribution (ours),0.1,2.1266406
+07_0008,1,1,attribution (ours),0.2,2.7182526
+07_0008,1,1,attribution (ours),0.3,3.4826821
+07_0008,1,1,attribution (ours),0.5,4.7101054
+07_002,0,0,attribution (ours),0.1,1.3362265
+07_002,0,0,attribution (ours),0.2,0.94291952
+07_002,0,0,attribution (ours),0.3,0.82600392
+07_002,0,0,attribution (ours),0.5,-0.31102421
+07_0048,1,1,attribution (ours),0.1,2.1107558
+07_0048,1,1,attribution (ours),0.2,2.3407212
+07_0048,1,1,attribution (ours),0.3,2.3762827
+07_0048,1,1,attribution (ours),0.5,1.2822076
+07_005,0,0,attribution (ours),0.1,0.74992456
+07_005,0,0,attribution (ours),0.2,1.1903623
+07_005,0,0,attribution (ours),0.3,1.2474934
+07_005,0,0,attribution (ours),0.5,0.5469196
+07_008,0,0,attribution (ours),0.1,0.58627903
+07_008,0,0,attribution (ours),0.2,1.0082627
+07_008,0,0,attribution (ours),0.3,0.20512951
+07_008,0,0,attribution (ours),0.5,-0.027675913
+08_001,0,0,attribution (ours),0.1,0.63041152
+08_001,0,0,attribution (ours),0.2,0.86395746
+08_001,0,0,attribution (ours),0.3,0.75067255
+08_001,0,0,attribution (ours),0.5,-0.50222461
+08_002,0,0,attribution (ours),0.1,1.2668716
+08_002,0,0,attribution (ours),0.2,1.4800672
+08_002,0,0,attribution (ours),0.3,1.4151288
+08_002,0,0,attribution (ours),0.5,-0.72246366
+08_004,0,0,attribution (ours),0.1,2.169094
+08_004,0,0,attribution (ours),0.2,2.6001194
+08_004,0,0,attribution (ours),0.3,3.1460233
+08_004,0,0,attribution (ours),0.5,4.0064841
+08_0058,1,1,attribution (ours),0.1,2.1312928
+08_0058,1,1,attribution (ours),0.2,3.511087
+08_0058,1,1,attribution (ours),0.3,5.1773709
+08_0058,1,1,attribution (ours),0.5,7.3807611
+08_006,0,0,attribution (ours),0.1,1.3861319
+08_006,0,0,attribution (ours),0.2,1.9378781
+08_006,0,0,attribution (ours),0.3,2.7543607
+08_006,0,0,attribution (ours),0.5,1.4457921
+08_007,0,0,attribution (ours),0.1,1.8483906
+08_007,0,0,attribution (ours),0.2,1.7224651
+08_007,0,0,attribution (ours),0.3,1.6389302
+08_007,0,0,attribution (ours),0.5,1.0241092
+08_0077,1,1,attribution (ours),0.1,1.5580574
+08_0077,1,1,attribution (ours),0.2,3.0735898
+08_0077,1,1,attribution (ours),0.3,4.2525736
+08_0077,1,1,attribution (ours),0.5,6.5614948
+08_008,0,0,attribution (ours),0.1,0.1333692
+08_008,0,0,attribution (ours),0.2,-0.073752539
+08_008,0,0,attribution (ours),0.3,-0.44161662
+08_008,0,0,attribution (ours),0.5,-1.1655758
+08_0080,1,1,attribution (ours),0.1,2.0123043
+08_0080,1,1,attribution (ours),0.2,2.7306938
+08_0080,1,1,attribution (ours),0.3,3.3370747
+08_0080,1,1,attribution (ours),0.5,4.827037
+08_010,0,0,attribution (ours),0.1,1.7953925
+08_010,0,0,attribution (ours),0.2,1.8390155
+08_010,0,0,attribution (ours),0.3,1.73599
+08_010,0,0,attribution (ours),0.5,0.56875223
+08_011,0,0,attribution (ours),0.1,1.5900341
+08_011,0,0,attribution (ours),0.2,1.9057584
+08_011,0,0,attribution (ours),0.3,2.1724673
+08_011,0,0,attribution (ours),0.5,1.5935199
+08_0157,1,1,attribution (ours),0.1,1.9716154
+08_0157,1,1,attribution (ours),0.2,2.8512037
+08_0157,1,1,attribution (ours),0.3,4.1452001
+08_0157,1,1,attribution (ours),0.5,6.3117896
+08_0158,1,1,attribution (ours),0.1,2.1312928
+08_0158,1,1,attribution (ours),0.2,3.511087
+08_0158,1,1,attribution (ours),0.3,5.1773709
+08_0158,1,1,attribution (ours),0.5,7.3807611
+08_016,0,0,attribution (ours),0.1,0.50690336
+08_016,0,0,attribution (ours),0.2,0.61532447
+08_016,0,0,attribution (ours),0.3,0.34875494
+08_016,0,0,attribution (ours),0.5,-1.453935
+08_021,0,0,attribution (ours),0.1,2.5901613
+08_021,0,0,attribution (ours),0.2,3.5009349
+08_021,0,0,attribution (ours),0.3,3.8083202
+08_021,0,0,attribution (ours),0.5,3.9299657
+08_023,0,0,attribution (ours),0.1,0.79230491
+08_023,0,0,attribution (ours),0.2,1.2131572
+08_023,0,0,attribution (ours),0.3,1.041221
+08_023,0,0,attribution (ours),0.5,1.0999345
+08_024,0,0,attribution (ours),0.1,0.75305102
+08_024,0,0,attribution (ours),0.2,0.86069446
+08_024,0,0,attribution (ours),0.3,0.64645693
+08_024,0,0,attribution (ours),0.5,0.080287422
+08_025,0,0,attribution (ours),0.1,2.5335244
+08_025,0,0,attribution (ours),0.2,4.0621855
+08_025,0,0,attribution (ours),0.3,5.2684654
+08_025,0,0,attribution (ours),0.5,5.7081389
+08_028,0,0,attribution (ours),0.1,2.1028129
+08_028,0,0,attribution (ours),0.2,2.8159703
+08_028,0,0,attribution (ours),0.3,2.9678575
+08_028,0,0,attribution (ours),0.5,2.7138486
+08_029,0,0,attribution (ours),0.1,1.8163397
+08_029,0,0,attribution (ours),0.2,2.6020518
+08_029,0,0,attribution (ours),0.3,3.550808
+08_029,0,0,attribution (ours),0.5,3.3646064
+08_030,0,0,attribution (ours),0.1,0.60788841
+08_030,0,0,attribution (ours),0.2,0.40762875
+08_030,0,0,attribution (ours),0.3,0.45922801
+08_030,0,0,attribution (ours),0.5,0.00077207199
+08_032,0,0,attribution (ours),0.1,2.3715496
+08_032,0,0,attribution (ours),0.2,3.0091964
+08_032,0,0,attribution (ours),0.3,3.1705736
+08_032,0,0,attribution (ours),0.5,2.5564542
+08_034,0,0,attribution (ours),0.1,2.8744616
+08_034,0,0,attribution (ours),0.2,4.6795018
+08_034,0,0,attribution (ours),0.3,7.5327914
+08_034,0,0,attribution (ours),0.5,8.1143827
+08_037,0,0,attribution (ours),0.1,1.5257257
+08_037,0,0,attribution (ours),0.2,0.9864393
+08_037,0,0,attribution (ours),0.3,0.56728993
+08_037,0,0,attribution (ours),0.5,-1.0519472
+08_043,0,0,attribution (ours),0.1,0.48598867
+08_043,0,0,attribution (ours),0.2,0.70739942
+08_043,0,0,attribution (ours),0.3,0.52998653
+08_043,0,0,attribution (ours),0.5,0.19760325
+08_045,0,0,attribution (ours),0.1,2.2194364
+08_045,0,0,attribution (ours),0.2,2.4753589
+08_045,0,0,attribution (ours),0.3,2.4318059
+08_045,0,0,attribution (ours),0.5,-0.22941136
+08_046,0,0,attribution (ours),0.1,1.2804222
+08_046,0,0,attribution (ours),0.2,2.1044592
+08_046,0,0,attribution (ours),0.3,2.1905722
+08_046,0,0,attribution (ours),0.5,3.5591971
+08_047,0,0,attribution (ours),0.1,2.0245213
+08_047,0,0,attribution (ours),0.2,2.4854613
+08_047,0,0,attribution (ours),0.3,2.6064073
+08_047,0,0,attribution (ours),0.5,1.668883
+08_048,0,0,attribution (ours),0.1,2.7168164
+08_048,0,0,attribution (ours),0.2,4.472337
+08_048,0,0,attribution (ours),0.3,4.5231281
+08_048,0,0,attribution (ours),0.5,4.0823482
+09_002,0,0,attribution (ours),0.1,2.0547418
+09_002,0,0,attribution (ours),0.2,2.516825
+09_002,0,0,attribution (ours),0.3,2.4815804
+09_002,0,0,attribution (ours),0.5,1.6903226
+09_003,0,0,attribution (ours),0.1,1.7447548
+09_003,0,0,attribution (ours),0.2,2.2366417
+09_003,0,0,attribution (ours),0.3,2.1374175
+09_003,0,0,attribution (ours),0.5,0.48560757
+09_005,0,0,attribution (ours),0.1,0.80234908
+09_005,0,0,attribution (ours),0.2,0.51224676
+09_005,0,0,attribution (ours),0.3,-0.033372609
+09_005,0,0,attribution (ours),0.5,0.94811541
+09_007,0,0,attribution (ours),0.1,1.870601
+09_007,0,0,attribution (ours),0.2,2.4213433
+09_007,0,0,attribution (ours),0.3,2.4602865
+09_007,0,0,attribution (ours),0.5,1.5144942
+10_0038,1,1,attribution (ours),0.1,1.6913727
+10_0038,1,1,attribution (ours),0.2,2.6679322
+10_0038,1,1,attribution (ours),0.3,3.7321645
+10_0038,1,1,attribution (ours),0.5,6.1110113
+10_004,0,0,attribution (ours),0.1,1.4058967
+10_004,0,0,attribution (ours),0.2,1.5192595
+10_004,0,0,attribution (ours),0.3,1.0787725
+10_004,0,0,attribution (ours),0.5,-0.97403026
+10_0042,1,1,attribution (ours),0.1,2.0834719
+10_0042,1,1,attribution (ours),0.2,4.1230151
+10_0042,1,1,attribution (ours),0.3,4.9648205
+10_0042,1,1,attribution (ours),0.5,7.0588314
+10_005,0,0,attribution (ours),0.1,1.3960902
+10_005,0,0,attribution (ours),0.2,2.0690297
+10_005,0,0,attribution (ours),0.3,2.0771408
+10_005,0,0,attribution (ours),0.5,1.8844328
+10_008,0,1,attribution (ours),0.1,3.0457645
+10_008,0,1,attribution (ours),0.2,4.6712101
+10_008,0,1,attribution (ours),0.3,5.9937375
+10_008,0,1,attribution (ours),0.5,8.3302498
+10_009,0,1,attribution (ours),0.1,2.3612015
+10_009,0,1,attribution (ours),0.2,3.6125975
+10_009,0,1,attribution (ours),0.3,5.9498509
+10_009,0,1,attribution (ours),0.5,9.2828954
+10_011,0,0,attribution (ours),0.1,0.46176138
+10_011,0,0,attribution (ours),0.2,0.39509115
+10_011,0,0,attribution (ours),0.3,0.58260301
+10_011,0,0,attribution (ours),0.5,-1.665997
+11_003,0,0,attribution (ours),0.1,1.3618115
+11_003,0,0,attribution (ours),0.2,2.2201362
+11_003,0,0,attribution (ours),0.3,2.5816038
+11_003,0,0,attribution (ours),0.5,3.1320285
+11_004,0,0,attribution (ours),0.1,1.0061182
+11_004,0,0,attribution (ours),0.2,1.7681667
+11_004,0,0,attribution (ours),0.3,2.8637814
+11_004,0,0,attribution (ours),0.5,3.8276726
+11_005,0,0,attribution (ours),0.1,1.7495923
+11_005,0,0,attribution (ours),0.2,1.6282519
+11_005,0,0,attribution (ours),0.3,1.3189753
+11_005,0,0,attribution (ours),0.5,-0.070795331
+11_006,0,0,attribution (ours),0.1,2.0771429
+11_006,0,0,attribution (ours),0.2,2.2550589
+11_006,0,0,attribution (ours),0.3,2.3133814
+11_006,0,0,attribution (ours),0.5,2.875589
+12_001,0,0,attribution (ours),0.1,0.72997346
+12_001,0,0,attribution (ours),0.2,1.1721328
+12_001,0,0,attribution (ours),0.3,1.3106571
+12_001,0,0,attribution (ours),0.5,0.56013144
+12_004,0,0,attribution (ours),0.1,1.7603779
+12_004,0,0,attribution (ours),0.2,2.554558
+12_004,0,0,attribution (ours),0.3,2.1417491
+12_004,0,0,attribution (ours),0.5,1.5120947
+12_007,0,0,attribution (ours),0.1,1.6467988
+12_007,0,0,attribution (ours),0.2,2.1142888
+12_007,0,0,attribution (ours),0.3,2.0075781
+12_007,0,0,attribution (ours),0.5,0.72782814
+12_008,0,0,attribution (ours),0.1,2.5888731
+12_008,0,0,attribution (ours),0.2,2.5973664
+12_008,0,0,attribution (ours),0.3,2.7067245
+12_008,0,0,attribution (ours),0.5,0.15096503
+12_011,0,0,attribution (ours),0.1,0.7460752
+12_011,0,0,attribution (ours),0.2,1.2510175
+12_011,0,0,attribution (ours),0.3,1.2991811
+12_011,0,0,attribution (ours),0.5,0.59279382
+12_012,0,0,attribution (ours),0.1,3.0489444
+12_012,0,0,attribution (ours),0.2,4.1972458
+12_012,0,0,attribution (ours),0.3,4.7865939
+12_012,0,0,attribution (ours),0.5,3.7270364
+12_0142,1,0,attribution (ours),0.1,1.3137732
+12_0142,1,0,attribution (ours),0.2,1.4906481
+12_0142,1,0,attribution (ours),0.3,1.4576486
+12_0142,1,0,attribution (ours),0.5,0.72005398
+12_015,0,0,attribution (ours),0.1,2.9385962
+12_015,0,0,attribution (ours),0.2,3.1948859
+12_015,0,0,attribution (ours),0.3,3.1863568
+12_015,0,0,attribution (ours),0.5,2.4838715
+12_0151,1,1,attribution (ours),0.1,3.5925368
+12_0151,1,1,attribution (ours),0.2,4.516583
+12_0151,1,1,attribution (ours),0.3,5.8167438
+12_0151,1,1,attribution (ours),0.5,8.3620871
+12_0173,1,1,attribution (ours),0.1,3.3496535
+12_0173,1,1,attribution (ours),0.2,4.7502932
+12_0173,1,1,attribution (ours),0.3,6.063693
+12_0173,1,1,attribution (ours),0.5,7.0832759
+12_0174,1,0,attribution (ours),0.1,2.0891539
+12_0174,1,0,attribution (ours),0.2,6.1783723
+12_0174,1,0,attribution (ours),0.3,8.8381741
+12_0174,1,0,attribution (ours),0.5,8.6751516
+13_001,0,0,attribution (ours),0.1,1.3950589
+13_001,0,0,attribution (ours),0.2,2.0467897
+13_001,0,0,attribution (ours),0.3,1.7610435
+13_001,0,0,attribution (ours),0.5,-0.46394491
+13_005,0,0,attribution (ours),0.1,1.8785658
+13_005,0,0,attribution (ours),0.2,2.3184609
+13_005,0,0,attribution (ours),0.3,2.6914444
+13_005,0,0,attribution (ours),0.5,5.0779521
+13_006,0,0,attribution (ours),0.1,1.3808778
+13_006,0,0,attribution (ours),0.2,2.0434788
+13_006,0,0,attribution (ours),0.3,2.5766604
+13_006,0,0,attribution (ours),0.5,2.4601191
+01_001,0,0,box size,0.1,2.758654
+01_001,0,0,box size,0.2,3.4897307
+01_001,0,0,box size,0.3,3.2047052
+01_001,0,0,box size,0.5,2.4081643
+01_0015,1,0,box size,0.1,0.26843224
+01_0015,1,0,box size,0.2,-0.45704463
+01_0015,1,0,box size,0.3,-0.88814787
+01_0015,1,0,box size,0.5,-1.5256984
+01_0025,1,1,box size,0.1,0.38731262
+01_0025,1,1,box size,0.2,0.86448684
+01_0025,1,1,box size,0.3,1.4358673
+01_0025,1,1,box size,0.5,2.2535026
+01_0027,1,1,box size,0.1,-0.22883712
+01_0027,1,1,box size,0.2,-0.089257447
+01_0027,1,1,box size,0.3,0.42683325
+01_0027,1,1,box size,0.5,2.4635013
+01_0028,1,1,box size,0.1,0.49516068
+01_0028,1,1,box size,0.2,0.90099852
+01_0028,1,1,box size,0.3,1.5331443
+01_0028,1,1,box size,0.5,1.8894252
+01_004,0,0,box size,0.1,-0.45304603
+01_004,0,0,box size,0.2,-0.72693715
+01_004,0,0,box size,0.3,-1.4912781
+01_004,0,0,box size,0.5,-2.5420462
+01_0051,1,1,box size,0.1,0.9746197
+01_0051,1,1,box size,0.2,0.66751105
+01_0051,1,1,box size,0.3,1.6688224
+01_0051,1,1,box size,0.5,1.8107245
+01_0052,1,1,box size,0.1,0.52761497
+01_0052,1,1,box size,0.2,0.57414899
+01_0052,1,1,box size,0.3,0.83621422
+01_0052,1,1,box size,0.5,0.088875775
+01_0053,1,1,box size,0.1,0.30002077
+01_0053,1,1,box size,0.2,0.39868797
+01_0053,1,1,box size,0.3,0.24748444
+01_0053,1,1,box size,0.5,0.63725056
+01_0055,1,1,box size,0.1,0.51277514
+01_0055,1,1,box size,0.2,1.1088943
+01_0055,1,1,box size,0.3,1.1323026
+01_0055,1,1,box size,0.5,2.1370246
+01_0056,1,1,box size,0.1,1.4767134
+01_0056,1,1,box size,0.2,2.4160401
+01_0056,1,1,box size,0.3,2.617174
+01_0056,1,1,box size,0.5,3.3094057
+01_006,0,0,box size,0.1,0.15002527
+01_006,0,0,box size,0.2,1.0173687
+01_006,0,0,box size,0.3,0.91056956
+01_006,0,0,box size,0.5,0.78781269
+01_0064,1,1,box size,0.1,1.4945942
+01_0064,1,1,box size,0.2,1.6693931
+01_0064,1,1,box size,0.3,1.4093249
+01_0064,1,1,box size,0.5,2.898916
+01_008,0,0,box size,0.1,1.2583699
+01_008,0,0,box size,0.2,0.9846812
+01_008,0,0,box size,0.3,0.51059497
+01_008,0,0,box size,0.5,-0.02106716
+01_012,0,0,box size,0.1,-0.043813455
+01_012,0,0,box size,0.2,-0.63072064
+01_012,0,0,box size,0.3,-0.94590992
+01_012,0,0,box size,0.5,0.65641394
+01_0135,1,0,box size,0.1,-1.0357418
+01_0135,1,0,box size,0.2,-2.0624523
+01_0135,1,0,box size,0.3,-2.5630867
+01_0135,1,0,box size,0.5,-3.2790873
+01_0136,1,0,box size,0.1,-0.11762507
+01_0136,1,0,box size,0.2,-0.89530074
+01_0136,1,0,box size,0.3,-0.89113417
+01_0136,1,0,box size,0.5,-0.37311346
+01_0139,1,1,box size,0.1,-0.25734518
+01_0139,1,1,box size,0.2,-0.041818031
+01_0139,1,1,box size,0.3,1.2977486
+01_0139,1,1,box size,0.5,2.4611018
+01_0141,1,0,box size,0.1,-0.32025827
+01_0141,1,0,box size,0.2,-0.26644303
+01_0141,1,0,box size,0.3,-0.78671267
+01_0141,1,0,box size,0.5,-1.5678578
+01_0162,1,0,box size,0.1,0.056127062
+01_0162,1,0,box size,0.2,0.24849094
+01_0162,1,0,box size,0.3,-0.63248553
+01_0162,1,0,box size,0.5,0.46846427
+01_0177,1,0,box size,0.1,-0.12828413
+01_0177,1,0,box size,0.2,-1.1848141
+01_0177,1,0,box size,0.3,-2.0616869
+01_0177,1,0,box size,0.5,-3.3774867
+01_018,0,0,box size,0.1,0.21381452
+01_018,0,0,box size,0.2,1.3880802
+01_018,0,0,box size,0.3,2.0191453
+01_018,0,0,box size,0.5,1.2713828
+01_021,0,0,box size,0.1,0.41641213
+01_021,0,0,box size,0.2,0.63310494
+01_021,0,0,box size,0.3,0.043936097
+01_021,0,0,box size,0.5,0.22135367
+01_026,0,0,box size,0.1,-0.038685418
+01_026,0,0,box size,0.2,-0.34803364
+01_026,0,0,box size,0.3,-0.92194056
+01_026,0,0,box size,0.5,-1.8860405
+01_027,0,0,box size,0.1,0.35910984
+01_027,0,0,box size,0.2,1.1497578
+01_027,0,0,box size,0.3,1.5182596
+01_027,0,0,box size,0.5,1.3681192
+01_028,0,0,box size,0.1,1.5153578
+01_028,0,0,box size,0.2,2.7086125
+01_028,0,0,box size,0.3,3.6459275
+01_028,0,0,box size,0.5,4.8233651
+01_030,0,0,box size,0.1,-0.37293614
+01_030,0,0,box size,0.2,-0.52329465
+01_030,0,0,box size,0.3,-0.96013359
+01_030,0,0,box size,0.5,-0.74789754
+01_032,0,0,box size,0.1,-0.12270527
+01_032,0,0,box size,0.2,-0.57912506
+01_032,0,0,box size,0.3,-1.0891622
+01_032,0,0,box size,0.5,-0.85294093
+01_034,0,0,box size,0.1,2.8143889
+01_034,0,0,box size,0.2,2.8574236
+01_034,0,0,box size,0.3,2.7048516
+01_034,0,0,box size,0.5,3.1326129
+01_038,0,0,box size,0.1,-0.12809543
+01_038,0,0,box size,0.2,-0.99334734
+01_038,0,0,box size,0.3,-1.2478154
+01_038,0,0,box size,0.5,-1.4505462
+01_039,0,0,box size,0.1,-1.0278214
+01_039,0,0,box size,0.2,-0.58977906
+01_039,0,0,box size,0.3,-1.2462551
+01_039,0,0,box size,0.5,-1.2646678
+01_040,0,0,box size,0.1,1.5740749
+01_040,0,0,box size,0.2,1.0866224
+01_040,0,0,box size,0.3,0.58946018
+01_040,0,0,box size,0.5,0.11223152
+01_043,0,0,box size,0.1,-0.65760902
+01_043,0,0,box size,0.2,-1.1839969
+01_043,0,0,box size,0.3,-2.0174337
+01_043,0,0,box size,0.5,-2.425402
+01_045,0,0,box size,0.1,-0.2345656
+01_045,0,0,box size,0.2,-0.42880592
+01_045,0,0,box size,0.3,-0.40298334
+01_045,0,0,box size,0.5,-1.7995998
+01_047,0,0,box size,0.1,-0.12163363
+01_047,0,0,box size,0.2,-0.088121151
+01_047,0,0,box size,0.3,-0.057967988
+01_047,0,0,box size,0.5,-0.26061808
+01_050,0,0,box size,0.1,0.60764742
+01_050,0,0,box size,0.2,0.09733364
+01_050,0,0,box size,0.3,-0.13190307
+01_050,0,0,box size,0.5,-1.2130536
+01_052,0,0,box size,0.1,-0.65128845
+01_052,0,0,box size,0.2,-0.80623366
+01_052,0,0,box size,0.3,-0.9316755
+01_052,0,0,box size,0.5,-2.1394143
+01_053,0,0,box size,0.1,-0.12642066
+01_053,0,0,box size,0.2,0.81485595
+01_053,0,0,box size,0.3,0.011019548
+01_053,0,0,box size,0.5,0.49380814
+01_055,0,0,box size,0.1,-0.51682965
+01_055,0,0,box size,0.2,-0.033642798
+01_055,0,0,box size,0.3,0.17046097
+01_055,0,0,box size,0.5,1.1544349
+01_056,0,0,box size,0.1,-0.55729142
+01_056,0,0,box size,0.2,-0.51655083
+01_056,0,0,box size,0.3,-0.55489424
+01_056,0,0,box size,0.5,-1.4178287
+01_057,0,0,box size,0.1,-0.25945721
+01_057,0,0,box size,0.2,-0.49727804
+01_057,0,0,box size,0.3,-1.0340577
+01_057,0,0,box size,0.5,-1.7765256
+01_058,0,0,box size,0.1,0.61426633
+01_058,0,0,box size,0.2,-1.1682722
+01_058,0,0,box size,0.3,0.80468159
+01_058,0,0,box size,0.5,-0.77874732
+01_059,0,0,box size,0.1,0.12000107
+01_059,0,0,box size,0.2,0.47061735
+01_059,0,0,box size,0.3,0.74261881
+01_059,0,0,box size,0.5,0.61332349
+01_061,0,0,box size,0.1,0.19072623
+01_061,0,0,box size,0.2,0.25384442
+01_061,0,0,box size,0.3,-0.27317953
+01_061,0,0,box size,0.5,0.019215193
+01_064,0,0,box size,0.1,-0.012471879
+01_064,0,0,box size,0.2,-0.23311652
+01_064,0,0,box size,0.3,-1.0898072
+01_064,0,0,box size,0.5,-0.76820853
+01_065,0,0,box size,0.1,-0.16344363
+01_065,0,0,box size,0.2,-0.046450312
+01_065,0,0,box size,0.3,0.52227636
+01_065,0,0,box size,0.5,-0.67924023
+01_071,0,0,box size,0.1,0.16221843
+01_071,0,0,box size,0.2,0.29353216
+01_071,0,0,box size,0.3,0.21690464
+01_071,0,0,box size,0.5,-0.1433958
+01_072,0,0,box size,0.1,-0.63234491
+01_072,0,0,box size,0.2,-0.76025396
+01_072,0,0,box size,0.3,0.47895863
+01_072,0,0,box size,0.5,1.3157858
+01_074,0,0,box size,0.1,-0.19947033
+01_074,0,0,box size,0.2,-0.089317801
+01_074,0,0,box size,0.3,0.12887908
+01_074,0,0,box size,0.5,-0.84284483
+01_075,0,0,box size,0.1,-0.043432132
+01_075,0,0,box size,0.2,0.087063649
+01_075,0,0,box size,0.3,0.45190382
+01_075,0,0,box size,0.5,1.6592554
+01_076,0,0,box size,0.1,-0.058666702
+01_076,0,0,box size,0.2,0.38317519
+01_076,0,0,box size,0.3,0.059070634
+01_076,0,0,box size,0.5,1.4294467
+01_077,0,0,box size,0.1,0.26261076
+01_077,0,0,box size,0.2,0.57687303
+01_077,0,0,box size,0.3,0.28979708
+01_077,0,0,box size,0.5,-0.043656851
+01_078,0,0,box size,0.1,0.52529842
+01_078,0,0,box size,0.2,0.26119014
+01_078,0,0,box size,0.3,0.75665845
+01_078,0,0,box size,0.5,0.82723363
+01_079,0,0,box size,0.1,-0.56025282
+01_079,0,0,box size,0.2,-1.2021795
+01_079,0,0,box size,0.3,-1.1257171
+01_079,0,0,box size,0.5,-1.7189068
+01_080,0,0,box size,0.1,0.82021096
+01_080,0,0,box size,0.2,0.23880823
+01_080,0,0,box size,0.3,-0.67663018
+01_080,0,0,box size,0.5,-0.70096049
+01_081,0,0,box size,0.1,0.59331395
+01_081,0,0,box size,0.2,0.63092889
+01_081,0,0,box size,0.3,1.9981126
+01_081,0,0,box size,0.5,1.803967
+01_082,0,0,box size,0.1,-0.047355366
+01_082,0,0,box size,0.2,-0.37220943
+01_082,0,0,box size,0.3,-0.33265753
+01_082,0,0,box size,0.5,-0.2603247
+02_001,0,0,box size,0.1,-0.31455427
+02_001,0,0,box size,0.2,-1.0044267
+02_001,0,0,box size,0.3,-0.67212011
+02_001,0,0,box size,0.5,-1.7323093
+02_003,0,0,box size,0.1,0.61780277
+02_003,0,0,box size,0.2,0.42400769
+02_003,0,0,box size,0.3,-0.28974506
+02_003,0,0,box size,0.5,-1.0558053
+02_007,0,0,box size,0.1,-0.32663452
+02_007,0,0,box size,0.2,-1.3066622
+02_007,0,0,box size,0.3,-2.8494294
+02_007,0,0,box size,0.5,-4.0989574
+02_008,0,0,box size,0.1,-0.40576101
+02_008,0,0,box size,0.2,-1.8531707
+02_008,0,0,box size,0.3,-2.217187
+02_008,0,0,box size,0.5,-1.5589812
+02_009,0,0,box size,0.1,-0.26016659
+02_009,0,0,box size,0.2,-0.79773349
+02_009,0,0,box size,0.3,-1.4855738
+02_009,0,0,box size,0.5,-3.4599289
+02_012,0,0,box size,0.1,-0.38800037
+02_012,0,0,box size,0.2,-2.2116824
+02_012,0,0,box size,0.3,-2.7691158
+02_012,0,0,box size,0.5,-4.0390867
+02_015,0,0,box size,0.1,-0.22021411
+02_015,0,0,box size,0.2,-0.083665976
+02_015,0,0,box size,0.3,-0.52278868
+02_015,0,0,box size,0.5,-2.0749391
+02_0161,1,1,box size,0.1,0.76414912
+02_0161,1,1,box size,0.2,1.9197322
+02_0161,1,1,box size,0.3,2.6509717
+02_0161,1,1,box size,0.5,4.3130938
+03_002,0,1,box size,0.1,1.6643579
+03_002,0,1,box size,0.2,1.6588628
+03_002,0,1,box size,0.3,1.3890163
+03_002,0,1,box size,0.5,7.2430075
+03_0031,1,1,box size,0.1,0.40639706
+03_0031,1,1,box size,0.2,1.2904725
+03_0031,1,1,box size,0.3,1.4955941
+03_0031,1,1,box size,0.5,2.763777
+03_0032,1,1,box size,0.1,-0.01032563
+03_0032,1,1,box size,0.2,2.7742928
+03_0032,1,1,box size,0.3,3.0891412
+03_0032,1,1,box size,0.5,3.6333647
+03_0033,1,1,box size,0.1,0.89550451
+03_0033,1,1,box size,0.2,1.4756052
+03_0033,1,1,box size,0.3,1.5522415
+03_0033,1,1,box size,0.5,0.99375427
+03_005,0,0,box size,0.1,-1.0417446
+03_005,0,0,box size,0.2,-1.0639185
+03_005,0,0,box size,0.3,-1.5868503
+03_005,0,0,box size,0.5,-0.28173063
+03_0059,1,1,box size,0.1,1.2263334
+03_0059,1,1,box size,0.2,1.7957206
+03_0059,1,1,box size,0.3,2.2729659
+03_0059,1,1,box size,0.5,4.178353
+04_0004,1,1,box size,0.1,-0.79501292
+04_0004,1,1,box size,0.2,-1.2520504
+04_0004,1,1,box size,0.3,0.50466519
+04_0004,1,1,box size,0.5,1.3934188
+04_0011,1,1,box size,0.1,0.39098218
+04_0011,1,1,box size,0.2,0.92640896
+04_0011,1,1,box size,0.3,1.6494704
+04_0011,1,1,box size,0.5,2.6794922
+04_0012,1,1,box size,0.1,0.54369397
+04_0012,1,1,box size,0.2,0.1803639
+04_0012,1,1,box size,0.3,1.4936012
+04_0012,1,1,box size,0.5,0.17139138
+04_002,0,0,box size,0.1,-0.056864862
+04_002,0,0,box size,0.2,-0.61408427
+04_002,0,0,box size,0.3,-1.303936
+04_002,0,0,box size,0.5,-1.1604122
+04_0046,1,1,box size,0.1,-0.65513727
+04_0046,1,1,box size,0.2,0.032388897
+04_0046,1,1,box size,0.3,0.46211705
+04_0046,1,1,box size,0.5,2.9074309
+04_005,0,0,box size,0.1,-0.88166941
+04_005,0,0,box size,0.2,-0.18383989
+04_005,0,0,box size,0.3,-0.63943439
+04_005,0,0,box size,0.5,-0.23627738
+04_007,0,1,box size,0.1,0.69255985
+04_007,0,1,box size,0.2,1.2898847
+04_007,0,1,box size,0.3,1.5699986
+04_007,0,1,box size,0.5,2.2591671
+04_008,0,0,box size,0.1,-0.42371442
+04_008,0,0,box size,0.2,-1.3878219
+04_008,0,0,box size,0.3,-2.1758414
+04_008,0,0,box size,0.5,-3.262283
+04_011,0,1,box size,0.1,1.0897461
+04_011,0,1,box size,0.2,1.1672265
+04_011,0,1,box size,0.3,2.113298
+04_011,0,1,box size,0.5,1.7208153
+04_014,0,1,box size,0.1,0.55601907
+04_014,0,1,box size,0.2,0.69619641
+04_014,0,1,box size,0.3,-0.32156211
+04_014,0,1,box size,0.5,1.670488
+04_016,0,0,box size,0.1,0.37619134
+04_016,0,0,box size,0.2,0.56032284
+04_016,0,0,box size,0.3,1.3673728
+04_016,0,0,box size,0.5,2.4207623
+04_017,0,0,box size,0.1,-0.21869028
+04_017,0,0,box size,0.2,-0.12153186
+04_017,0,0,box size,0.3,0.025286496
+04_017,0,0,box size,0.5,-0.16417762
+04_018,0,0,box size,0.1,0.053809212
+04_018,0,0,box size,0.2,0.065276412
+04_018,0,0,box size,0.3,-0.18475708
+04_018,0,0,box size,0.5,-0.022613391
+05_0017,1,1,box size,0.1,-3.6523608
+05_0017,1,1,box size,0.2,-6.4191286
+05_0017,1,1,box size,0.3,-6.3203154
+05_0017,1,1,box size,0.5,-4.9776291
+05_0019,1,1,box size,0.1,-0.16345255
+05_0019,1,1,box size,0.2,-0.56459395
+05_0019,1,1,box size,0.3,0.62498229
+05_0019,1,1,box size,0.5,0.82871433
+05_0023,1,1,box size,0.1,0.54902736
+05_0023,1,1,box size,0.2,1.0979388
+05_0023,1,1,box size,0.3,-0.16310236
+05_0023,1,1,box size,0.5,-0.99368068
+05_004,0,0,box size,0.1,0.71934706
+05_004,0,0,box size,0.2,1.3753768
+05_004,0,0,box size,0.3,1.5221239
+05_004,0,0,box size,0.5,1.7329368
+05_005,0,0,box size,0.1,2.0006841
+05_005,0,0,box size,0.2,1.2316661
+05_005,0,0,box size,0.3,0.92668324
+05_005,0,0,box size,0.5,2.0225076
+05_009,0,0,box size,0.1,1.8021822
+05_009,0,0,box size,0.2,2.2872604
+05_009,0,0,box size,0.3,2.9379995
+05_009,0,0,box size,0.5,2.6345192
+05_010,0,0,box size,0.1,2.1908368
+05_010,0,0,box size,0.2,2.3092213
+05_010,0,0,box size,0.3,2.3941047
+05_010,0,0,box size,0.5,1.0794334
+05_013,0,0,box size,0.1,0.38298497
+05_013,0,0,box size,0.2,0.42144018
+05_013,0,0,box size,0.3,-0.087367103
+05_013,0,0,box size,0.5,0.47923046
+05_016,0,0,box size,0.1,-0.050680339
+05_016,0,0,box size,0.2,-0.35280518
+05_016,0,0,box size,0.3,0.88336469
+05_016,0,0,box size,0.5,-0.5766261
+05_018,0,0,box size,0.1,0.24022186
+05_018,0,0,box size,0.2,-0.90596158
+05_018,0,0,box size,0.3,-0.89517696
+05_018,0,0,box size,0.5,-0.26145787
+05_021,0,0,box size,0.1,2.1098027
+05_021,0,0,box size,0.2,2.715621
+05_021,0,0,box size,0.3,2.2189871
+05_021,0,0,box size,0.5,1.7151089
+05_023,0,0,box size,0.1,-0.36212636
+05_023,0,0,box size,0.2,0.90514654
+05_023,0,0,box size,0.3,0.62857745
+05_023,0,0,box size,0.5,-0.025024422
+05_025,0,0,box size,0.1,0.11995858
+05_025,0,0,box size,0.2,-0.31018225
+05_025,0,0,box size,0.3,-0.81045314
+05_025,0,0,box size,0.5,-1.5032796
+05_026,0,0,box size,0.1,0.75871228
+05_026,0,0,box size,0.2,0.26021925
+05_026,0,0,box size,0.3,-0.54879686
+05_026,0,0,box size,0.5,-1.138857
+05_028,0,0,box size,0.1,0.73511704
+05_028,0,0,box size,0.2,1.2773222
+05_028,0,0,box size,0.3,1.5423167
+05_028,0,0,box size,0.5,1.681137
+05_030,0,0,box size,0.1,-0.47511796
+05_030,0,0,box size,0.2,2.55456
+05_030,0,0,box size,0.3,2.6164772
+05_030,0,0,box size,0.5,3.1665816
+05_033,0,0,box size,0.1,0.27766962
+05_033,0,0,box size,0.2,1.6440651
+05_033,0,0,box size,0.3,1.078874
+05_033,0,0,box size,0.5,1.4078301
+05_034,0,0,box size,0.1,-0.085952017
+05_034,0,0,box size,0.2,0.6138661
+05_034,0,0,box size,0.3,1.6876295
+05_034,0,0,box size,0.5,0.84792878
+05_038,0,0,box size,0.1,0.051844476
+05_038,0,0,box size,0.2,-0.21078855
+05_038,0,0,box size,0.3,-0.47512028
+05_038,0,0,box size,0.5,-0.59982379
+05_039,0,0,box size,0.1,-0.59931029
+05_039,0,0,box size,0.2,-0.26605745
+05_039,0,0,box size,0.3,0.10037502
+05_039,0,0,box size,0.5,0.57932312
+05_041,0,0,box size,0.1,0.20890327
+05_041,0,0,box size,0.2,-0.17461802
+05_041,0,0,box size,0.3,0.028674873
+05_041,0,0,box size,0.5,-0.0032651718
+05_043,0,0,box size,0.1,0.029086315
+05_043,0,0,box size,0.2,0.10355066
+05_043,0,0,box size,0.3,-0.95658838
+05_043,0,0,box size,0.5,0.32738654
+05_044,0,0,box size,0.1,-0.23419117
+05_044,0,0,box size,0.2,-0.33239385
+05_044,0,0,box size,0.3,-0.14280525
+05_044,0,0,box size,0.5,2.5581686
+05_045,0,0,box size,0.1,-0.15438437
+05_045,0,0,box size,0.2,0.15089474
+05_045,0,0,box size,0.3,-0.29812825
+05_045,0,0,box size,0.5,1.0167488
+05_048,0,0,box size,0.1,0.32851794
+05_048,0,0,box size,0.2,0.032463996
+05_048,0,0,box size,0.3,-1.1182399
+05_048,0,0,box size,0.5,-2.5205647
+05_049,0,0,box size,0.1,-0.4097371
+05_049,0,0,box size,0.2,0.76941846
+05_049,0,0,box size,0.3,-0.67396897
+05_049,0,0,box size,0.5,0.80053399
+05_054,0,0,box size,0.1,0.35042969
+05_054,0,0,box size,0.2,0.16997874
+05_054,0,0,box size,0.3,-0.40607516
+05_054,0,0,box size,0.5,-1.1586134
+05_056,0,0,box size,0.1,0.190765
+05_056,0,0,box size,0.2,-0.54813169
+05_056,0,0,box size,0.3,-1.4500788
+05_056,0,0,box size,0.5,-2.4980636
+05_057,0,0,box size,0.1,0.46110836
+05_057,0,0,box size,0.2,0.12691571
+05_057,0,0,box size,0.3,1.3331104
+05_057,0,0,box size,0.5,1.6605607
+05_058,0,0,box size,0.1,-0.026529474
+05_058,0,0,box size,0.2,-0.83617037
+05_058,0,0,box size,0.3,0.023522353
+05_058,0,0,box size,0.5,0.02428557
+05_060,0,0,box size,0.1,0.34364312
+05_060,0,0,box size,0.2,-0.66467503
+05_060,0,0,box size,0.3,-0.12176853
+05_060,0,0,box size,0.5,-0.13747715
+05_061,0,0,box size,0.1,-0.39673876
+05_061,0,0,box size,0.2,-0.72604512
+05_061,0,0,box size,0.3,-0.84491327
+05_061,0,0,box size,0.5,0.63693893
+05_062,0,0,box size,0.1,0.012397619
+05_062,0,0,box size,0.2,-0.020323135
+05_062,0,0,box size,0.3,-0.64027136
+05_062,0,0,box size,0.5,-2.0775055
+05_064,0,0,box size,0.1,0.26247936
+05_064,0,0,box size,0.2,-0.24461471
+05_064,0,0,box size,0.3,-0.57865093
+05_064,0,0,box size,0.5,-2.6940247
+05_065,0,0,box size,0.1,0.48119854
+05_065,0,0,box size,0.2,0.34703849
+05_065,0,0,box size,0.3,0.68116697
+05_065,0,0,box size,0.5,1.7024478
+06_003,0,0,box size,0.1,-0.014777441
+06_003,0,0,box size,0.2,1.1308189
+06_003,0,0,box size,0.3,2.2469713
+06_003,0,0,box size,0.5,8.6115611
+06_006,0,0,box size,0.1,0.87988175
+06_006,0,0,box size,0.2,1.5448765
+06_006,0,0,box size,0.3,-0.090394921
+06_006,0,0,box size,0.5,-0.358284
+06_009,0,0,box size,0.1,0.29703211
+06_009,0,0,box size,0.2,0.65138912
+06_009,0,0,box size,0.3,0.81783774
+06_009,0,0,box size,0.5,-0.95888024
+06_011,0,0,box size,0.1,-0.30458564
+06_011,0,0,box size,0.2,1.8066288
+06_011,0,0,box size,0.3,1.3761263
+06_011,0,0,box size,0.5,4.0916403
+06_0144,1,0,box size,0.1,-0.35682217
+06_0144,1,0,box size,0.2,-0.18895635
+06_0144,1,0,box size,0.3,-0.75998525
+06_0144,1,0,box size,0.5,0.16373042
+06_015,0,0,box size,0.1,1.73922
+06_015,0,0,box size,0.2,0.64262924
+06_015,0,0,box size,0.3,0.87207852
+06_015,0,0,box size,0.5,0.19658276
+06_0153,1,1,box size,0.1,1.4274648
+06_0153,1,1,box size,0.2,1.2684101
+06_0153,1,1,box size,0.3,-0.21632055
+06_0153,1,1,box size,0.5,-2.0413348
+06_017,0,0,box size,0.1,-0.2111826
+06_017,0,0,box size,0.2,1.3265038
+06_017,0,0,box size,0.3,4.2370783
+06_017,0,0,box size,0.5,6.3466147
+06_018,0,0,box size,0.1,1.7601928
+06_018,0,0,box size,0.2,1.4146235
+06_018,0,0,box size,0.3,0.54567848
+06_018,0,0,box size,0.5,2.2074056
+06_020,0,0,box size,0.1,1.935925
+06_020,0,0,box size,0.2,2.4350439
+06_020,0,0,box size,0.3,3.273837
+06_020,0,0,box size,0.5,4.0242991
+06_021,0,0,box size,0.1,2.3968203
+06_021,0,0,box size,0.2,2.0461002
+06_021,0,0,box size,0.3,2.4743032
+06_021,0,0,box size,0.5,1.1135753
+06_022,0,0,box size,0.1,1.1877022
+06_022,0,0,box size,0.2,0.89760776
+06_022,0,0,box size,0.3,-0.18752929
+06_022,0,0,box size,0.5,0.62059667
+06_026,0,0,box size,0.1,0.28209352
+06_026,0,0,box size,0.2,0.072733029
+06_026,0,0,box size,0.3,0.61183853
+06_026,0,0,box size,0.5,-0.2185597
+06_028,0,0,box size,0.1,0.27570031
+06_028,0,0,box size,0.2,-0.074671379
+06_028,0,0,box size,0.3,-0.25904384
+06_028,0,0,box size,0.5,-0.50642124
+06_029,0,0,box size,0.1,3.594051
+06_029,0,0,box size,0.2,5.1720734
+06_029,0,0,box size,0.3,4.9533027
+06_029,0,0,box size,0.5,5.2412915
+06_030,0,0,box size,0.1,-1.0885066
+06_030,0,0,box size,0.2,0.49246114
+06_030,0,0,box size,0.3,0.35363531
+06_030,0,0,box size,0.5,-1.3762733
+07_0006,1,1,box size,0.1,-0.83443908
+07_0006,1,1,box size,0.2,-1.1038747
+07_0006,1,1,box size,0.3,0.036243711
+07_0006,1,1,box size,0.5,0.30125575
+07_0008,1,1,box size,0.1,-2.1152447
+07_0008,1,1,box size,0.2,-1.258915
+07_0008,1,1,box size,0.3,-0.73891684
+07_0008,1,1,box size,0.5,-1.331823
+07_002,0,0,box size,0.1,-0.89864222
+07_002,0,0,box size,0.2,-1.1365495
+07_002,0,0,box size,0.3,-2.4570882
+07_002,0,0,box size,0.5,-3.5516047
+07_0048,1,1,box size,0.1,1.3711627
+07_0048,1,1,box size,0.2,0.72300878
+07_0048,1,1,box size,0.3,0.95350523
+07_0048,1,1,box size,0.5,0.43510586
+07_005,0,0,box size,0.1,-0.0012396963
+07_005,0,0,box size,0.2,1.0905825
+07_005,0,0,box size,0.3,-0.20817941
+07_005,0,0,box size,0.5,0.013489994
+07_008,0,0,box size,0.1,-0.58899821
+07_008,0,0,box size,0.2,-1.6194224
+07_008,0,0,box size,0.3,-1.9814008
+07_008,0,0,box size,0.5,-2.0898566
+08_001,0,0,box size,0.1,-0.1149628
+08_001,0,0,box size,0.2,0.036511647
+08_001,0,0,box size,0.3,-1.1813203
+08_001,0,0,box size,0.5,-0.74410881
+08_002,0,0,box size,0.1,0.54525683
+08_002,0,0,box size,0.2,-0.014939855
+08_002,0,0,box size,0.3,-0.18640602
+08_002,0,0,box size,0.5,0.41052995
+08_004,0,0,box size,0.1,1.1309195
+08_004,0,0,box size,0.2,1.9942237
+08_004,0,0,box size,0.3,2.5046728
+08_004,0,0,box size,0.5,2.8142105
+08_0058,1,1,box size,0.1,0.29212164
+08_0058,1,1,box size,0.2,1.733083
+08_0058,1,1,box size,0.3,0.27630031
+08_0058,1,1,box size,0.5,-0.15992051
+08_006,0,0,box size,0.1,-0.28422534
+08_006,0,0,box size,0.2,-0.44449952
+08_006,0,0,box size,0.3,-0.78879134
+08_006,0,0,box size,0.5,-1.4334689
+08_007,0,0,box size,0.1,0.18440739
+08_007,0,0,box size,0.2,0.058118131
+08_007,0,0,box size,0.3,-0.78248407
+08_007,0,0,box size,0.5,-0.60392149
+08_0077,1,1,box size,0.1,0.25519392
+08_0077,1,1,box size,0.2,0.69798749
+08_0077,1,1,box size,0.3,2.3023194
+08_0077,1,1,box size,0.5,3.1104055
+08_008,0,0,box size,0.1,-1.3927334
+08_008,0,0,box size,0.2,-0.99896073
+08_008,0,0,box size,0.3,-1.6297903
+08_008,0,0,box size,0.5,-1.880611
+08_0080,1,1,box size,0.1,0.42523594
+08_0080,1,1,box size,0.2,0.60034402
+08_0080,1,1,box size,0.3,1.4461021
+08_0080,1,1,box size,0.5,2.7653651
+08_010,0,0,box size,0.1,-0.011972485
+08_010,0,0,box size,0.2,-1.0457095
+08_010,0,0,box size,0.3,-0.91196358
+08_010,0,0,box size,0.5,-1.0137114
+08_011,0,0,box size,0.1,-0.92339345
+08_011,0,0,box size,0.2,-1.0800508
+08_011,0,0,box size,0.3,-0.10035365
+08_011,0,0,box size,0.5,0.044846051
+08_0157,1,1,box size,0.1,-1.0464333
+08_0157,1,1,box size,0.2,-0.029030353
+08_0157,1,1,box size,0.3,0.96268439
+08_0157,1,1,box size,0.5,1.9730564
+08_0158,1,1,box size,0.1,0.29212164
+08_0158,1,1,box size,0.2,1.733083
+08_0158,1,1,box size,0.3,0.27630031
+08_0158,1,1,box size,0.5,-0.15992051
+08_016,0,0,box size,0.1,-0.068427086
+08_016,0,0,box size,0.2,0.57694521
+08_016,0,0,box size,0.3,-0.1974719
+08_016,0,0,box size,0.5,-0.1117687
+08_021,0,0,box size,0.1,-0.36599144
+08_021,0,0,box size,0.2,-0.052092181
+08_021,0,0,box size,0.3,-0.24376043
+08_021,0,0,box size,0.5,1.049492
+08_023,0,0,box size,0.1,-0.86145636
+08_023,0,0,box size,0.2,0.39468673
+08_023,0,0,box size,0.3,1.1618567
+08_023,0,0,box size,0.5,1.4618037
+08_024,0,0,box size,0.1,0.11741839
+08_024,0,0,box size,0.2,0.146882
+08_024,0,0,box size,0.3,0.45792402
+08_024,0,0,box size,0.5,1.2549269
+08_025,0,0,box size,0.1,-0.18817612
+08_025,0,0,box size,0.2,-0.72915439
+08_025,0,0,box size,0.3,-0.79506241
+08_025,0,0,box size,0.5,-1.1178423
+08_028,0,0,box size,0.1,-0.31709948
+08_028,0,0,box size,0.2,-0.58265332
+08_028,0,0,box size,0.3,0.09155975
+08_028,0,0,box size,0.5,0.69042835
+08_029,0,0,box size,0.1,0.31523919
+08_029,0,0,box size,0.2,0.6490749
+08_029,0,0,box size,0.3,0.24539006
+08_029,0,0,box size,0.5,-0.24023182
+08_030,0,0,box size,0.1,-0.25659673
+08_030,0,0,box size,0.2,-0.49748784
+08_030,0,0,box size,0.3,-1.1110845
+08_030,0,0,box size,0.5,0.49032438
+08_032,0,0,box size,0.1,0.45089181
+08_032,0,0,box size,0.2,0.9480751
+08_032,0,0,box size,0.3,0.72217635
+08_032,0,0,box size,0.5,2.1007761
+08_034,0,0,box size,0.1,2.8744616
+08_034,0,0,box size,0.2,2.0187461
+08_034,0,0,box size,0.3,0.76728215
+08_034,0,0,box size,0.5,1.9573972
+08_037,0,0,box size,0.1,-0.98313075
+08_037,0,0,box size,0.2,-1.5201334
+08_037,0,0,box size,0.3,-2.3108586
+08_037,0,0,box size,0.5,-3.2654566
+08_043,0,0,box size,0.1,0.2860742
+08_043,0,0,box size,0.2,0.10776587
+08_043,0,0,box size,0.3,0.45798816
+08_043,0,0,box size,0.5,-0.14431055
+08_045,0,0,box size,0.1,0.4892595
+08_045,0,0,box size,0.2,-0.50815272
+08_045,0,0,box size,0.3,-0.63442638
+08_045,0,0,box size,0.5,-1.1066515
+08_046,0,0,box size,0.1,0.31434733
+08_046,0,0,box size,0.2,0.37417291
+08_046,0,0,box size,0.3,0.84250073
+08_046,0,0,box size,0.5,0.80370964
+08_047,0,0,box size,0.1,0.66767705
+08_047,0,0,box size,0.2,0.27047856
+08_047,0,0,box size,0.3,0.019861884
+08_047,0,0,box size,0.5,-1.0687803
+08_048,0,0,box size,0.1,0.058545116
+08_048,0,0,box size,0.2,-0.16503281
+08_048,0,0,box size,0.3,-0.1793402
+08_048,0,0,box size,0.5,-0.59673774
+09_002,0,0,box size,0.1,-0.2136499
+09_002,0,0,box size,0.2,0.35661449
+09_002,0,0,box size,0.3,0.55390136
+09_002,0,0,box size,0.5,-0.060140935
+09_003,0,0,box size,0.1,-0.31504514
+09_003,0,0,box size,0.2,-1.6046002
+09_003,0,0,box size,0.3,-2.3224418
+09_003,0,0,box size,0.5,-3.9487093
+09_005,0,0,box size,0.1,-0.9914752
+09_005,0,0,box size,0.2,-2.1772314
+09_005,0,0,box size,0.3,-1.5750213
+09_005,0,0,box size,0.5,-2.9894894
+09_007,0,0,box size,0.1,-0.64244535
+09_007,0,0,box size,0.2,1.6706089
+09_007,0,0,box size,0.3,1.6577232
+09_007,0,0,box size,0.5,0.78701465
+10_0038,1,1,box size,0.1,1.2814682
+10_0038,1,1,box size,0.2,2.5283913
+10_0038,1,1,box size,0.3,3.5227759
+10_0038,1,1,box size,0.5,3.761491
+10_004,0,0,box size,0.1,-0.45034454
+10_004,0,0,box size,0.2,-2.2191709
+10_004,0,0,box size,0.3,-2.3761079
+10_004,0,0,box size,0.5,-3.6714214
+10_0042,1,1,box size,0.1,0.817078
+10_0042,1,1,box size,0.2,2.3565182
+10_0042,1,1,box size,0.3,2.0224175
+10_0042,1,1,box size,0.5,4.9779697
+10_005,0,0,box size,0.1,0.52685504
+10_005,0,0,box size,0.2,0.83413262
+10_005,0,0,box size,0.3,0.75930411
+10_005,0,0,box size,0.5,0.58510432
+10_008,0,1,box size,0.1,0.0048587654
+10_008,0,1,box size,0.2,1.478056
+10_008,0,1,box size,0.3,1.2799785
+10_008,0,1,box size,0.5,3.1195496
+10_009,0,1,box size,0.1,0.09979681
+10_009,0,1,box size,0.2,1.0926656
+10_009,0,1,box size,0.3,1.7166044
+10_009,0,1,box size,0.5,2.3024644
+10_011,0,0,box size,0.1,-0.54093399
+10_011,0,0,box size,0.2,-1.6969302
+10_011,0,0,box size,0.3,-3.0129038
+10_011,0,0,box size,0.5,-1.3621892
+11_003,0,0,box size,0.1,0.33010116
+11_003,0,0,box size,0.2,-0.55172259
+11_003,0,0,box size,0.3,-0.9887751
+11_003,0,0,box size,0.5,-0.43858694
+11_004,0,0,box size,0.1,-0.27228647
+11_004,0,0,box size,0.2,-0.23502864
+11_004,0,0,box size,0.3,0.34927705
+11_004,0,0,box size,0.5,0.69758871
+11_005,0,0,box size,0.1,-1.841504
+11_005,0,0,box size,0.2,-1.9064129
+11_005,0,0,box size,0.3,-0.61994199
+11_005,0,0,box size,0.5,1.1946905
+11_006,0,0,box size,0.1,-0.094866586
+11_006,0,0,box size,0.2,-0.21456643
+11_006,0,0,box size,0.3,-0.31356998
+11_006,0,0,box size,0.5,-0.85645882
+12_001,0,0,box size,0.1,-0.035893923
+12_001,0,0,box size,0.2,-0.54395784
+12_001,0,0,box size,0.3,0.0043933301
+12_001,0,0,box size,0.5,0.26845905
+12_004,0,0,box size,0.1,1.7147499
+12_004,0,0,box size,0.2,0.75660292
+12_004,0,0,box size,0.3,0.7277536
+12_004,0,0,box size,0.5,0.66495358
+12_007,0,0,box size,0.1,0.012583912
+12_007,0,0,box size,0.2,-0.71941529
+12_007,0,0,box size,0.3,-0.69502719
+12_007,0,0,box size,0.5,-2.0885185
+12_008,0,0,box size,0.1,-0.47544409
+12_008,0,0,box size,0.2,-1.3719284
+12_008,0,0,box size,0.3,-0.81362724
+12_008,0,0,box size,0.5,-1.3908491
+12_011,0,0,box size,0.1,-0.2216919
+12_011,0,0,box size,0.2,-0.88897156
+12_011,0,0,box size,0.3,-2.2884836
+12_011,0,0,box size,0.5,-3.4951104
+12_012,0,0,box size,0.1,-0.45580854
+12_012,0,0,box size,0.2,0.014383292
+12_012,0,0,box size,0.3,-1.8021026
+12_012,0,0,box size,0.5,-3.2372993
+12_0142,1,0,box size,0.1,-0.1521621
+12_0142,1,0,box size,0.2,-0.48588726
+12_0142,1,0,box size,0.3,1.4199805
+12_0142,1,0,box size,0.5,-1.0962433
+12_015,0,0,box size,0.1,-0.14304998
+12_015,0,0,box size,0.2,-0.29361508
+12_015,0,0,box size,0.3,-0.12261234
+12_015,0,0,box size,0.5,-0.20055209
+12_0151,1,1,box size,0.1,-0.25423073
+12_0151,1,1,box size,0.2,0.98540193
+12_0151,1,1,box size,0.3,2.3053404
+12_0151,1,1,box size,0.5,3.553268
+12_0173,1,1,box size,0.1,0.77219433
+12_0173,1,1,box size,0.2,1.0901367
+12_0173,1,1,box size,0.3,1.700649
+12_0173,1,1,box size,0.5,1.5730502
+12_0174,1,0,box size,0.1,0.25230925
+12_0174,1,0,box size,0.2,0.39361107
+12_0174,1,0,box size,0.3,2.3051063
+12_0174,1,0,box size,0.5,2.9624654
+13_001,0,0,box size,0.1,-1.4578008
+13_001,0,0,box size,0.2,-2.0825615
+13_001,0,0,box size,0.3,-2.0531338
+13_001,0,0,box size,0.5,-2.3444082
+13_005,0,0,box size,0.1,0.86687887
+13_005,0,0,box size,0.2,-0.50595238
+13_005,0,0,box size,0.3,-0.41037308
+13_005,0,0,box size,0.5,-0.42936337
+13_006,0,0,box size,0.1,0.54984916
+13_006,0,0,box size,0.2,-0.17451326
+13_006,0,0,box size,0.3,-0.2319016
+13_006,0,0,box size,0.5,-0.55408266
+01_001,0,0,detector confidence,0.1,1.4527124
+01_001,0,0,detector confidence,0.2,2.1203306
+01_001,0,0,detector confidence,0.3,1.564193
+01_001,0,0,detector confidence,0.5,-0.40798446
+01_0015,1,0,detector confidence,0.1,-0.62945962
+01_0015,1,0,detector confidence,0.2,-1.0625595
+01_0015,1,0,detector confidence,0.3,-1.3449081
+01_0015,1,0,detector confidence,0.5,-1.9872038
+01_0025,1,1,detector confidence,0.1,0.39934152
+01_0025,1,1,detector confidence,0.2,1.1299244
+01_0025,1,1,detector confidence,0.3,1.3352749
+01_0025,1,1,detector confidence,0.5,1.9596043
+01_0027,1,1,detector confidence,0.1,0.30106692
+01_0027,1,1,detector confidence,0.2,0.95970913
+01_0027,1,1,detector confidence,0.3,1.7673062
+01_0027,1,1,detector confidence,0.5,4.6370967
+01_0028,1,1,detector confidence,0.1,0.84348607
+01_0028,1,1,detector confidence,0.2,1.2041619
+01_0028,1,1,detector confidence,0.3,2.4711923
+01_0028,1,1,detector confidence,0.5,3.0073654
+01_004,0,0,detector confidence,0.1,-1.7010725
+01_004,0,0,detector confidence,0.2,-2.6560623
+01_004,0,0,detector confidence,0.3,-4.5311663
+01_004,0,0,detector confidence,0.5,-5.7232641
+01_0051,1,1,detector confidence,0.1,1.0844461
+01_0051,1,1,detector confidence,0.2,1.81839
+01_0051,1,1,detector confidence,0.3,1.902531
+01_0051,1,1,detector confidence,0.5,1.2846259
+01_0052,1,1,detector confidence,0.1,0.43821597
+01_0052,1,1,detector confidence,0.2,0.55889209
+01_0052,1,1,detector confidence,0.3,1.2436637
+01_0052,1,1,detector confidence,0.5,2.9591839
+01_0053,1,1,detector confidence,0.1,-0.0097299164
+01_0053,1,1,detector confidence,0.2,0.65241779
+01_0053,1,1,detector confidence,0.3,1.1716648
+01_0053,1,1,detector confidence,0.5,1.4457648
+01_0055,1,1,detector confidence,0.1,0.92130022
+01_0055,1,1,detector confidence,0.2,1.5488918
+01_0055,1,1,detector confidence,0.3,1.9018634
+01_0055,1,1,detector confidence,0.5,3.7298768
+01_0056,1,1,detector confidence,0.1,1.418355
+01_0056,1,1,detector confidence,0.2,1.7392527
+01_0056,1,1,detector confidence,0.3,2.3397794
+01_0056,1,1,detector confidence,0.5,2.9738948
+01_006,0,0,detector confidence,0.1,0.50408475
+01_006,0,0,detector confidence,0.2,0.57205017
+01_006,0,0,detector confidence,0.3,0.65397725
+01_006,0,0,detector confidence,0.5,0.52837737
+01_0064,1,1,detector confidence,0.1,0.61124218
+01_0064,1,1,detector confidence,0.2,1.6536448
+01_0064,1,1,detector confidence,0.3,2.1276596
+01_0064,1,1,detector confidence,0.5,2.7846187
+01_008,0,0,detector confidence,0.1,-0.71417946
+01_008,0,0,detector confidence,0.2,0.25136735
+01_008,0,0,detector confidence,0.3,0.09411381
+01_008,0,0,detector confidence,0.5,-2.2223313
+01_012,0,0,detector confidence,0.1,-0.66629346
+01_012,0,0,detector confidence,0.2,-0.92707175
+01_012,0,0,detector confidence,0.3,-1.1204106
+01_012,0,0,detector confidence,0.5,-1.0061392
+01_0135,1,0,detector confidence,0.1,-1.0357418
+01_0135,1,0,detector confidence,0.2,-2.0624523
+01_0135,1,0,detector confidence,0.3,-1.7589426
+01_0135,1,0,detector confidence,0.5,-1.2008139
+01_0136,1,0,detector confidence,0.1,-0.010767685
+01_0136,1,0,detector confidence,0.2,-0.90944063
+01_0136,1,0,detector confidence,0.3,-1.5430563
+01_0136,1,0,detector confidence,0.5,-2.5436893
+01_0139,1,1,detector confidence,0.1,0.15146139
+01_0139,1,1,detector confidence,0.2,0.62709246
+01_0139,1,1,detector confidence,0.3,1.6099705
+01_0139,1,1,detector confidence,0.5,3.9557436
+01_0141,1,0,detector confidence,0.1,-0.22557128
+01_0141,1,0,detector confidence,0.2,-0.18161223
+01_0141,1,0,detector confidence,0.3,-1.1441053
+01_0141,1,0,detector confidence,0.5,-1.5145602
+01_0162,1,0,detector confidence,0.1,-0.41978328
+01_0162,1,0,detector confidence,0.2,-0.23351344
+01_0162,1,0,detector confidence,0.3,-0.5437564
+01_0162,1,0,detector confidence,0.5,-1.8464791
+01_0177,1,0,detector confidence,0.1,-0.43882718
+01_0177,1,0,detector confidence,0.2,-1.0092126
+01_0177,1,0,detector confidence,0.3,-1.6095544
+01_0177,1,0,detector confidence,0.5,-2.6816294
+01_018,0,0,detector confidence,0.1,0.27585474
+01_018,0,0,detector confidence,0.2,0.92932786
+01_018,0,0,detector confidence,0.3,0.9836451
+01_018,0,0,detector confidence,0.5,0.16493028
+01_021,0,0,detector confidence,0.1,0.16617417
+01_021,0,0,detector confidence,0.2,0.058333771
+01_021,0,0,detector confidence,0.3,-0.19742997
+01_021,0,0,detector confidence,0.5,-2.0968991
+01_026,0,0,detector confidence,0.1,-0.87512856
+01_026,0,0,detector confidence,0.2,-1.2113943
+01_026,0,0,detector confidence,0.3,-1.3946897
+01_026,0,0,detector confidence,0.5,-2.1772485
+01_027,0,0,detector confidence,0.1,-0.21206724
+01_027,0,0,detector confidence,0.2,0.33753272
+01_027,0,0,detector confidence,0.3,0.24283541
+01_027,0,0,detector confidence,0.5,2.4689469
+01_028,0,0,detector confidence,0.1,1.2894518
+01_028,0,0,detector confidence,0.2,1.6536477
+01_028,0,0,detector confidence,0.3,1.6055945
+01_028,0,0,detector confidence,0.5,0.83218511
+01_030,0,0,detector confidence,0.1,0.16107204
+01_030,0,0,detector confidence,0.2,-0.12710809
+01_030,0,0,detector confidence,0.3,-0.70385082
+01_030,0,0,detector confidence,0.5,0.41709803
+01_032,0,0,detector confidence,0.1,-0.098291879
+01_032,0,0,detector confidence,0.2,-0.61773229
+01_032,0,0,detector confidence,0.3,0.011837337
+01_032,0,0,detector confidence,0.5,0.5911657
+01_034,0,0,detector confidence,0.1,0.56489894
+01_034,0,0,detector confidence,0.2,1.0172759
+01_034,0,0,detector confidence,0.3,0.826993
+01_034,0,0,detector confidence,0.5,0.24848007
+01_038,0,0,detector confidence,0.1,-0.38182728
+01_038,0,0,detector confidence,0.2,-1.2156386
+01_038,0,0,detector confidence,0.3,-2.0766937
+01_038,0,0,detector confidence,0.5,-3.174255
+01_039,0,0,detector confidence,0.1,-1.1296545
+01_039,0,0,detector confidence,0.2,-1.5561485
+01_039,0,0,detector confidence,0.3,-1.7911452
+01_039,0,0,detector confidence,0.5,-2.5931805
+01_040,0,0,detector confidence,0.1,-0.2677379
+01_040,0,0,detector confidence,0.2,-0.51262626
+01_040,0,0,detector confidence,0.3,-0.078398819
+01_040,0,0,detector confidence,0.5,-1.1603011
+01_043,0,0,detector confidence,0.1,-0.658702
+01_043,0,0,detector confidence,0.2,-1.918929
+01_043,0,0,detector confidence,0.3,-3.5523288
+01_043,0,0,detector confidence,0.5,-4.3731455
+01_045,0,0,detector confidence,0.1,-1.4071113
+01_045,0,0,detector confidence,0.2,-1.4547691
+01_045,0,0,detector confidence,0.3,-1.5419359
+01_045,0,0,detector confidence,0.5,-1.7436945
+01_047,0,0,detector confidence,0.1,-0.6902062
+01_047,0,0,detector confidence,0.2,-0.85142205
+01_047,0,0,detector confidence,0.3,-0.60483816
+01_047,0,0,detector confidence,0.5,-1.0057207
+01_050,0,0,detector confidence,0.1,0.61367742
+01_050,0,0,detector confidence,0.2,0.19025592
+01_050,0,0,detector confidence,0.3,-0.11750399
+01_050,0,0,detector confidence,0.5,-2.3987295
+01_052,0,0,detector confidence,0.1,-0.16165664
+01_052,0,0,detector confidence,0.2,-0.98550762
+01_052,0,0,detector confidence,0.3,-1.8106562
+01_052,0,0,detector confidence,0.5,-1.8738817
+01_053,0,0,detector confidence,0.1,1.0620165
+01_053,0,0,detector confidence,0.2,0.3376381
+01_053,0,0,detector confidence,0.3,1.2874294
+01_053,0,0,detector confidence,0.5,1.1547873
+01_055,0,0,detector confidence,0.1,-0.34970136
+01_055,0,0,detector confidence,0.2,-0.036342382
+01_055,0,0,detector confidence,0.3,0.42398385
+01_055,0,0,detector confidence,0.5,1.1610588
+01_056,0,0,detector confidence,0.1,-0.76023765
+01_056,0,0,detector confidence,0.2,-0.39427116
+01_056,0,0,detector confidence,0.3,-1.1238421
+01_056,0,0,detector confidence,0.5,-2.563868
+01_057,0,0,detector confidence,0.1,-0.92302861
+01_057,0,0,detector confidence,0.2,-0.7583371
+01_057,0,0,detector confidence,0.3,-1.1775038
+01_057,0,0,detector confidence,0.5,-2.1425966
+01_058,0,0,detector confidence,0.1,-0.49269042
+01_058,0,0,detector confidence,0.2,-0.85867318
+01_058,0,0,detector confidence,0.3,-2.0246868
+01_058,0,0,detector confidence,0.5,-3.0787774
+01_059,0,0,detector confidence,0.1,0.16494396
+01_059,0,0,detector confidence,0.2,-0.40637123
+01_059,0,0,detector confidence,0.3,-0.98289308
+01_059,0,0,detector confidence,0.5,-1.0037045
+01_061,0,0,detector confidence,0.1,-0.047302163
+01_061,0,0,detector confidence,0.2,0.15315828
+01_061,0,0,detector confidence,0.3,-0.058369693
+01_061,0,0,detector confidence,0.5,-0.75037152
+01_064,0,0,detector confidence,0.1,-0.7899583
+01_064,0,0,detector confidence,0.2,-1.7082679
+01_064,0,0,detector confidence,0.3,-1.5350747
+01_064,0,0,detector confidence,0.5,-3.4083418
+01_065,0,0,detector confidence,0.1,-0.1374921
+01_065,0,0,detector confidence,0.2,-1.1891236
+01_065,0,0,detector confidence,0.3,-1.6219971
+01_065,0,0,detector confidence,0.5,-2.1345445
+01_071,0,0,detector confidence,0.1,0.35070811
+01_071,0,0,detector confidence,0.2,0.80750919
+01_071,0,0,detector confidence,0.3,0.7470802
+01_071,0,0,detector confidence,0.5,0.086530432
+01_072,0,0,detector confidence,0.1,-0.47459499
+01_072,0,0,detector confidence,0.2,-0.6857794
+01_072,0,0,detector confidence,0.3,-1.6125668
+01_072,0,0,detector confidence,0.5,-1.0631586
+01_074,0,0,detector confidence,0.1,-0.43109185
+01_074,0,0,detector confidence,0.2,-1.0142774
+01_074,0,0,detector confidence,0.3,-0.95876014
+01_074,0,0,detector confidence,0.5,-1.7263335
+01_075,0,0,detector confidence,0.1,-0.008975404
+01_075,0,0,detector confidence,0.2,-0.74935068
+01_075,0,0,detector confidence,0.3,-0.78251948
+01_075,0,0,detector confidence,0.5,-2.0857562
+01_076,0,0,detector confidence,0.1,0.78367697
+01_076,0,0,detector confidence,0.2,0.79361755
+01_076,0,0,detector confidence,0.3,0.1934753
+01_076,0,0,detector confidence,0.5,0.95124768
+01_077,0,0,detector confidence,0.1,0.79447402
+01_077,0,0,detector confidence,0.2,0.66386871
+01_077,0,0,detector confidence,0.3,0.53536165
+01_077,0,0,detector confidence,0.5,-0.70291658
+01_078,0,0,detector confidence,0.1,0.0049313016
+01_078,0,0,detector confidence,0.2,0.21945659
+01_078,0,0,detector confidence,0.3,0.65313826
+01_078,0,0,detector confidence,0.5,0.66508422
+01_079,0,0,detector confidence,0.1,-0.56063067
+01_079,0,0,detector confidence,0.2,-1.0900303
+01_079,0,0,detector confidence,0.3,-1.7058282
+01_079,0,0,detector confidence,0.5,-1.3878246
+01_080,0,0,detector confidence,0.1,0.5416547
+01_080,0,0,detector confidence,0.2,0.3639113
+01_080,0,0,detector confidence,0.3,-0.52464127
+01_080,0,0,detector confidence,0.5,-1.5173436
+01_081,0,0,detector confidence,0.1,0.73751602
+01_081,0,0,detector confidence,0.2,0.35061246
+01_081,0,0,detector confidence,0.3,0.84684934
+01_081,0,0,detector confidence,0.5,0.83573842
+01_082,0,0,detector confidence,0.1,-0.30942189
+01_082,0,0,detector confidence,0.2,-0.36916712
+01_082,0,0,detector confidence,0.3,-0.5199997
+01_082,0,0,detector confidence,0.5,-0.9279237
+02_001,0,0,detector confidence,0.1,-0.85454791
+02_001,0,0,detector confidence,0.2,-0.87167315
+02_001,0,0,detector confidence,0.3,-1.9861839
+02_001,0,0,detector confidence,0.5,-2.0265621
+02_003,0,0,detector confidence,0.1,0.29204595
+02_003,0,0,detector confidence,0.2,0.21447264
+02_003,0,0,detector confidence,0.3,-0.059917245
+02_003,0,0,detector confidence,0.5,-2.2157866
+02_007,0,0,detector confidence,0.1,-0.7005529
+02_007,0,0,detector confidence,0.2,-2.0203249
+02_007,0,0,detector confidence,0.3,-2.7751611
+02_007,0,0,detector confidence,0.5,-6.282214
+02_008,0,0,detector confidence,0.1,-0.64409827
+02_008,0,0,detector confidence,0.2,-1.2602702
+02_008,0,0,detector confidence,0.3,-3.5946767
+02_008,0,0,detector confidence,0.5,-5.2457649
+02_009,0,0,detector confidence,0.1,-0.30398891
+02_009,0,0,detector confidence,0.2,-1.0752324
+02_009,0,0,detector confidence,0.3,-2.0539609
+02_009,0,0,detector confidence,0.5,-4.1067419
+02_012,0,0,detector confidence,0.1,-0.68003177
+02_012,0,0,detector confidence,0.2,-2.5016633
+02_012,0,0,detector confidence,0.3,-3.1547231
+02_012,0,0,detector confidence,0.5,-4.8048685
+02_015,0,0,detector confidence,0.1,-0.93398303
+02_015,0,0,detector confidence,0.2,-2.0083035
+02_015,0,0,detector confidence,0.3,-2.7256845
+02_015,0,0,detector confidence,0.5,-5.7101952
+02_0161,1,1,detector confidence,0.1,0.49721084
+02_0161,1,1,detector confidence,0.2,1.279428
+02_0161,1,1,detector confidence,0.3,1.3758873
+02_0161,1,1,detector confidence,0.5,2.444053
+03_002,0,1,detector confidence,0.1,0.73120448
+03_002,0,1,detector confidence,0.2,-0.54615485
+03_002,0,1,detector confidence,0.3,1.9143217
+03_002,0,1,detector confidence,0.5,3.4240285
+03_0031,1,1,detector confidence,0.1,-0.065940011
+03_0031,1,1,detector confidence,0.2,0.66956935
+03_0031,1,1,detector confidence,0.3,0.93064664
+03_0031,1,1,detector confidence,0.5,4.8156481
+03_0032,1,1,detector confidence,0.1,-0.11772455
+03_0032,1,1,detector confidence,0.2,0.90798941
+03_0032,1,1,detector confidence,0.3,2.9695835
+03_0032,1,1,detector confidence,0.5,3.5448228
+03_0033,1,1,detector confidence,0.1,0.59489766
+03_0033,1,1,detector confidence,0.2,1.3028108
+03_0033,1,1,detector confidence,0.3,1.0220197
+03_0033,1,1,detector confidence,0.5,1.9239428
+03_005,0,0,detector confidence,0.1,-1.445237
+03_005,0,0,detector confidence,0.2,-1.4042013
+03_005,0,0,detector confidence,0.3,-1.7519316
+03_005,0,0,detector confidence,0.5,-2.0319077
+03_0059,1,1,detector confidence,0.1,0.27036844
+03_0059,1,1,detector confidence,0.2,1.9130031
+03_0059,1,1,detector confidence,0.3,3.2032674
+03_0059,1,1,detector confidence,0.5,3.9997406
+04_0004,1,1,detector confidence,0.1,0.6038891
+04_0004,1,1,detector confidence,0.2,1.9156934
+04_0004,1,1,detector confidence,0.3,2.1166575
+04_0004,1,1,detector confidence,0.5,4.1616433
+04_0011,1,1,detector confidence,0.1,0.46154936
+04_0011,1,1,detector confidence,0.2,0.90577882
+04_0011,1,1,detector confidence,0.3,1.4680915
+04_0011,1,1,detector confidence,0.5,1.6845721
+04_0012,1,1,detector confidence,0.1,2.364728
+04_0012,1,1,detector confidence,0.2,2.5442634
+04_0012,1,1,detector confidence,0.3,2.8871812
+04_0012,1,1,detector confidence,0.5,3.8050431
+04_002,0,0,detector confidence,0.1,-1.2120251
+04_002,0,0,detector confidence,0.2,-2.0639449
+04_002,0,0,detector confidence,0.3,-2.5030009
+04_002,0,0,detector confidence,0.5,-4.5898237
+04_0046,1,1,detector confidence,0.1,0.49330534
+04_0046,1,1,detector confidence,0.2,1.3428356
+04_0046,1,1,detector confidence,0.3,2.3177281
+04_0046,1,1,detector confidence,0.5,3.1742413
+04_005,0,0,detector confidence,0.1,-0.64154418
+04_005,0,0,detector confidence,0.2,-1.3537026
+04_005,0,0,detector confidence,0.3,-0.48335532
+04_005,0,0,detector confidence,0.5,-0.77253447
+04_007,0,1,detector confidence,0.1,0.95729244
+04_007,0,1,detector confidence,0.2,1.7673395
+04_007,0,1,detector confidence,0.3,2.7016769
+04_007,0,1,detector confidence,0.5,3.7304583
+04_008,0,0,detector confidence,0.1,-0.31006354
+04_008,0,0,detector confidence,0.2,-1.5113685
+04_008,0,0,detector confidence,0.3,-1.7972358
+04_008,0,0,detector confidence,0.5,-3.8468249
+04_011,0,1,detector confidence,0.1,1.5091961
+04_011,0,1,detector confidence,0.2,2.1731215
+04_011,0,1,detector confidence,0.3,2.2343263
+04_011,0,1,detector confidence,0.5,4.3578788
+04_014,0,1,detector confidence,0.1,0.5628132
+04_014,0,1,detector confidence,0.2,1.0168265
+04_014,0,1,detector confidence,0.3,2.3031058
+04_014,0,1,detector confidence,0.5,4.3655222
+04_016,0,0,detector confidence,0.1,-0.35148604
+04_016,0,0,detector confidence,0.2,0.2159896
+04_016,0,0,detector confidence,0.3,0.27024162
+04_016,0,0,detector confidence,0.5,2.4082915
+04_017,0,0,detector confidence,0.1,1.0149902
+04_017,0,0,detector confidence,0.2,2.235598
+04_017,0,0,detector confidence,0.3,0.87707956
+04_017,0,0,detector confidence,0.5,0.14678444
+04_018,0,0,detector confidence,0.1,-0.57560478
+04_018,0,0,detector confidence,0.2,-0.83142212
+04_018,0,0,detector confidence,0.3,0.074727441
+04_018,0,0,detector confidence,0.5,-2.4468993
+05_0017,1,1,detector confidence,0.1,-2.537123
+05_0017,1,1,detector confidence,0.2,-3.1440515
+05_0017,1,1,detector confidence,0.3,-5.0734124
+05_0017,1,1,detector confidence,0.5,-2.9114522
+05_0019,1,1,detector confidence,0.1,0.19771883
+05_0019,1,1,detector confidence,0.2,0.60056411
+05_0019,1,1,detector confidence,0.3,1.1261509
+05_0019,1,1,detector confidence,0.5,1.1788394
+05_0023,1,1,detector confidence,0.1,0.84949529
+05_0023,1,1,detector confidence,0.2,0.93463773
+05_0023,1,1,detector confidence,0.3,0.3785153
+05_0023,1,1,detector confidence,0.5,3.1260702
+05_004,0,0,detector confidence,0.1,1.0739864
+05_004,0,0,detector confidence,0.2,0.8784546
+05_004,0,0,detector confidence,0.3,1.1655037
+05_004,0,0,detector confidence,0.5,1.8238511
+05_005,0,0,detector confidence,0.1,-0.50875309
+05_005,0,0,detector confidence,0.2,-1.6482211
+05_005,0,0,detector confidence,0.3,0.67578169
+05_005,0,0,detector confidence,0.5,-0.88234706
+05_009,0,0,detector confidence,0.1,2.456521
+05_009,0,0,detector confidence,0.2,2.5568074
+05_009,0,0,detector confidence,0.3,2.5676252
+05_009,0,0,detector confidence,0.5,2.6620027
+05_010,0,0,detector confidence,0.1,2.7696029
+05_010,0,0,detector confidence,0.2,2.6239162
+05_010,0,0,detector confidence,0.3,1.3980734
+05_010,0,0,detector confidence,0.5,-0.88069595
+05_013,0,0,detector confidence,0.1,0.29174273
+05_013,0,0,detector confidence,0.2,-0.43752893
+05_013,0,0,detector confidence,0.3,-1.196201
+05_013,0,0,detector confidence,0.5,-2.9860066
+05_016,0,0,detector confidence,0.1,-0.77797864
+05_016,0,0,detector confidence,0.2,-0.4248439
+05_016,0,0,detector confidence,0.3,-0.83851132
+05_016,0,0,detector confidence,0.5,-2.1291614
+05_018,0,0,detector confidence,0.1,0.12046001
+05_018,0,0,detector confidence,0.2,-0.7197926
+05_018,0,0,detector confidence,0.3,-1.1656877
+05_018,0,0,detector confidence,0.5,-3.5846478
+05_021,0,0,detector confidence,0.1,2.4975857
+05_021,0,0,detector confidence,0.2,2.2659119
+05_021,0,0,detector confidence,0.3,1.9119602
+05_021,0,0,detector confidence,0.5,0.7189691
+05_023,0,0,detector confidence,0.1,-1.2474398
+05_023,0,0,detector confidence,0.2,-0.40113658
+05_023,0,0,detector confidence,0.3,0.42117459
+05_023,0,0,detector confidence,0.5,1.850366
+05_025,0,0,detector confidence,0.1,0.3916476
+05_025,0,0,detector confidence,0.2,-0.16251738
+05_025,0,0,detector confidence,0.3,-0.41254303
+05_025,0,0,detector confidence,0.5,-2.3205345
+05_026,0,0,detector confidence,0.1,0.49679918
+05_026,0,0,detector confidence,0.2,0.52787239
+05_026,0,0,detector confidence,0.3,0.47447056
+05_026,0,0,detector confidence,0.5,-1.1911886
+05_028,0,0,detector confidence,0.1,0.099443876
+05_028,0,0,detector confidence,0.2,-1.4541081
+05_028,0,0,detector confidence,0.3,-1.1566776
+05_028,0,0,detector confidence,0.5,-2.6244748
+05_030,0,0,detector confidence,0.1,-0.54296597
+05_030,0,0,detector confidence,0.2,-0.79427011
+05_030,0,0,detector confidence,0.3,-0.42948489
+05_030,0,0,detector confidence,0.5,-0.60955205
+05_033,0,0,detector confidence,0.1,1.0408427
+05_033,0,0,detector confidence,0.2,0.45898409
+05_033,0,0,detector confidence,0.3,0.010622812
+05_033,0,0,detector confidence,0.5,-0.42738501
+05_034,0,0,detector confidence,0.1,-0.4820446
+05_034,0,0,detector confidence,0.2,-0.16710458
+05_034,0,0,detector confidence,0.3,-0.25213007
+05_034,0,0,detector confidence,0.5,0.71943502
+05_038,0,0,detector confidence,0.1,0.035821285
+05_038,0,0,detector confidence,0.2,-0.30609111
+05_038,0,0,detector confidence,0.3,-0.75194862
+05_038,0,0,detector confidence,0.5,-2.4688936
+05_039,0,0,detector confidence,0.1,-0.68534735
+05_039,0,0,detector confidence,0.2,-0.86773803
+05_039,0,0,detector confidence,0.3,-1.1299904
+05_039,0,0,detector confidence,0.5,-0.70502277
+05_041,0,0,detector confidence,0.1,-0.090217426
+05_041,0,0,detector confidence,0.2,-1.0922301
+05_041,0,0,detector confidence,0.3,-1.4781616
+05_041,0,0,detector confidence,0.5,-2.3695321
+05_043,0,0,detector confidence,0.1,-0.77709924
+05_043,0,0,detector confidence,0.2,-1.4431198
+05_043,0,0,detector confidence,0.3,-0.30232444
+05_043,0,0,detector confidence,0.5,-1.3737703
+05_044,0,0,detector confidence,0.1,-0.49840728
+05_044,0,0,detector confidence,0.2,-1.3787312
+05_044,0,0,detector confidence,0.3,-1.289251
+05_044,0,0,detector confidence,0.5,-0.59260039
+05_045,0,0,detector confidence,0.1,-0.17691344
+05_045,0,0,detector confidence,0.2,-1.3066803
+05_045,0,0,detector confidence,0.3,-0.49745652
+05_045,0,0,detector confidence,0.5,0.81646183
+05_048,0,0,detector confidence,0.1,-0.31812248
+05_048,0,0,detector confidence,0.2,-0.12327546
+05_048,0,0,detector confidence,0.3,-1.1547066
+05_048,0,0,detector confidence,0.5,-3.7342137
+05_049,0,0,detector confidence,0.1,-0.4097371
+05_049,0,0,detector confidence,0.2,0.76941846
+05_049,0,0,detector confidence,0.3,0.044739898
+05_049,0,0,detector confidence,0.5,1.2353449
+05_054,0,0,detector confidence,0.1,0.38837326
+05_054,0,0,detector confidence,0.2,-0.13847521
+05_054,0,0,detector confidence,0.3,-1.5575492
+05_054,0,0,detector confidence,0.5,-1.8104483
+05_056,0,0,detector confidence,0.1,-0.0067437736
+05_056,0,0,detector confidence,0.2,-0.57883833
+05_056,0,0,detector confidence,0.3,-1.9130873
+05_056,0,0,detector confidence,0.5,-3.6063357
+05_057,0,0,detector confidence,0.1,-0.84995551
+05_057,0,0,detector confidence,0.2,-1.8353899
+05_057,0,0,detector confidence,0.3,-2.0017677
+05_057,0,0,detector confidence,0.5,-3.5101698
+05_058,0,0,detector confidence,0.1,-0.53208648
+05_058,0,0,detector confidence,0.2,-1.3911213
+05_058,0,0,detector confidence,0.3,-2.987728
+05_058,0,0,detector confidence,0.5,-4.401341
+05_060,0,0,detector confidence,0.1,0.078055697
+05_060,0,0,detector confidence,0.2,-0.53764918
+05_060,0,0,detector confidence,0.3,-0.95457061
+05_060,0,0,detector confidence,0.5,-1.538631
+05_061,0,0,detector confidence,0.1,-0.1963373
+05_061,0,0,detector confidence,0.2,-0.92201431
+05_061,0,0,detector confidence,0.3,-1.4284231
+05_061,0,0,detector confidence,0.5,-3.2791617
+05_062,0,0,detector confidence,0.1,0.13388661
+05_062,0,0,detector confidence,0.2,-0.27590866
+05_062,0,0,detector confidence,0.3,-1.899362
+05_062,0,0,detector confidence,0.5,-2.5330019
+05_064,0,0,detector confidence,0.1,-0.24029692
+05_064,0,0,detector confidence,0.2,-1.6399565
+05_064,0,0,detector confidence,0.3,-2.7798236
+05_064,0,0,detector confidence,0.5,-4.4505602
+05_065,0,0,detector confidence,0.1,-0.2993259
+05_065,0,0,detector confidence,0.2,-0.0017087494
+05_065,0,0,detector confidence,0.3,1.1512628
+05_065,0,0,detector confidence,0.5,0.39454783
+06_003,0,0,detector confidence,0.1,0.013070427
+06_003,0,0,detector confidence,0.2,0.21959749
+06_003,0,0,detector confidence,0.3,1.6132216
+06_003,0,0,detector confidence,0.5,1.9555789
+06_006,0,0,detector confidence,0.1,-2.0069455
+06_006,0,0,detector confidence,0.2,-1.3112433
+06_006,0,0,detector confidence,0.3,-2.0273623
+06_006,0,0,detector confidence,0.5,-6.2677093
+06_009,0,0,detector confidence,0.1,0.15161404
+06_009,0,0,detector confidence,0.2,0.29753967
+06_009,0,0,detector confidence,0.3,-0.086697044
+06_009,0,0,detector confidence,0.5,-1.2825409
+06_011,0,0,detector confidence,0.1,-0.53635934
+06_011,0,0,detector confidence,0.2,-1.2178937
+06_011,0,0,detector confidence,0.3,-2.2827965
+06_011,0,0,detector confidence,0.5,-0.45902445
+06_0144,1,0,detector confidence,0.1,-0.39835603
+06_0144,1,0,detector confidence,0.2,0.30200542
+06_0144,1,0,detector confidence,0.3,-0.11824866
+06_0144,1,0,detector confidence,0.5,-2.9808989
+06_015,0,0,detector confidence,0.1,1.6571904
+06_015,0,0,detector confidence,0.2,1.8188361
+06_015,0,0,detector confidence,0.3,0.79856976
+06_015,0,0,detector confidence,0.5,0.2729763
+06_0153,1,1,detector confidence,0.1,2.7463198
+06_0153,1,1,detector confidence,0.2,3.2534441
+06_0153,1,1,detector confidence,0.3,3.4502493
+06_0153,1,1,detector confidence,0.5,3.2721293
+06_017,0,0,detector confidence,0.1,0.038812049
+06_017,0,0,detector confidence,0.2,-0.97981504
+06_017,0,0,detector confidence,0.3,0.12778059
+06_017,0,0,detector confidence,0.5,-3.5777016
+06_018,0,0,detector confidence,0.1,-0.13305092
+06_018,0,0,detector confidence,0.2,-1.5887561
+06_018,0,0,detector confidence,0.3,-2.3785246
+06_018,0,0,detector confidence,0.5,-3.5738957
+06_020,0,0,detector confidence,0.1,-0.28582413
+06_020,0,0,detector confidence,0.2,0.93089356
+06_020,0,0,detector confidence,0.3,1.4635028
+06_020,0,0,detector confidence,0.5,1.8748195
+06_021,0,0,detector confidence,0.1,2.3968203
+06_021,0,0,detector confidence,0.2,2.1093516
+06_021,0,0,detector confidence,0.3,0.80434339
+06_021,0,0,detector confidence,0.5,0.69866756
+06_022,0,0,detector confidence,0.1,-0.32482153
+06_022,0,0,detector confidence,0.2,-0.5234597
+06_022,0,0,detector confidence,0.3,-1.3016962
+06_022,0,0,detector confidence,0.5,-2.566085
+06_026,0,0,detector confidence,0.1,-0.059958737
+06_026,0,0,detector confidence,0.2,-1.5282486
+06_026,0,0,detector confidence,0.3,0.12350603
+06_026,0,0,detector confidence,0.5,-2.4478019
+06_028,0,0,detector confidence,0.1,-0.31392127
+06_028,0,0,detector confidence,0.2,-0.72892124
+06_028,0,0,detector confidence,0.3,-1.1344222
+06_028,0,0,detector confidence,0.5,-2.4792319
+06_029,0,0,detector confidence,0.1,-0.014398397
+06_029,0,0,detector confidence,0.2,5.1720734
+06_029,0,0,detector confidence,0.3,5.1842326
+06_029,0,0,detector confidence,0.5,2.3351868
+06_030,0,0,detector confidence,0.1,-0.16313818
+06_030,0,0,detector confidence,0.2,0.13421532
+06_030,0,0,detector confidence,0.3,1.6377303
+06_030,0,0,detector confidence,0.5,1.4549703
+07_0006,1,1,detector confidence,0.1,0.35948262
+07_0006,1,1,detector confidence,0.2,0.35688109
+07_0006,1,1,detector confidence,0.3,2.1317188
+07_0006,1,1,detector confidence,0.5,2.7701764
+07_0008,1,1,detector confidence,0.1,0.78583497
+07_0008,1,1,detector confidence,0.2,1.0095935
+07_0008,1,1,detector confidence,0.3,0.91032197
+07_0008,1,1,detector confidence,0.5,-0.019130242
+07_002,0,0,detector confidence,0.1,-0.86047942
+07_002,0,0,detector confidence,0.2,-2.4999745
+07_002,0,0,detector confidence,0.3,-3.109969
+07_002,0,0,detector confidence,0.5,-3.6779856
+07_0048,1,1,detector confidence,0.1,0.14291633
+07_0048,1,1,detector confidence,0.2,-0.099444813
+07_0048,1,1,detector confidence,0.3,1.2197091
+07_0048,1,1,detector confidence,0.5,2.1171944
+07_005,0,0,detector confidence,0.1,-0.9998789
+07_005,0,0,detector confidence,0.2,-1.1902346
+07_005,0,0,detector confidence,0.3,-1.7735337
+07_005,0,0,detector confidence,0.5,-1.3297819
+07_008,0,0,detector confidence,0.1,-1.0494833
+07_008,0,0,detector confidence,0.2,-1.8101899
+07_008,0,0,detector confidence,0.3,-2.8060826
+07_008,0,0,detector confidence,0.5,-4.468947
+08_001,0,0,detector confidence,0.1,-0.33496459
+08_001,0,0,detector confidence,0.2,-1.1132426
+08_001,0,0,detector confidence,0.3,-2.1140134
+08_001,0,0,detector confidence,0.5,-2.9858193
+08_002,0,0,detector confidence,0.1,-0.43175569
+08_002,0,0,detector confidence,0.2,0.21656004
+08_002,0,0,detector confidence,0.3,-0.88607222
+08_002,0,0,detector confidence,0.5,1.3318038
+08_004,0,0,detector confidence,0.1,-0.24216539
+08_004,0,0,detector confidence,0.2,0.22337064
+08_004,0,0,detector confidence,0.3,-0.36491852
+08_004,0,0,detector confidence,0.5,-0.80177196
+08_0058,1,1,detector confidence,0.1,0.82032709
+08_0058,1,1,detector confidence,0.2,1.7573124
+08_0058,1,1,detector confidence,0.3,2.4779986
+08_0058,1,1,detector confidence,0.5,3.8520319
+08_006,0,0,detector confidence,0.1,-0.73892029
+08_006,0,0,detector confidence,0.2,-1.3823065
+08_006,0,0,detector confidence,0.3,-2.2912072
+08_006,0,0,detector confidence,0.5,-2.6607388
+08_007,0,0,detector confidence,0.1,0.20593792
+08_007,0,0,detector confidence,0.2,-0.33203864
+08_007,0,0,detector confidence,0.3,-0.32642656
+08_007,0,0,detector confidence,0.5,-1.4148114
+08_0077,1,1,detector confidence,0.1,0.31018871
+08_0077,1,1,detector confidence,0.2,0.70888948
+08_0077,1,1,detector confidence,0.3,0.49420964
+08_0077,1,1,detector confidence,0.5,0.96726226
+08_008,0,0,detector confidence,0.1,-0.69721061
+08_008,0,0,detector confidence,0.2,-1.3145625
+08_008,0,0,detector confidence,0.3,-3.0218572
+08_008,0,0,detector confidence,0.5,-4.659392
+08_0080,1,1,detector confidence,0.1,0.45316375
+08_0080,1,1,detector confidence,0.2,0.35831827
+08_0080,1,1,detector confidence,0.3,0.42075239
+08_0080,1,1,detector confidence,0.5,1.9116156
+08_010,0,0,detector confidence,0.1,0.10036122
+08_010,0,0,detector confidence,0.2,0.024538585
+08_010,0,0,detector confidence,0.3,-0.4608662
+08_010,0,0,detector confidence,0.5,-1.688151
+08_011,0,0,detector confidence,0.1,-0.24471445
+08_011,0,0,detector confidence,0.2,-1.0394615
+08_011,0,0,detector confidence,0.3,-0.68366369
+08_011,0,0,detector confidence,0.5,1.6190418
+08_0157,1,1,detector confidence,0.1,0.49444994
+08_0157,1,1,detector confidence,0.2,0.70866137
+08_0157,1,1,detector confidence,0.3,1.5162759
+08_0157,1,1,detector confidence,0.5,2.9108381
+08_0158,1,1,detector confidence,0.1,0.82032709
+08_0158,1,1,detector confidence,0.2,1.7573124
+08_0158,1,1,detector confidence,0.3,2.4779986
+08_0158,1,1,detector confidence,0.5,3.8520319
+08_016,0,0,detector confidence,0.1,-0.69186437
+08_016,0,0,detector confidence,0.2,-1.0424357
+08_016,0,0,detector confidence,0.3,-2.0211041
+08_016,0,0,detector confidence,0.5,-3.6743864
+08_021,0,0,detector confidence,0.1,-0.23653028
+08_021,0,0,detector confidence,0.2,-0.42670306
+08_021,0,0,detector confidence,0.3,-0.32399866
+08_021,0,0,detector confidence,0.5,1.5697368
+08_023,0,0,detector confidence,0.1,-0.41036809
+08_023,0,0,detector confidence,0.2,-1.1222481
+08_023,0,0,detector confidence,0.3,-1.8210759
+08_023,0,0,detector confidence,0.5,-3.100278
+08_024,0,0,detector confidence,0.1,-0.33647347
+08_024,0,0,detector confidence,0.2,1.2020345
+08_024,0,0,detector confidence,0.3,1.1207429
+08_024,0,0,detector confidence,0.5,0.3086496
+08_025,0,0,detector confidence,0.1,1.0810423
+08_025,0,0,detector confidence,0.2,1.3326339
+08_025,0,0,detector confidence,0.3,2.7848155
+08_025,0,0,detector confidence,0.5,3.4229612
+08_028,0,0,detector confidence,0.1,-0.28435207
+08_028,0,0,detector confidence,0.2,-0.77611594
+08_028,0,0,detector confidence,0.3,-0.55745375
+08_028,0,0,detector confidence,0.5,-1.0398795
+08_029,0,0,detector confidence,0.1,0.31523919
+08_029,0,0,detector confidence,0.2,0.10840634
+08_029,0,0,detector confidence,0.3,-0.35604877
+08_029,0,0,detector confidence,0.5,0.097308509
+08_030,0,0,detector confidence,0.1,-0.37517814
+08_030,0,0,detector confidence,0.2,-0.59699127
+08_030,0,0,detector confidence,0.3,-1.3014552
+08_030,0,0,detector confidence,0.5,-3.2843693
+08_032,0,0,detector confidence,0.1,-0.76944997
+08_032,0,0,detector confidence,0.2,-1.5599859
+08_032,0,0,detector confidence,0.3,-2.5479725
+08_032,0,0,detector confidence,0.5,-3.1890291
+08_034,0,0,detector confidence,0.1,2.8744616
+08_034,0,0,detector confidence,0.2,2.6180891
+08_034,0,0,detector confidence,0.3,0.36116338
+08_034,0,0,detector confidence,0.5,1.4573839
+08_037,0,0,detector confidence,0.1,-1.2083623
+08_037,0,0,detector confidence,0.2,-1.3626782
+08_037,0,0,detector confidence,0.3,-2.0480654
+08_037,0,0,detector confidence,0.5,-3.6770911
+08_043,0,0,detector confidence,0.1,0.18581982
+08_043,0,0,detector confidence,0.2,-0.14507328
+08_043,0,0,detector confidence,0.3,-1.1877725
+08_043,0,0,detector confidence,0.5,-1.0701877
+08_045,0,0,detector confidence,0.1,-0.55203441
+08_045,0,0,detector confidence,0.2,-0.30338533
+08_045,0,0,detector confidence,0.3,-0.25992237
+08_045,0,0,detector confidence,0.5,-2.2615071
+08_046,0,0,detector confidence,0.1,0.31434733
+08_046,0,0,detector confidence,0.2,0.062399619
+08_046,0,0,detector confidence,0.3,0.12332297
+08_046,0,0,detector confidence,0.5,-0.06339251
+08_047,0,0,detector confidence,0.1,0.2671523
+08_047,0,0,detector confidence,0.2,0.052309226
+08_047,0,0,detector confidence,0.3,0.036481122
+08_047,0,0,detector confidence,0.5,-0.81672324
+08_048,0,0,detector confidence,0.1,-0.075325061
+08_048,0,0,detector confidence,0.2,0.36591
+08_048,0,0,detector confidence,0.3,-0.50759507
+08_048,0,0,detector confidence,0.5,0.27425089
+09_002,0,0,detector confidence,0.1,-0.53822186
+09_002,0,0,detector confidence,0.2,-1.081066
+09_002,0,0,detector confidence,0.3,-1.8980011
+09_002,0,0,detector confidence,0.5,-0.76095061
+09_003,0,0,detector confidence,0.1,-1.0002265
+09_003,0,0,detector confidence,0.2,-1.7916511
+09_003,0,0,detector confidence,0.3,-2.4975113
+09_003,0,0,detector confidence,0.5,-5.3132495
+09_005,0,0,detector confidence,0.1,-0.9914752
+09_005,0,0,detector confidence,0.2,-1.1900675
+09_005,0,0,detector confidence,0.3,-2.7840742
+09_005,0,0,detector confidence,0.5,-2.7094778
+09_007,0,0,detector confidence,0.1,-0.5767311
+09_007,0,0,detector confidence,0.2,-1.3576459
+09_007,0,0,detector confidence,0.3,-2.0896551
+09_007,0,0,detector confidence,0.5,-4.6457694
+10_0038,1,1,detector confidence,0.1,1.1498844
+10_0038,1,1,detector confidence,0.2,2.0286807
+10_0038,1,1,detector confidence,0.3,2.7022251
+10_0038,1,1,detector confidence,0.5,3.8923269
+10_004,0,0,detector confidence,0.1,-1.332557
+10_004,0,0,detector confidence,0.2,-1.8194001
+10_004,0,0,detector confidence,0.3,-2.4212993
+10_004,0,0,detector confidence,0.5,-3.8533568
+10_0042,1,1,detector confidence,0.1,0.94901532
+10_0042,1,1,detector confidence,0.2,2.0697573
+10_0042,1,1,detector confidence,0.3,2.6716388
+10_0042,1,1,detector confidence,0.5,4.4792959
+10_005,0,0,detector confidence,0.1,0.75769107
+10_005,0,0,detector confidence,0.2,-0.18795652
+10_005,0,0,detector confidence,0.3,-1.4278607
+10_005,0,0,detector confidence,0.5,-0.30676848
+10_008,0,1,detector confidence,0.1,0.82478634
+10_008,0,1,detector confidence,0.2,1.478056
+10_008,0,1,detector confidence,0.3,0.98876756
+10_008,0,1,detector confidence,0.5,3.1795089
+10_009,0,1,detector confidence,0.1,0.34187986
+10_009,0,1,detector confidence,0.2,1.2996908
+10_009,0,1,detector confidence,0.3,2.0261204
+10_009,0,1,detector confidence,0.5,3.125314
+10_011,0,0,detector confidence,0.1,-1.5873757
+10_011,0,0,detector confidence,0.2,-1.3655843
+10_011,0,0,detector confidence,0.3,-1.7595034
+10_011,0,0,detector confidence,0.5,-1.6154241
+11_003,0,0,detector confidence,0.1,0.29989344
+11_003,0,0,detector confidence,0.2,-0.11547482
+11_003,0,0,detector confidence,0.3,0.35735674
+11_003,0,0,detector confidence,0.5,-0.97604187
+11_004,0,0,detector confidence,0.1,0.073236559
+11_004,0,0,detector confidence,0.2,-0.27898479
+11_004,0,0,detector confidence,0.3,-0.20826204
+11_004,0,0,detector confidence,0.5,0.69758871
+11_005,0,0,detector confidence,0.1,1.0490365
+11_005,0,0,detector confidence,0.2,0.58433714
+11_005,0,0,detector confidence,0.3,1.7881513
+11_005,0,0,detector confidence,0.5,-0.71253009
+11_006,0,0,detector confidence,0.1,0.0071402564
+11_006,0,0,detector confidence,0.2,0.026808704
+11_006,0,0,detector confidence,0.3,-0.0051425053
+11_006,0,0,detector confidence,0.5,1.0586811
+12_001,0,0,detector confidence,0.1,-0.65024749
+12_001,0,0,detector confidence,0.2,-1.5185031
+12_001,0,0,detector confidence,0.3,-2.2863342
+12_001,0,0,detector confidence,0.5,-4.8068713
+12_004,0,0,detector confidence,0.1,-0.3403526
+12_004,0,0,detector confidence,0.2,-1.3320181
+12_004,0,0,detector confidence,0.3,-2.7376492
+12_004,0,0,detector confidence,0.5,-0.28006981
+12_007,0,0,detector confidence,0.1,0.0052823439
+12_007,0,0,detector confidence,0.2,-0.33936084
+12_007,0,0,detector confidence,0.3,-0.95758044
+12_007,0,0,detector confidence,0.5,-2.2653998
+12_008,0,0,detector confidence,0.1,-0.35747845
+12_008,0,0,detector confidence,0.2,-2.5771854
+12_008,0,0,detector confidence,0.3,-3.3131177
+12_008,0,0,detector confidence,0.5,-3.7531647
+12_011,0,0,detector confidence,0.1,-0.83329709
+12_011,0,0,detector confidence,0.2,-2.6777168
+12_011,0,0,detector confidence,0.3,-2.6583499
+12_011,0,0,detector confidence,0.5,-4.7370633
+12_012,0,0,detector confidence,0.1,-0.91848214
+12_012,0,0,detector confidence,0.2,-0.9675035
+12_012,0,0,detector confidence,0.3,-1.3472017
+12_012,0,0,detector confidence,0.5,-2.4481113
+12_0142,1,0,detector confidence,0.1,-0.43706447
+12_0142,1,0,detector confidence,0.2,-1.1361633
+12_0142,1,0,detector confidence,0.3,-1.3623921
+12_0142,1,0,detector confidence,0.5,-2.4234239
+12_015,0,0,detector confidence,0.1,-0.4239597
+12_015,0,0,detector confidence,0.2,-2.1196875
+12_015,0,0,detector confidence,0.3,-2.5773634
+12_015,0,0,detector confidence,0.5,-3.7844422
+12_0151,1,1,detector confidence,0.1,0.55577666
+12_0151,1,1,detector confidence,0.2,0.709631
+12_0151,1,1,detector confidence,0.3,1.0250624
+12_0151,1,1,detector confidence,0.5,1.5599582
+12_0173,1,1,detector confidence,0.1,0.64929781
+12_0173,1,1,detector confidence,0.2,1.2969249
+12_0173,1,1,detector confidence,0.3,2.1167072
+12_0173,1,1,detector confidence,0.5,3.8588721
+12_0174,1,0,detector confidence,0.1,-0.28114544
+12_0174,1,0,detector confidence,0.2,-0.18916079
+12_0174,1,0,detector confidence,0.3,-0.20276045
+12_0174,1,0,detector confidence,0.5,2.3953375
+13_001,0,0,detector confidence,0.1,0.047872454
+13_001,0,0,detector confidence,0.2,-1.3006012
+13_001,0,0,detector confidence,0.3,-1.9086876
+13_001,0,0,detector confidence,0.5,-0.62493295
+13_005,0,0,detector confidence,0.1,0.36466097
+13_005,0,0,detector confidence,0.2,0.095553861
+13_005,0,0,detector confidence,0.3,-1.375614
+13_005,0,0,detector confidence,0.5,1.233263
+13_006,0,0,detector confidence,0.1,-0.051329989
+13_006,0,0,detector confidence,0.2,-0.038847882
+13_006,0,0,detector confidence,0.3,-0.66565566
+13_006,0,0,detector confidence,0.5,-1.8470022
+01_001,0,0,random,0.1,-0.058903984
+01_001,0,0,random,0.2,-0.11532029
+01_001,0,0,random,0.3,-0.25615826
+01_001,0,0,random,0.5,0.18312601
+01_0015,1,0,random,0.1,-0.17265099
+01_0015,1,0,random,0.2,-0.6705171
+01_0015,1,0,random,0.3,-1.1560193
+01_0015,1,0,random,0.5,-1.4692429
+01_0025,1,1,random,0.1,0.24480595
+01_0025,1,1,random,0.2,0.5081756
+01_0025,1,1,random,0.3,0.56356006
+01_0025,1,1,random,0.5,1.3537228
+01_0027,1,1,random,0.1,0.23189299
+01_0027,1,1,random,0.2,0.68569649
+01_0027,1,1,random,0.3,1.1901854
+01_0027,1,1,random,0.5,2.5708065
+01_0028,1,1,random,0.1,0.086077257
+01_0028,1,1,random,0.2,0.36466632
+01_0028,1,1,random,0.3,0.94874773
+01_0028,1,1,random,0.5,1.252467
+01_004,0,0,random,0.1,-0.72058957
+01_004,0,0,random,0.2,-1.3641605
+01_004,0,0,random,0.3,-1.985472
+01_004,0,0,random,0.5,-2.7618871
+01_0051,1,1,random,0.1,0.31325606
+01_0051,1,1,random,0.2,0.62021585
+01_0051,1,1,random,0.3,1.02518
+01_0051,1,1,random,0.5,1.5004706
+01_0052,1,1,random,0.1,0.34235934
+01_0052,1,1,random,0.2,0.89701924
+01_0052,1,1,random,0.3,1.5565906
+01_0052,1,1,random,0.5,2.8172206
+01_0053,1,1,random,0.1,0.30996024
+01_0053,1,1,random,0.2,0.71470123
+01_0053,1,1,random,0.3,1.0989415
+01_0053,1,1,random,0.5,1.7690227
+01_0055,1,1,random,0.1,0.56811547
+01_0055,1,1,random,0.2,0.91068545
+01_0055,1,1,random,0.3,1.3029043
+01_0055,1,1,random,0.5,2.4178977
+01_0056,1,1,random,0.1,0.5185167
+01_0056,1,1,random,0.2,1.0158577
+01_0056,1,1,random,0.3,1.2881832
+01_0056,1,1,random,0.5,2.4809821
+01_006,0,0,random,0.1,0.068106534
+01_006,0,0,random,0.2,0.012437086
+01_006,0,0,random,0.3,0.12968569
+01_006,0,0,random,0.5,-0.030960214
+01_0064,1,1,random,0.1,0.4251589
+01_0064,1,1,random,0.2,0.98703992
+01_0064,1,1,random,0.3,1.7514449
+01_0064,1,1,random,0.5,2.8786826
+01_008,0,0,random,0.1,0.083137947
+01_008,0,0,random,0.2,-0.44485296
+01_008,0,0,random,0.3,-0.86595767
+01_008,0,0,random,0.5,-1.8389424
+01_012,0,0,random,0.1,-0.26470271
+01_012,0,0,random,0.2,-0.49495
+01_012,0,0,random,0.3,-0.76920332
+01_012,0,0,random,0.5,-0.79961343
+01_0135,1,0,random,0.1,-0.20207341
+01_0135,1,0,random,0.2,-0.48369624
+01_0135,1,0,random,0.3,-0.2775552
+01_0135,1,0,random,0.5,-0.51454648
+01_0136,1,0,random,0.1,-0.34341183
+01_0136,1,0,random,0.2,-0.96482137
+01_0136,1,0,random,0.3,-1.5648121
+01_0136,1,0,random,0.5,-2.81098
+01_0139,1,1,random,0.1,0.50593465
+01_0139,1,1,random,0.2,1.3383912
+01_0139,1,1,random,0.3,1.7508664
+01_0139,1,1,random,0.5,2.8813479
+01_0141,1,0,random,0.1,-0.79789549
+01_0141,1,0,random,0.2,-1.1035926
+01_0141,1,0,random,0.3,-1.6615147
+01_0141,1,0,random,0.5,-2.632179
+01_0162,1,0,random,0.1,-0.12632229
+01_0162,1,0,random,0.2,-0.27696814
+01_0162,1,0,random,0.3,-0.47200524
+01_0162,1,0,random,0.5,-1.2390508
+01_0177,1,0,random,0.1,-0.2981252
+01_0177,1,0,random,0.2,-0.42372469
+01_0177,1,0,random,0.3,-0.40785117
+01_0177,1,0,random,0.5,-1.1766612
+01_018,0,0,random,0.1,-0.35064438
+01_018,0,0,random,0.2,-0.57413573
+01_018,0,0,random,0.3,-1.1131549
+01_018,0,0,random,0.5,-1.065122
+01_021,0,0,random,0.1,-0.085058846
+01_021,0,0,random,0.2,-0.26265629
+01_021,0,0,random,0.3,-0.45792099
+01_021,0,0,random,0.5,-1.0717193
+01_026,0,0,random,0.1,-0.35576709
+01_026,0,0,random,0.2,-0.48862492
+01_026,0,0,random,0.3,-1.3750511
+01_026,0,0,random,0.5,-2.0711364
+01_027,0,0,random,0.1,0.22088915
+01_027,0,0,random,0.2,0.22385647
+01_027,0,0,random,0.3,0.52470769
+01_027,0,0,random,0.5,0.53917221
+01_028,0,0,random,0.1,0.085504223
+01_028,0,0,random,0.2,0.41765724
+01_028,0,0,random,0.3,0.37980163
+01_028,0,0,random,0.5,1.1475518
+01_030,0,0,random,0.1,-0.30038769
+01_030,0,0,random,0.2,-0.38655852
+01_030,0,0,random,0.3,-0.72949093
+01_030,0,0,random,0.5,-0.69935975
+01_032,0,0,random,0.1,-0.089869206
+01_032,0,0,random,0.2,-0.85667645
+01_032,0,0,random,0.3,-0.53771912
+01_032,0,0,random,0.5,-1.3391133
+01_034,0,0,random,0.1,0.05368644
+01_034,0,0,random,0.2,-0.22605677
+01_034,0,0,random,0.3,-0.16418328
+01_034,0,0,random,0.5,-0.45870699
+01_038,0,0,random,0.1,-0.59949396
+01_038,0,0,random,0.2,-1.0144672
+01_038,0,0,random,0.3,-1.4946679
+01_038,0,0,random,0.5,-2.6907621
+01_039,0,0,random,0.1,-0.17136326
+01_039,0,0,random,0.2,-0.9047281
+01_039,0,0,random,0.3,-1.0931009
+01_039,0,0,random,0.5,-1.5847905
+01_040,0,0,random,0.1,-0.12634237
+01_040,0,0,random,0.2,-0.16823025
+01_040,0,0,random,0.3,-0.61371805
+01_040,0,0,random,0.5,-1.5727876
+01_043,0,0,random,0.1,-0.48414467
+01_043,0,0,random,0.2,-0.98524648
+01_043,0,0,random,0.3,-1.4642563
+01_043,0,0,random,0.5,-2.4584081
+01_045,0,0,random,0.1,-0.48309044
+01_045,0,0,random,0.2,-1.0054713
+01_045,0,0,random,0.3,-1.3663275
+01_045,0,0,random,0.5,-2.2182252
+01_047,0,0,random,0.1,-0.16310733
+01_047,0,0,random,0.2,-0.09567439
+01_047,0,0,random,0.3,-0.46098556
+01_047,0,0,random,0.5,-1.3139044
+01_050,0,0,random,0.1,-0.40950378
+01_050,0,0,random,0.2,-0.74463355
+01_050,0,0,random,0.3,-1.2901688
+01_050,0,0,random,0.5,-2.6494875
+01_052,0,0,random,0.1,-0.56713606
+01_052,0,0,random,0.2,-0.56496797
+01_052,0,0,random,0.3,-0.99966405
+01_052,0,0,random,0.5,-1.3172908
+01_053,0,0,random,0.1,-0.12997655
+01_053,0,0,random,0.2,0.045768235
+01_053,0,0,random,0.3,0.13900923
+01_053,0,0,random,0.5,-0.66272147
+01_055,0,0,random,0.1,-0.2425861
+01_055,0,0,random,0.2,-0.44278425
+01_055,0,0,random,0.3,-0.53839451
+01_055,0,0,random,0.5,-0.36776586
+01_056,0,0,random,0.1,-0.45927143
+01_056,0,0,random,0.2,-0.69825214
+01_056,0,0,random,0.3,-1.3115936
+01_056,0,0,random,0.5,-1.8208461
+01_057,0,0,random,0.1,-0.60978862
+01_057,0,0,random,0.2,-1.011966
+01_057,0,0,random,0.3,-1.6633267
+01_057,0,0,random,0.5,-2.5777459
+01_058,0,0,random,0.1,-0.28861513
+01_058,0,0,random,0.2,-0.388658
+01_058,0,0,random,0.3,-0.83023131
+01_058,0,0,random,0.5,-1.5580777
+01_059,0,0,random,0.1,-0.56627754
+01_059,0,0,random,0.2,-1.3233704
+01_059,0,0,random,0.3,-1.4243008
+01_059,0,0,random,0.5,-2.4994657
+01_061,0,0,random,0.1,-0.26976404
+01_061,0,0,random,0.2,-0.41055638
+01_061,0,0,random,0.3,-0.75831624
+01_061,0,0,random,0.5,-1.1281509
+01_064,0,0,random,0.1,-0.15073958
+01_064,0,0,random,0.2,-0.20968634
+01_064,0,0,random,0.3,-1.0035546
+01_064,0,0,random,0.5,-1.8291877
+01_065,0,0,random,0.1,-0.33073971
+01_065,0,0,random,0.2,-0.76689939
+01_065,0,0,random,0.3,-0.99564983
+01_065,0,0,random,0.5,-1.7518354
+01_071,0,0,random,0.1,-0.16143998
+01_071,0,0,random,0.2,-0.029031644
+01_071,0,0,random,0.3,-0.21124808
+01_071,0,0,random,0.5,-0.32702895
+01_072,0,0,random,0.1,-0.42730951
+01_072,0,0,random,0.2,-0.64194971
+01_072,0,0,random,0.3,-1.2296455
+01_072,0,0,random,0.5,-2.2535139
+01_074,0,0,random,0.1,-0.4076734
+01_074,0,0,random,0.2,-0.88411007
+01_074,0,0,random,0.3,-1.1047757
+01_074,0,0,random,0.5,-2.445427
+01_075,0,0,random,0.1,-0.38991877
+01_075,0,0,random,0.2,-0.93853099
+01_075,0,0,random,0.3,-1.3154096
+01_075,0,0,random,0.5,-2.10381
+01_076,0,0,random,0.1,-0.17435029
+01_076,0,0,random,0.2,-0.15541474
+01_076,0,0,random,0.3,-0.30640919
+01_076,0,0,random,0.5,-0.32552295
+01_077,0,0,random,0.1,-0.22275949
+01_077,0,0,random,0.2,-0.51515399
+01_077,0,0,random,0.3,-0.56999591
+01_077,0,0,random,0.5,-1.0376235
+01_078,0,0,random,0.1,-0.20020064
+01_078,0,0,random,0.2,-0.42311851
+01_078,0,0,random,0.3,-0.92423796
+01_078,0,0,random,0.5,-1.3042918
+01_079,0,0,random,0.1,-0.65514776
+01_079,0,0,random,0.2,-1.2184255
+01_079,0,0,random,0.3,-1.6483034
+01_079,0,0,random,0.5,-3.0884053
+01_080,0,0,random,0.1,0.016039492
+01_080,0,0,random,0.2,-0.69910139
+01_080,0,0,random,0.3,-0.52665253
+01_080,0,0,random,0.5,-1.8701989
+01_081,0,0,random,0.1,-0.15907513
+01_081,0,0,random,0.2,-0.52101436
+01_081,0,0,random,0.3,-0.25670981
+01_081,0,0,random,0.5,-0.79322703
+01_082,0,0,random,0.1,-0.22262819
+01_082,0,0,random,0.2,-0.4998115
+01_082,0,0,random,0.3,-1.0688285
+01_082,0,0,random,0.5,-1.9394711
+02_001,0,0,random,0.1,-0.85723629
+02_001,0,0,random,0.2,-1.9315416
+02_001,0,0,random,0.3,-2.9064591
+02_001,0,0,random,0.5,-5.5062525
+02_003,0,0,random,0.1,-0.52338139
+02_003,0,0,random,0.2,-1.8654328
+02_003,0,0,random,0.3,-2.8262967
+02_003,0,0,random,0.5,-5.0979932
+02_007,0,0,random,0.1,-0.71474542
+02_007,0,0,random,0.2,-1.8554194
+02_007,0,0,random,0.3,-2.5905593
+02_007,0,0,random,0.5,-4.6098101
+02_008,0,0,random,0.1,-0.85392061
+02_008,0,0,random,0.2,-1.292927
+02_008,0,0,random,0.3,-2.3742586
+02_008,0,0,random,0.5,-4.2069288
+02_009,0,0,random,0.1,-0.55812261
+02_009,0,0,random,0.2,-1.2299104
+02_009,0,0,random,0.3,-2.2680261
+02_009,0,0,random,0.5,-4.10133
+02_012,0,0,random,0.1,-0.67912858
+02_012,0,0,random,0.2,-1.5387224
+02_012,0,0,random,0.3,-2.4806186
+02_012,0,0,random,0.5,-5.2093806
+02_015,0,0,random,0.1,-0.59928089
+02_015,0,0,random,0.2,-1.1041683
+02_015,0,0,random,0.3,-1.9890945
+02_015,0,0,random,0.5,-3.731003
+02_0161,1,1,random,0.1,0.77437044
+02_0161,1,1,random,0.2,1.4973635
+02_0161,1,1,random,0.3,2.1379995
+02_0161,1,1,random,0.5,3.7379441
+03_002,0,1,random,0.1,0.39995499
+03_002,0,1,random,0.2,0.96145973
+03_002,0,1,random,0.3,0.94411073
+03_002,0,1,random,0.5,1.8271997
+03_0031,1,1,random,0.1,0.33878205
+03_0031,1,1,random,0.2,0.87459894
+03_0031,1,1,random,0.3,0.84387396
+03_0031,1,1,random,0.5,1.1115331
+03_0032,1,1,random,0.1,0.78751
+03_0032,1,1,random,0.2,1.3735804
+03_0032,1,1,random,0.3,1.6347055
+03_0032,1,1,random,0.5,2.5174295
+03_0033,1,1,random,0.1,0.61920869
+03_0033,1,1,random,0.2,0.83362987
+03_0033,1,1,random,0.3,1.6013049
+03_0033,1,1,random,0.5,1.7074971
+03_005,0,0,random,0.1,-0.44391616
+03_005,0,0,random,0.2,-0.44148623
+03_005,0,0,random,0.3,-0.37219823
+03_005,0,0,random,0.5,0.011086423
+03_0059,1,1,random,0.1,0.37856194
+03_0059,1,1,random,0.2,0.92107697
+03_0059,1,1,random,0.3,1.0640326
+03_0059,1,1,random,0.5,2.6176367
+04_0004,1,1,random,0.1,0.30156273
+04_0004,1,1,random,0.2,0.70220241
+04_0004,1,1,random,0.3,1.287084
+04_0004,1,1,random,0.5,1.8038738
+04_0011,1,1,random,0.1,0.31294219
+04_0011,1,1,random,0.2,0.5325285
+04_0011,1,1,random,0.3,0.82724501
+04_0011,1,1,random,0.5,1.2848662
+04_0012,1,1,random,0.1,0.61512854
+04_0012,1,1,random,0.2,1.1927579
+04_0012,1,1,random,0.3,2.0314412
+04_0012,1,1,random,0.5,3.3124547
+04_002,0,0,random,0.1,-0.62035206
+04_002,0,0,random,0.2,-1.5126366
+04_002,0,0,random,0.3,-2.3291564
+04_002,0,0,random,0.5,-4.0006017
+04_0046,1,1,random,0.1,0.48111924
+04_0046,1,1,random,0.2,0.25759724
+04_0046,1,1,random,0.3,1.1633743
+04_0046,1,1,random,0.5,1.5292215
+04_005,0,0,random,0.1,-0.12826314
+04_005,0,0,random,0.2,-0.36219882
+04_005,0,0,random,0.3,-0.75063398
+04_005,0,0,random,0.5,-0.15616228
+04_007,0,1,random,0.1,0.3640675
+04_007,0,1,random,0.2,0.870366
+04_007,0,1,random,0.3,1.6742075
+04_007,0,1,random,0.5,2.8028502
+04_008,0,0,random,0.1,-0.28082185
+04_008,0,0,random,0.2,-0.52163852
+04_008,0,0,random,0.3,-0.85151862
+04_008,0,0,random,0.5,-1.6905253
+04_011,0,1,random,0.1,0.54300065
+04_011,0,1,random,0.2,0.82810251
+04_011,0,1,random,0.3,1.7716339
+04_011,0,1,random,0.5,2.9834654
+04_014,0,1,random,0.1,0.39534086
+04_014,0,1,random,0.2,0.91263603
+04_014,0,1,random,0.3,1.4944905
+04_014,0,1,random,0.5,3.380927
+04_016,0,0,random,0.1,-0.02810784
+04_016,0,0,random,0.2,0.074968678
+04_016,0,0,random,0.3,-0.22301911
+04_016,0,0,random,0.5,0.088828483
+04_017,0,0,random,0.1,0.049615155
+04_017,0,0,random,0.2,0.017665171
+04_017,0,0,random,0.3,0.06437557
+04_017,0,0,random,0.5,-0.525941
+04_018,0,0,random,0.1,-0.14664825
+04_018,0,0,random,0.2,-0.52433248
+04_018,0,0,random,0.3,-0.57015426
+04_018,0,0,random,0.5,-0.64850653
+05_0017,1,1,random,0.1,0.21303618
+05_0017,1,1,random,0.2,-0.57705901
+05_0017,1,1,random,0.3,0.54929076
+05_0017,1,1,random,0.5,0.49637628
+05_0019,1,1,random,0.1,0.055839105
+05_0019,1,1,random,0.2,0.036583889
+05_0019,1,1,random,0.3,-0.50780846
+05_0019,1,1,random,0.5,0.062460844
+05_0023,1,1,random,0.1,0.72015203
+05_0023,1,1,random,0.2,1.1717669
+05_0023,1,1,random,0.3,1.4732479
+05_0023,1,1,random,0.5,2.7568834
+05_004,0,0,random,0.1,0.20039183
+05_004,0,0,random,0.2,0.38939093
+05_004,0,0,random,0.3,0.326407
+05_004,0,0,random,0.5,0.9760538
+05_005,0,0,random,0.1,-0.24622765
+05_005,0,0,random,0.2,-0.99905195
+05_005,0,0,random,0.3,-0.52124896
+05_005,0,0,random,0.5,-0.8671525
+05_009,0,0,random,0.1,-0.47108715
+05_009,0,0,random,0.2,-0.38615124
+05_009,0,0,random,0.3,-0.062905614
+05_009,0,0,random,0.5,-0.50661639
+05_010,0,0,random,0.1,-0.37888753
+05_010,0,0,random,0.2,-0.50877173
+05_010,0,0,random,0.3,-1.3365925
+05_010,0,0,random,0.5,-1.5117782
+05_013,0,0,random,0.1,-0.26409146
+05_013,0,0,random,0.2,-0.98064591
+05_013,0,0,random,0.3,-1.1714954
+05_013,0,0,random,0.5,-2.7096505
+05_016,0,0,random,0.1,-0.74098822
+05_016,0,0,random,0.2,-1.5333399
+05_016,0,0,random,0.3,-1.8179476
+05_016,0,0,random,0.5,-3.8076725
+05_018,0,0,random,0.1,-0.50734125
+05_018,0,0,random,0.2,-1.3075571
+05_018,0,0,random,0.3,-1.6526631
+05_018,0,0,random,0.5,-2.8249928
+05_021,0,0,random,0.1,-0.072077408
+05_021,0,0,random,0.2,-0.037840437
+05_021,0,0,random,0.3,-0.023876698
+05_021,0,0,random,0.5,-0.89586902
+05_023,0,0,random,0.1,-0.19228823
+05_023,0,0,random,0.2,-0.41155522
+05_023,0,0,random,0.3,0.17025584
+05_023,0,0,random,0.5,0.065903635
+05_025,0,0,random,0.1,-0.4679176
+05_025,0,0,random,0.2,-1.3157748
+05_025,0,0,random,0.3,-1.7924922
+05_025,0,0,random,0.5,-3.1745662
+05_026,0,0,random,0.1,-0.67996635
+05_026,0,0,random,0.2,-0.92030154
+05_026,0,0,random,0.3,-1.3416937
+05_026,0,0,random,0.5,-2.295589
+05_028,0,0,random,0.1,-0.18489259
+05_028,0,0,random,0.2,-0.56459733
+05_028,0,0,random,0.3,-1.1499286
+05_028,0,0,random,0.5,-2.2631952
+05_030,0,0,random,0.1,-0.48306991
+05_030,0,0,random,0.2,-1.1768432
+05_030,0,0,random,0.3,-1.6838557
+05_030,0,0,random,0.5,-3.4205818
+05_033,0,0,random,0.1,-0.35649407
+05_033,0,0,random,0.2,-1.0230714
+05_033,0,0,random,0.3,-1.2611062
+05_033,0,0,random,0.5,-2.6069895
+05_034,0,0,random,0.1,-0.18931334
+05_034,0,0,random,0.2,-0.47844029
+05_034,0,0,random,0.3,-0.7599697
+05_034,0,0,random,0.5,-1.6150119
+05_038,0,0,random,0.1,-0.25832856
+05_038,0,0,random,0.2,-0.96967174
+05_038,0,0,random,0.3,-1.5622335
+05_038,0,0,random,0.5,-3.206607
+05_039,0,0,random,0.1,-0.11373636
+05_039,0,0,random,0.2,0.21538154
+05_039,0,0,random,0.3,-0.1027609
+05_039,0,0,random,0.5,0.48675646
+05_041,0,0,random,0.1,-0.47921375
+05_041,0,0,random,0.2,-1.0206871
+05_041,0,0,random,0.3,-1.9307329
+05_041,0,0,random,0.5,-3.5323815
+05_043,0,0,random,0.1,-0.42489131
+05_043,0,0,random,0.2,-1.0046949
+05_043,0,0,random,0.3,-1.8924156
+05_043,0,0,random,0.5,-2.7457872
+05_044,0,0,random,0.1,-0.50838439
+05_044,0,0,random,0.2,-1.0954827
+05_044,0,0,random,0.3,-1.5114617
+05_044,0,0,random,0.5,-2.3161733
+05_045,0,0,random,0.1,-0.75156787
+05_045,0,0,random,0.2,-1.2129464
+05_045,0,0,random,0.3,-2.0037057
+05_045,0,0,random,0.5,-2.8777186
+05_048,0,0,random,0.1,-0.99012272
+05_048,0,0,random,0.2,-1.8346141
+05_048,0,0,random,0.3,-2.4185044
+05_048,0,0,random,0.5,-4.0025926
+05_049,0,0,random,0.1,-0.66985758
+05_049,0,0,random,0.2,-0.98273523
+05_049,0,0,random,0.3,-2.0997246
+05_049,0,0,random,0.5,-3.1968432
+05_054,0,0,random,0.1,-0.73576686
+05_054,0,0,random,0.2,-1.5317796
+05_054,0,0,random,0.3,-2.2254051
+05_054,0,0,random,0.5,-4.5289437
+05_056,0,0,random,0.1,-0.50386655
+05_056,0,0,random,0.2,-1.2127271
+05_056,0,0,random,0.3,-1.8143582
+05_056,0,0,random,0.5,-3.227369
+05_057,0,0,random,0.1,-0.59596426
+05_057,0,0,random,0.2,-1.0513637
+05_057,0,0,random,0.3,-2.3023582
+05_057,0,0,random,0.5,-3.6200604
+05_058,0,0,random,0.1,-0.60053257
+05_058,0,0,random,0.2,-1.2969498
+05_058,0,0,random,0.3,-1.987336
+05_058,0,0,random,0.5,-3.6060862
+05_060,0,0,random,0.1,-0.43257781
+05_060,0,0,random,0.2,-1.2525105
+05_060,0,0,random,0.3,-2.2147326
+05_060,0,0,random,0.5,-3.9593856
+05_061,0,0,random,0.1,-0.60272335
+05_061,0,0,random,0.2,-1.3444935
+05_061,0,0,random,0.3,-2.1665001
+05_061,0,0,random,0.5,-3.7092856
+05_062,0,0,random,0.1,-0.57440161
+05_062,0,0,random,0.2,-1.5670731
+05_062,0,0,random,0.3,-2.3105334
+05_062,0,0,random,0.5,-4.1358774
+05_064,0,0,random,0.1,-0.52798463
+05_064,0,0,random,0.2,-1.5086484
+05_064,0,0,random,0.3,-2.1720849
+05_064,0,0,random,0.5,-3.511962
+05_065,0,0,random,0.1,-0.26935351
+05_065,0,0,random,0.2,-0.36983431
+05_065,0,0,random,0.3,-0.75455723
+05_065,0,0,random,0.5,-1.9749217
+06_003,0,0,random,0.1,0.18449874
+06_003,0,0,random,0.2,0.24241271
+06_003,0,0,random,0.3,0.26307731
+06_003,0,0,random,0.5,-0.086769261
+06_006,0,0,random,0.1,-0.89437257
+06_006,0,0,random,0.2,-1.669306
+06_006,0,0,random,0.3,-2.0960059
+06_006,0,0,random,0.5,-2.8386744
+06_009,0,0,random,0.1,-0.78014723
+06_009,0,0,random,0.2,-1.7096823
+06_009,0,0,random,0.3,-2.8396912
+06_009,0,0,random,0.5,-4.6969704
+06_011,0,0,random,0.1,-0.31058149
+06_011,0,0,random,0.2,-0.4932162
+06_011,0,0,random,0.3,-1.1742304
+06_011,0,0,random,0.5,-1.137791
+06_0144,1,0,random,0.1,-0.73036342
+06_0144,1,0,random,0.2,-1.7547147
+06_0144,1,0,random,0.3,-2.0013415
+06_0144,1,0,random,0.5,-3.1829563
+06_015,0,0,random,0.1,-0.0070408994
+06_015,0,0,random,0.2,0.34686402
+06_015,0,0,random,0.3,0.11359033
+06_015,0,0,random,0.5,0.3017883
+06_0153,1,1,random,0.1,1.1975515
+06_0153,1,1,random,0.2,1.7225382
+06_0153,1,1,random,0.3,2.0587295
+06_0153,1,1,random,0.5,3.1055668
+06_017,0,0,random,0.1,0.090479334
+06_017,0,0,random,0.2,-0.51127441
+06_017,0,0,random,0.3,0.30121179
+06_017,0,0,random,0.5,-0.68929635
+06_018,0,0,random,0.1,-0.22300494
+06_018,0,0,random,0.2,-0.47851647
+06_018,0,0,random,0.3,-0.75494636
+06_018,0,0,random,0.5,-0.48883787
+06_020,0,0,random,0.1,0.15516501
+06_020,0,0,random,0.2,0.43884306
+06_020,0,0,random,0.3,0.18637815
+06_020,0,0,random,0.5,1.4444405
+06_021,0,0,random,0.1,0.50811638
+06_021,0,0,random,0.2,0.18204684
+06_021,0,0,random,0.3,-0.16965127
+06_021,0,0,random,0.5,-0.7107846
+06_022,0,0,random,0.1,-0.47558352
+06_022,0,0,random,0.2,-0.42199724
+06_022,0,0,random,0.3,-0.7431952
+06_022,0,0,random,0.5,-1.412038
+06_026,0,0,random,0.1,-0.55027469
+06_026,0,0,random,0.2,-0.93461035
+06_026,0,0,random,0.3,-0.97858429
+06_026,0,0,random,0.5,-2.7512371
+06_028,0,0,random,0.1,-0.53798153
+06_028,0,0,random,0.2,-0.9324435
+06_028,0,0,random,0.3,-1.7851622
+06_028,0,0,random,0.5,-2.7783817
+06_029,0,0,random,0.1,0.12581809
+06_029,0,0,random,0.2,0.52652893
+06_029,0,0,random,0.3,0.23571219
+06_029,0,0,random,0.5,1.1350526
+06_030,0,0,random,0.1,-0.066776471
+06_030,0,0,random,0.2,0.45339964
+06_030,0,0,random,0.3,0.62522111
+06_030,0,0,random,0.5,0.38367957
+07_0006,1,1,random,0.1,0.2273127
+07_0006,1,1,random,0.2,0.73594283
+07_0006,1,1,random,0.3,1.5543785
+07_0006,1,1,random,0.5,2.704614
+07_0008,1,1,random,0.1,0.39818561
+07_0008,1,1,random,0.2,0.56312865
+07_0008,1,1,random,0.3,0.63805563
+07_0008,1,1,random,0.5,1.3170763
+07_002,0,0,random,0.1,-0.56337272
+07_002,0,0,random,0.2,-1.0535676
+07_002,0,0,random,0.3,-1.2693569
+07_002,0,0,random,0.5,-3.1116586
+07_0048,1,1,random,0.1,0.822035
+07_0048,1,1,random,0.2,1.1070737
+07_0048,1,1,random,0.3,1.7303469
+07_0048,1,1,random,0.5,1.7165396
+07_005,0,0,random,0.1,-0.33452494
+07_005,0,0,random,0.2,-0.76384422
+07_005,0,0,random,0.3,-1.1193284
+07_005,0,0,random,0.5,-1.6195586
+07_008,0,0,random,0.1,-0.94999963
+07_008,0,0,random,0.2,-1.7416543
+07_008,0,0,random,0.3,-2.6259875
+07_008,0,0,random,0.5,-4.6432406
+08_001,0,0,random,0.1,-0.53231229
+08_001,0,0,random,0.2,-1.1970747
+08_001,0,0,random,0.3,-1.9237572
+08_001,0,0,random,0.5,-3.523618
+08_002,0,0,random,0.1,-0.4028325
+08_002,0,0,random,0.2,-0.62810466
+08_002,0,0,random,0.3,-1.084836
+08_002,0,0,random,0.5,-1.9223451
+08_004,0,0,random,0.1,-0.08589009
+08_004,0,0,random,0.2,0.030645111
+08_004,0,0,random,0.3,-0.014709383
+08_004,0,0,random,0.5,-0.11760836
+08_0058,1,1,random,0.1,0.46454024
+08_0058,1,1,random,0.2,1.0160389
+08_0058,1,1,random,0.3,1.9536103
+08_0058,1,1,random,0.5,3.1953519
+08_006,0,0,random,0.1,-0.28937433
+08_006,0,0,random,0.2,-0.62126857
+08_006,0,0,random,0.3,-1.0217959
+08_006,0,0,random,0.5,-1.5729097
+08_007,0,0,random,0.1,-0.52234061
+08_007,0,0,random,0.2,-1.2704606
+08_007,0,0,random,0.3,-1.6091111
+08_007,0,0,random,0.5,-2.1740067
+08_0077,1,1,random,0.1,0.60548242
+08_0077,1,1,random,0.2,0.9755719
+08_0077,1,1,random,0.3,1.6568484
+08_0077,1,1,random,0.5,2.8684056
+08_008,0,0,random,0.1,-1.0148162
+08_008,0,0,random,0.2,-1.5258762
+08_008,0,0,random,0.3,-2.2032332
+08_008,0,0,random,0.5,-3.3955084
+08_0080,1,1,random,0.1,0.327576
+08_0080,1,1,random,0.2,0.91943556
+08_0080,1,1,random,0.3,1.1942058
+08_0080,1,1,random,0.5,2.1916246
+08_010,0,0,random,0.1,-0.37246243
+08_010,0,0,random,0.2,-0.85825949
+08_010,0,0,random,0.3,-1.8382345
+08_010,0,0,random,0.5,-2.7651736
+08_011,0,0,random,0.1,-0.36233758
+08_011,0,0,random,0.2,-0.6826204
+08_011,0,0,random,0.3,-1.0321675
+08_011,0,0,random,0.5,-1.5252581
+08_0157,1,1,random,0.1,0.44136403
+08_0157,1,1,random,0.2,0.86229237
+08_0157,1,1,random,0.3,1.5420675
+08_0157,1,1,random,0.5,2.4815738
+08_0158,1,1,random,0.1,0.38468793
+08_0158,1,1,random,0.2,0.94706903
+08_0158,1,1,random,0.3,2.056737
+08_0158,1,1,random,0.5,3.1286431
+08_016,0,0,random,0.1,-0.49080262
+08_016,0,0,random,0.2,-1.1153797
+08_016,0,0,random,0.3,-1.5742015
+08_016,0,0,random,0.5,-3.4520117
+08_021,0,0,random,0.1,-0.024319135
+08_021,0,0,random,0.2,0.023590102
+08_021,0,0,random,0.3,-0.27170238
+08_021,0,0,random,0.5,-0.9805906
+08_023,0,0,random,0.1,-0.40708984
+08_023,0,0,random,0.2,-0.84017617
+08_023,0,0,random,0.3,-1.5690592
+08_023,0,0,random,0.5,-2.9869965
+08_024,0,0,random,0.1,-0.43076007
+08_024,0,0,random,0.2,-0.8718104
+08_024,0,0,random,0.3,-1.3370168
+08_024,0,0,random,0.5,-1.8623566
+08_025,0,0,random,0.1,0.075123618
+08_025,0,0,random,0.2,0.54600135
+08_025,0,0,random,0.3,0.11456205
+08_025,0,0,random,0.5,0.41721338
+08_028,0,0,random,0.1,-0.2125091
+08_028,0,0,random,0.2,-0.66343364
+08_028,0,0,random,0.3,-0.95461807
+08_028,0,0,random,0.5,-1.796866
+08_029,0,0,random,0.1,-0.0953537
+08_029,0,0,random,0.2,-0.13543219
+08_029,0,0,random,0.3,0.04457147
+08_029,0,0,random,0.5,-0.75607852
+08_030,0,0,random,0.1,-0.66252694
+08_030,0,0,random,0.2,-1.0334991
+08_030,0,0,random,0.3,-1.4063487
+08_030,0,0,random,0.5,-2.1189658
+08_032,0,0,random,0.1,-0.58312193
+08_032,0,0,random,0.2,-0.62961237
+08_032,0,0,random,0.3,-0.61975189
+08_032,0,0,random,0.5,-1.9100241
+08_034,0,0,random,0.1,0.15280702
+08_034,0,0,random,0.2,0.0073608678
+08_034,0,0,random,0.3,0.73957532
+08_034,0,0,random,0.5,1.2085033
+08_037,0,0,random,0.1,-0.86704885
+08_037,0,0,random,0.2,-1.1500305
+08_037,0,0,random,0.3,-2.2083901
+08_037,0,0,random,0.5,-2.6469747
+08_043,0,0,random,0.1,-0.51183782
+08_043,0,0,random,0.2,-0.72437757
+08_043,0,0,random,0.3,-1.4423333
+08_043,0,0,random,0.5,-2.3943656
+08_045,0,0,random,0.1,-0.49831198
+08_045,0,0,random,0.2,-0.55592802
+08_045,0,0,random,0.3,-0.78075315
+08_045,0,0,random,0.5,-2.0925631
+08_046,0,0,random,0.1,-0.50917286
+08_046,0,0,random,0.2,-0.53164275
+08_046,0,0,random,0.3,-0.76209406
+08_046,0,0,random,0.5,-1.4323864
+08_047,0,0,random,0.1,-0.1499993
+08_047,0,0,random,0.2,-0.40160592
+08_047,0,0,random,0.3,-0.93493725
+08_047,0,0,random,0.5,-1.2729835
+08_048,0,0,random,0.1,-0.1896158
+08_048,0,0,random,0.2,-0.23250123
+08_048,0,0,random,0.3,-0.46062737
+08_048,0,0,random,0.5,-0.74261299
+09_002,0,0,random,0.1,-0.56944836
+09_002,0,0,random,0.2,-0.70317643
+09_002,0,0,random,0.3,-1.6356924
+09_002,0,0,random,0.5,-2.8279474
+09_003,0,0,random,0.1,-0.39025077
+09_003,0,0,random,0.2,-1.0827329
+09_003,0,0,random,0.3,-1.4909639
+09_003,0,0,random,0.5,-2.9697611
+09_005,0,0,random,0.1,-1.1307113
+09_005,0,0,random,0.2,-1.9312289
+09_005,0,0,random,0.3,-2.7929523
+09_005,0,0,random,0.5,-3.1163657
+09_007,0,0,random,0.1,-0.25410063
+09_007,0,0,random,0.2,-0.59238383
+09_007,0,0,random,0.3,-1.2704999
+09_007,0,0,random,0.5,-2.1602703
+10_0038,1,1,random,0.1,0.48458109
+10_0038,1,1,random,0.2,1.1855101
+10_0038,1,1,random,0.3,1.6963952
+10_0038,1,1,random,0.5,3.6705653
+10_004,0,0,random,0.1,-0.75224806
+10_004,0,0,random,0.2,-0.98483609
+10_004,0,0,random,0.3,-1.940342
+10_004,0,0,random,0.5,-3.2267216
+10_0042,1,1,random,0.1,0.67078334
+10_0042,1,1,random,0.2,1.5459202
+10_0042,1,1,random,0.3,2.640629
+10_0042,1,1,random,0.5,4.3420149
+10_005,0,0,random,0.1,-0.35362515
+10_005,0,0,random,0.2,-0.57615924
+10_005,0,0,random,0.3,-1.2099125
+10_005,0,0,random,0.5,-2.9863015
+10_008,0,1,random,0.1,0.65264142
+10_008,0,1,random,0.2,1.6093945
+10_008,0,1,random,0.3,2.1382672
+10_008,0,1,random,0.5,4.6046297
+10_009,0,1,random,0.1,0.56150003
+10_009,0,1,random,0.2,1.6197331
+10_009,0,1,random,0.3,2.2726243
+10_009,0,1,random,0.5,4.199773
+10_011,0,0,random,0.1,-0.71614104
+10_011,0,0,random,0.2,-1.3889284
+10_011,0,0,random,0.3,-2.1825711
+10_011,0,0,random,0.5,-3.4524925
+11_003,0,0,random,0.1,-0.19521656
+11_003,0,0,random,0.2,-0.22847651
+11_003,0,0,random,0.3,-0.5655913
+11_003,0,0,random,0.5,-0.97703549
+11_004,0,0,random,0.1,0.52030266
+11_004,0,0,random,0.2,0.65791611
+11_004,0,0,random,0.3,1.3806694
+11_004,0,0,random,0.5,1.2767863
+11_005,0,0,random,0.1,-0.17535981
+11_005,0,0,random,0.2,-0.54078958
+11_005,0,0,random,0.3,0.27136934
+11_005,0,0,random,0.5,0.055669685
+11_006,0,0,random,0.1,-0.1888577
+11_006,0,0,random,0.2,-0.38214829
+11_006,0,0,random,0.3,-0.81505591
+11_006,0,0,random,0.5,-0.6666497
+12_001,0,0,random,0.1,-0.43550261
+12_001,0,0,random,0.2,-0.79968109
+12_001,0,0,random,0.3,-1.252441
+12_001,0,0,random,0.5,-3.0205242
+12_004,0,0,random,0.1,-0.33677244
+12_004,0,0,random,0.2,-0.60333059
+12_004,0,0,random,0.3,-0.86459374
+12_004,0,0,random,0.5,-1.6194304
+12_007,0,0,random,0.1,-0.7246397
+12_007,0,0,random,0.2,-0.87762933
+12_007,0,0,random,0.3,-1.3129909
+12_007,0,0,random,0.5,-1.620232
+12_008,0,0,random,0.1,-0.48870708
+12_008,0,0,random,0.2,-0.82993775
+12_008,0,0,random,0.3,-1.3114463
+12_008,0,0,random,0.5,-2.7860974
+12_011,0,0,random,0.1,-0.70274504
+12_011,0,0,random,0.2,-1.140446
+12_011,0,0,random,0.3,-1.4997732
+12_011,0,0,random,0.5,-2.6169029
+12_012,0,0,random,0.1,-0.58265448
+12_012,0,0,random,0.2,-0.28469192
+12_012,0,0,random,0.3,-0.54669636
+12_012,0,0,random,0.5,-1.990479
+12_0142,1,0,random,0.1,-0.34534019
+12_0142,1,0,random,0.2,-1.0696046
+12_0142,1,0,random,0.3,-1.9168327
+12_0142,1,0,random,0.5,-2.7785189
+12_015,0,0,random,0.1,-0.23494284
+12_015,0,0,random,0.2,-0.4823345
+12_015,0,0,random,0.3,-0.41988929
+12_015,0,0,random,0.5,-1.3221454
+12_0151,1,1,random,0.1,0.63597456
+12_0151,1,1,random,0.2,1.3941295
+12_0151,1,1,random,0.3,2.1521809
+12_0151,1,1,random,0.5,4.510054
+12_0173,1,1,random,0.1,0.1992268
+12_0173,1,1,random,0.2,1.0116446
+12_0173,1,1,random,0.3,1.2953637
+12_0173,1,1,random,0.5,1.5321709
+12_0174,1,0,random,0.1,0.30904125
+12_0174,1,0,random,0.2,0.40347047
+12_0174,1,0,random,0.3,-0.026451579
+12_0174,1,0,random,0.5,0.60740286
+13_001,0,0,random,0.1,-0.61154763
+13_001,0,0,random,0.2,-1.0707944
+13_001,0,0,random,0.3,-0.96625709
+13_001,0,0,random,0.5,-1.1893941
+13_005,0,0,random,0.1,-0.10282924
+13_005,0,0,random,0.2,0.38582187
+13_005,0,0,random,0.3,0.19332385
+13_005,0,0,random,0.5,0.45189456
+13_006,0,0,random,0.1,-0.37141162
+13_006,0,0,random,0.2,-0.43593298
+13_006,0,0,random,0.3,-0.93333423
+13_006,0,0,random,0.5,-1.8833641
+01_001,0,0,least important,0.1,-1.7635554
+01_001,0,0,least important,0.2,-2.5176402
+01_001,0,0,least important,0.3,-3.0082539
+01_001,0,0,least important,0.5,-3.8676893
+01_0015,1,0,least important,0.1,-1.8781577
+01_0015,1,0,least important,0.2,-2.3805901
+01_0015,1,0,least important,0.3,-2.321978
+01_0015,1,0,least important,0.5,-3.5054185
+01_0025,1,1,least important,0.1,-1.8887945
+01_0025,1,1,least important,0.2,-2.583847
+01_0025,1,1,least important,0.3,-2.4383086
+01_0025,1,1,least important,0.5,-1.7269287
+01_0027,1,1,least important,0.1,-0.72129314
+01_0027,1,1,least important,0.2,-1.031233
+01_0027,1,1,least important,0.3,-1.1016987
+01_0027,1,1,least important,0.5,-0.71598164
+01_0028,1,1,least important,0.1,-2.2547728
+01_0028,1,1,least important,0.2,-2.5999071
+01_0028,1,1,least important,0.3,-2.4775059
+01_0028,1,1,least important,0.5,-1.516057
+01_004,0,0,least important,0.1,-2.1062719
+01_004,0,0,least important,0.2,-4.2759507
+01_004,0,0,least important,0.3,-4.6179162
+01_004,0,0,least important,0.5,-6.557758
+01_0051,1,1,least important,0.1,-1.2844099
+01_0051,1,1,least important,0.2,-1.6466018
+01_0051,1,1,least important,0.3,-1.9533159
+01_0051,1,1,least important,0.5,-1.7405547
+01_0052,1,1,least important,0.1,-0.51366291
+01_0052,1,1,least important,0.2,-0.7675074
+01_0052,1,1,least important,0.3,-0.75535133
+01_0052,1,1,least important,0.5,-1.0595542
+01_0053,1,1,least important,0.1,-0.86113693
+01_0053,1,1,least important,0.2,-1.2010243
+01_0053,1,1,least important,0.3,-1.247303
+01_0053,1,1,least important,0.5,-0.52301631
+01_0055,1,1,least important,0.1,-0.47942321
+01_0055,1,1,least important,0.2,-0.79273011
+01_0055,1,1,least important,0.3,-0.54159009
+01_0055,1,1,least important,0.5,0.68068142
+01_0056,1,1,least important,0.1,-0.485468
+01_0056,1,1,least important,0.2,-0.85773701
+01_0056,1,1,least important,0.3,-0.64812233
+01_0056,1,1,least important,0.5,0.22602349
+01_006,0,0,least important,0.1,-0.76039456
+01_006,0,0,least important,0.2,-1.2907947
+01_006,0,0,least important,0.3,-1.4571532
+01_006,0,0,least important,0.5,-1.7154068
+01_0064,1,1,least important,0.1,-0.49887087
+01_0064,1,1,least important,0.2,-0.50314589
+01_0064,1,1,least important,0.3,-0.071844237
+01_0064,1,1,least important,0.5,0.80540331
+01_008,0,0,least important,0.1,-1.9900965
+01_008,0,0,least important,0.2,-2.8517924
+01_008,0,0,least important,0.3,-3.4930038
+01_008,0,0,least important,0.5,-4.2255256
+01_012,0,0,least important,0.1,-1.5632665
+01_012,0,0,least important,0.2,-2.3948119
+01_012,0,0,least important,0.3,-2.3253886
+01_012,0,0,least important,0.5,-3.4457265
+01_0135,1,0,least important,0.1,-1.780108
+01_0135,1,0,least important,0.2,-2.5061325
+01_0135,1,0,least important,0.3,-3.1712712
+01_0135,1,0,least important,0.5,-4.2256085
+01_0136,1,0,least important,0.1,-2.1394479
+01_0136,1,0,least important,0.2,-3.3849065
+01_0136,1,0,least important,0.3,-4.2100291
+01_0136,1,0,least important,0.5,-5.6285425
+01_0139,1,1,least important,0.1,-0.73495431
+01_0139,1,1,least important,0.2,-1.0280336
+01_0139,1,1,least important,0.3,-1.0345079
+01_0139,1,1,least important,0.5,-0.48886504
+01_0141,1,0,least important,0.1,-2.3809712
+01_0141,1,0,least important,0.2,-3.1546923
+01_0141,1,0,least important,0.3,-4.0385176
+01_0141,1,0,least important,0.5,-3.4515132
+01_0162,1,0,least important,0.1,-0.81382966
+01_0162,1,0,least important,0.2,-1.3886129
+01_0162,1,0,least important,0.3,-2.935962
+01_0162,1,0,least important,0.5,-4.6486044
+01_0177,1,0,least important,0.1,-0.63204224
+01_0177,1,0,least important,0.2,-1.44766
+01_0177,1,0,least important,0.3,-1.4948151
+01_0177,1,0,least important,0.5,-4.1507712
+01_018,0,0,least important,0.1,-1.5925585
+01_018,0,0,least important,0.2,-2.4772672
+01_018,0,0,least important,0.3,-3.2008924
+01_018,0,0,least important,0.5,-3.2018743
+01_021,0,0,least important,0.1,-1.3009292
+01_021,0,0,least important,0.2,-2.041026
+01_021,0,0,least important,0.3,-2.7829017
+01_021,0,0,least important,0.5,-4.7891119
+01_026,0,0,least important,0.1,-1.6903272
+01_026,0,0,least important,0.2,-2.5562146
+01_026,0,0,least important,0.3,-3.4377643
+01_026,0,0,least important,0.5,-5.1438977
+01_027,0,0,least important,0.1,-1.1536552
+01_027,0,0,least important,0.2,-0.63957122
+01_027,0,0,least important,0.3,-0.78032699
+01_027,0,0,least important,0.5,-1.5370322
+01_028,0,0,least important,0.1,-1.5194533
+01_028,0,0,least important,0.2,-2.0863399
+01_028,0,0,least important,0.3,-2.2824586
+01_028,0,0,least important,0.5,-1.6900735
+01_030,0,0,least important,0.1,-1.696648
+01_030,0,0,least important,0.2,-1.9349531
+01_030,0,0,least important,0.3,-2.5151307
+01_030,0,0,least important,0.5,-3.7978285
+01_032,0,0,least important,0.1,-1.2230869
+01_032,0,0,least important,0.2,-2.4331972
+01_032,0,0,least important,0.3,-3.0862697
+01_032,0,0,least important,0.5,-4.1222688
+01_034,0,0,least important,0.1,-0.95289439
+01_034,0,0,least important,0.2,-2.3148417
+01_034,0,0,least important,0.3,-2.5621556
+01_034,0,0,least important,0.5,-3.7966774
+01_038,0,0,least important,0.1,-1.1655503
+01_038,0,0,least important,0.2,-2.4765506
+01_038,0,0,least important,0.3,-3.2155664
+01_038,0,0,least important,0.5,-4.9408243
+01_039,0,0,least important,0.1,-1.3334656
+01_039,0,0,least important,0.2,-0.93153331
+01_039,0,0,least important,0.3,-1.7985659
+01_039,0,0,least important,0.5,-3.1351505
+01_040,0,0,least important,0.1,-1.2891426
+01_040,0,0,least important,0.2,-1.9705364
+01_040,0,0,least important,0.3,-3.1360704
+01_040,0,0,least important,0.5,-4.885105
+01_043,0,0,least important,0.1,-1.9678615
+01_043,0,0,least important,0.2,-3.3219605
+01_043,0,0,least important,0.3,-3.6427089
+01_043,0,0,least important,0.5,-5.5192358
+01_045,0,0,least important,0.1,-2.667859
+01_045,0,0,least important,0.2,-3.0489575
+01_045,0,0,least important,0.3,-3.7295273
+01_045,0,0,least important,0.5,-3.2036073
+01_047,0,0,least important,0.1,-0.86711647
+01_047,0,0,least important,0.2,-1.4539152
+01_047,0,0,least important,0.3,-2.8737059
+01_047,0,0,least important,0.5,-4.85175
+01_050,0,0,least important,0.1,-2.9665526
+01_050,0,0,least important,0.2,-4.6039832
+01_050,0,0,least important,0.3,-4.8837908
+01_050,0,0,least important,0.5,-6.1514495
+01_052,0,0,least important,0.1,-2.0071516
+01_052,0,0,least important,0.2,-2.1270543
+01_052,0,0,least important,0.3,-2.5981772
+01_052,0,0,least important,0.5,-3.2045294
+01_053,0,0,least important,0.1,-1.0397722
+01_053,0,0,least important,0.2,-1.4170699
+01_053,0,0,least important,0.3,-1.7672176
+01_053,0,0,least important,0.5,-2.8840062
+01_055,0,0,least important,0.1,-1.5640269
+01_055,0,0,least important,0.2,-1.249191
+01_055,0,0,least important,0.3,-1.4258685
+01_055,0,0,least important,0.5,-2.3950286
+01_056,0,0,least important,0.1,-2.0444051
+01_056,0,0,least important,0.2,-3.2097264
+01_056,0,0,least important,0.3,-2.6778839
+01_056,0,0,least important,0.5,-3.947584
+01_057,0,0,least important,0.1,-1.6528851
+01_057,0,0,least important,0.2,-3.0508841
+01_057,0,0,least important,0.3,-3.6473613
+01_057,0,0,least important,0.5,-5.4911675
+01_058,0,0,least important,0.1,0.25391386
+01_058,0,0,least important,0.2,-0.75688375
+01_058,0,0,least important,0.3,-1.3138177
+01_058,0,0,least important,0.5,-2.8101974
+01_059,0,0,least important,0.1,-1.3201556
+01_059,0,0,least important,0.2,-2.2414481
+01_059,0,0,least important,0.3,-3.4745385
+01_059,0,0,least important,0.5,-5.0698413
+01_061,0,0,least important,0.1,-1.6873505
+01_061,0,0,least important,0.2,-2.669327
+01_061,0,0,least important,0.3,-3.2646874
+01_061,0,0,least important,0.5,-4.8175623
+01_064,0,0,least important,0.1,-2.2412372
+01_064,0,0,least important,0.2,-3.0874249
+01_064,0,0,least important,0.3,-3.9598644
+01_064,0,0,least important,0.5,-4.809359
+01_065,0,0,least important,0.1,-0.98082574
+01_065,0,0,least important,0.2,-1.6713742
+01_065,0,0,least important,0.3,-2.5295813
+01_065,0,0,least important,0.5,-4.8632575
+01_071,0,0,least important,0.1,-1.2249156
+01_071,0,0,least important,0.2,-2.1037675
+01_071,0,0,least important,0.3,-2.3900403
+01_071,0,0,least important,0.5,-3.302262
+01_072,0,0,least important,0.1,-0.81994072
+01_072,0,0,least important,0.2,-1.7522395
+01_072,0,0,least important,0.3,-3.0633932
+01_072,0,0,least important,0.5,-4.131564
+01_074,0,0,least important,0.1,-2.1515523
+01_074,0,0,least important,0.2,-3.0108988
+01_074,0,0,least important,0.3,-3.6857456
+01_074,0,0,least important,0.5,-5.3851414
+01_075,0,0,least important,0.1,-0.75074008
+01_075,0,0,least important,0.2,-1.5947918
+01_075,0,0,least important,0.3,-2.2286641
+01_075,0,0,least important,0.5,-4.2258784
+01_076,0,0,least important,0.1,-0.51033146
+01_076,0,0,least important,0.2,-1.0829287
+01_076,0,0,least important,0.3,-1.1967009
+01_076,0,0,least important,0.5,-1.8897361
+01_077,0,0,least important,0.1,-2.1881251
+01_077,0,0,least important,0.2,-2.8962748
+01_077,0,0,least important,0.3,-3.5697003
+01_077,0,0,least important,0.5,-6.0184859
+01_078,0,0,least important,0.1,-1.5874087
+01_078,0,0,least important,0.2,-2.5793376
+01_078,0,0,least important,0.3,-3.0200214
+01_078,0,0,least important,0.5,-4.3955982
+01_079,0,0,least important,0.1,-2.4582183
+01_079,0,0,least important,0.2,-3.481104
+01_079,0,0,least important,0.3,-4.466959
+01_079,0,0,least important,0.5,-6.5049342
+01_080,0,0,least important,0.1,-1.22188
+01_080,0,0,least important,0.2,-2.5043209
+01_080,0,0,least important,0.3,-3.0747085
+01_080,0,0,least important,0.5,-5.009924
+01_081,0,0,least important,0.1,-1.4249711
+01_081,0,0,least important,0.2,-1.8164747
+01_081,0,0,least important,0.3,-2.4385998
+01_081,0,0,least important,0.5,-3.1077651
+01_082,0,0,least important,0.1,-1.7786129
+01_082,0,0,least important,0.2,-2.4033912
+01_082,0,0,least important,0.3,-3.1310524
+01_082,0,0,least important,0.5,-5.406356
+02_001,0,0,least important,0.1,-1.7510075
+02_001,0,0,least important,0.2,-3.1012917
+02_001,0,0,least important,0.3,-4.4397451
+02_001,0,0,least important,0.5,-10.651963
+02_003,0,0,least important,0.1,-2.9220073
+02_003,0,0,least important,0.2,-4.8771119
+02_003,0,0,least important,0.3,-7.2575506
+02_003,0,0,least important,0.5,-11.130209
+02_007,0,0,least important,0.1,-2.2609082
+02_007,0,0,least important,0.2,-3.9028602
+02_007,0,0,least important,0.3,-5.5176408
+02_007,0,0,least important,0.5,-7.9355046
+02_008,0,0,least important,0.1,-1.0912994
+02_008,0,0,least important,0.2,-2.6140493
+02_008,0,0,least important,0.3,-4.0260658
+02_008,0,0,least important,0.5,-6.2846433
+02_009,0,0,least important,0.1,-2.262492
+02_009,0,0,least important,0.2,-4.2477804
+02_009,0,0,least important,0.3,-5.4421772
+02_009,0,0,least important,0.5,-7.6696681
+02_012,0,0,least important,0.1,-2.5823974
+02_012,0,0,least important,0.2,-4.2477343
+02_012,0,0,least important,0.3,-5.7963528
+02_012,0,0,least important,0.5,-8.363728
+02_015,0,0,least important,0.1,-1.4798337
+02_015,0,0,least important,0.2,-2.9899878
+02_015,0,0,least important,0.3,-3.8856392
+02_015,0,0,least important,0.5,-7.4877946
+02_0161,1,1,least important,0.1,-0.58646823
+02_0161,1,1,least important,0.2,-0.76779425
+02_0161,1,1,least important,0.3,-0.67547105
+02_0161,1,1,least important,0.5,-0.13381697
+03_002,0,1,least important,0.1,-1.711058
+03_002,0,1,least important,0.2,-3.4064395
+03_002,0,1,least important,0.3,-3.2135644
+03_002,0,1,least important,0.5,-1.5275333
+03_0031,1,1,least important,0.1,-1.3819818
+03_0031,1,1,least important,0.2,-1.9495259
+03_0031,1,1,least important,0.3,-2.7384056
+03_0031,1,1,least important,0.5,-3.6039241
+03_0032,1,1,least important,0.1,-1.7359164
+03_0032,1,1,least important,0.2,-1.6037718
+03_0032,1,1,least important,0.3,-1.3312245
+03_0032,1,1,least important,0.5,1.3855778
+03_0033,1,1,least important,0.1,-1.3727218
+03_0033,1,1,least important,0.2,-1.9232918
+03_0033,1,1,least important,0.3,-1.7830908
+03_0033,1,1,least important,0.5,0.032017294
+03_005,0,0,least important,0.1,-1.6960374
+03_005,0,0,least important,0.2,-1.5828589
+03_005,0,0,least important,0.3,-1.1304532
+03_005,0,0,least important,0.5,-2.2593926
+03_0059,1,1,least important,0.1,-1.9629638
+03_0059,1,1,least important,0.2,-2.1815952
+03_0059,1,1,least important,0.3,-2.1670993
+03_0059,1,1,least important,0.5,-1.253693
+04_0004,1,1,least important,0.1,-0.98941231
+04_0004,1,1,least important,0.2,-1.2160669
+04_0004,1,1,least important,0.3,-1.404666
+04_0004,1,1,least important,0.5,-1.2760266
+04_0011,1,1,least important,0.1,-3.964578
+04_0011,1,1,least important,0.2,-4.0155077
+04_0011,1,1,least important,0.3,-4.0496058
+04_0011,1,1,least important,0.5,-3.0329111
+04_0012,1,1,least important,0.1,-1.5441731
+04_0012,1,1,least important,0.2,-1.9043221
+04_0012,1,1,least important,0.3,-1.7303976
+04_0012,1,1,least important,0.5,-0.20337723
+04_002,0,0,least important,0.1,-1.9981138
+04_002,0,0,least important,0.2,-3.3988492
+04_002,0,0,least important,0.3,-5.0837873
+04_002,0,0,least important,0.5,-7.7793609
+04_0046,1,1,least important,0.1,-3.5475488
+04_0046,1,1,least important,0.2,-4.5652479
+04_0046,1,1,least important,0.3,-4.5580074
+04_0046,1,1,least important,0.5,-2.9637239
+04_005,0,0,least important,0.1,-0.27480051
+04_005,0,0,least important,0.2,-1.393891
+04_005,0,0,least important,0.3,-2.0920934
+04_005,0,0,least important,0.5,-2.2774075
+04_007,0,1,least important,0.1,-1.9411086
+04_007,0,1,least important,0.2,-2.440008
+04_007,0,1,least important,0.3,-2.6653603
+04_007,0,1,least important,0.5,-1.2498519
+04_008,0,0,least important,0.1,-1.8496062
+04_008,0,0,least important,0.2,-3.0274029
+04_008,0,0,least important,0.3,-4.0797662
+04_008,0,0,least important,0.5,-6.3032908
+04_011,0,1,least important,0.1,-1.1837562
+04_011,0,1,least important,0.2,-1.5899891
+04_011,0,1,least important,0.3,-1.9783046
+04_011,0,1,least important,0.5,-1.2783907
+04_014,0,1,least important,0.1,-2.5202939
+04_014,0,1,least important,0.2,-2.9291955
+04_014,0,1,least important,0.3,-2.7873977
+04_014,0,1,least important,0.5,-0.95768468
+04_016,0,0,least important,0.1,-1.0591127
+04_016,0,0,least important,0.2,-1.4459509
+04_016,0,0,least important,0.3,-2.1821442
+04_016,0,0,least important,0.5,-3.0902769
+04_017,0,0,least important,0.1,-0.75823298
+04_017,0,0,least important,0.2,-1.411743
+04_017,0,0,least important,0.3,-2.0019695
+04_017,0,0,least important,0.5,-3.7735225
+04_018,0,0,least important,0.1,-2.3907957
+04_018,0,0,least important,0.2,-3.5028211
+04_018,0,0,least important,0.3,-3.7873277
+04_018,0,0,least important,0.5,-4.4515706
+05_0017,1,1,least important,0.1,-5.0393719
+05_0017,1,1,least important,0.2,-6.9798437
+05_0017,1,1,least important,0.3,-6.8816722
+05_0017,1,1,least important,0.5,-5.9138468
+05_0019,1,1,least important,0.1,-5.5529088
+05_0019,1,1,least important,0.2,-5.9831898
+05_0019,1,1,least important,0.3,-6.9227662
+05_0019,1,1,least important,0.5,-5.576099
+05_0023,1,1,least important,0.1,-0.66036663
+05_0023,1,1,least important,0.2,-0.81152351
+05_0023,1,1,least important,0.3,-0.76498635
+05_0023,1,1,least important,0.5,-0.10667989
+05_004,0,0,least important,0.1,-0.7166756
+05_004,0,0,least important,0.2,-0.78957177
+05_004,0,0,least important,0.3,-1.0405066
+05_004,0,0,least important,0.5,-1.0526967
+05_005,0,0,least important,0.1,-2.2562325
+05_005,0,0,least important,0.2,-1.9924786
+05_005,0,0,least important,0.3,-2.8855294
+05_005,0,0,least important,0.5,-4.7333905
+05_009,0,0,least important,0.1,-2.0863476
+05_009,0,0,least important,0.2,-2.5428371
+05_009,0,0,least important,0.3,-3.6133018
+05_009,0,0,least important,0.5,-5.0545741
+05_010,0,0,least important,0.1,-2.0797783
+05_010,0,0,least important,0.2,-3.3356902
+05_010,0,0,least important,0.3,-3.4418125
+05_010,0,0,least important,0.5,-7.4275083
+05_013,0,0,least important,0.1,-0.29399747
+05_013,0,0,least important,0.2,-1.638433
+05_013,0,0,least important,0.3,-2.9584715
+05_013,0,0,least important,0.5,-8.3505175
+05_016,0,0,least important,0.1,-3.5756479
+05_016,0,0,least important,0.2,-2.329069
+05_016,0,0,least important,0.3,-4.6260247
+05_016,0,0,least important,0.5,-7.7889298
+05_018,0,0,least important,0.1,-2.3704573
+05_018,0,0,least important,0.2,-3.8680005
+05_018,0,0,least important,0.3,-6.9707355
+05_018,0,0,least important,0.5,-9.1028872
+05_021,0,0,least important,0.1,-0.54405531
+05_021,0,0,least important,0.2,-1.1394834
+05_021,0,0,least important,0.3,-1.6278552
+05_021,0,0,least important,0.5,-2.9172181
+05_023,0,0,least important,0.1,-2.3414032
+05_023,0,0,least important,0.2,-2.9457589
+05_023,0,0,least important,0.3,-3.7959364
+05_023,0,0,least important,0.5,-4.510453
+05_025,0,0,least important,0.1,-2.782066
+05_025,0,0,least important,0.2,-3.6948326
+05_025,0,0,least important,0.3,-4.9068309
+05_025,0,0,least important,0.5,-7.1577159
+05_026,0,0,least important,0.1,-2.219169
+05_026,0,0,least important,0.2,-2.1930417
+05_026,0,0,least important,0.3,-3.1440538
+05_026,0,0,least important,0.5,-4.8994021
+05_028,0,0,least important,0.1,-2.3951787
+05_028,0,0,least important,0.2,-3.9200614
+05_028,0,0,least important,0.3,-5.5625384
+05_028,0,0,least important,0.5,-7.3439734
+05_030,0,0,least important,0.1,-1.6455805
+05_030,0,0,least important,0.2,-3.2454937
+05_030,0,0,least important,0.3,-5.142651
+05_030,0,0,least important,0.5,-6.7739076
+05_033,0,0,least important,0.1,-2.0009989
+05_033,0,0,least important,0.2,-3.9432659
+05_033,0,0,least important,0.3,-6.5629508
+05_033,0,0,least important,0.5,-8.6340164
+05_034,0,0,least important,0.1,-1.4972664
+05_034,0,0,least important,0.2,-1.9905956
+05_034,0,0,least important,0.3,-2.6342125
+05_034,0,0,least important,0.5,-5.343502
+05_038,0,0,least important,0.1,-2.1581033
+05_038,0,0,least important,0.2,-3.1875886
+05_038,0,0,least important,0.3,-4.2646716
+05_038,0,0,least important,0.5,-7.0526988
+05_039,0,0,least important,0.1,-1.0351875
+05_039,0,0,least important,0.2,-1.2676171
+05_039,0,0,least important,0.3,-1.4633695
+05_039,0,0,least important,0.5,-0.88813255
+05_041,0,0,least important,0.1,-2.0813736
+05_041,0,0,least important,0.2,-4.1400192
+05_041,0,0,least important,0.3,-4.9433741
+05_041,0,0,least important,0.5,-7.0817439
+05_043,0,0,least important,0.1,-1.6450915
+05_043,0,0,least important,0.2,-2.8433987
+05_043,0,0,least important,0.3,-4.2082236
+05_043,0,0,least important,0.5,-6.6304902
+05_044,0,0,least important,0.1,-1.8641994
+05_044,0,0,least important,0.2,-3.0782761
+05_044,0,0,least important,0.3,-3.9755849
+05_044,0,0,least important,0.5,-5.1300616
+05_045,0,0,least important,0.1,-3.805736
+05_045,0,0,least important,0.2,-4.8795682
+05_045,0,0,least important,0.3,-5.6210775
+05_045,0,0,least important,0.5,-7.5303462
+05_048,0,0,least important,0.1,-3.0930019
+05_048,0,0,least important,0.2,-4.199602
+05_048,0,0,least important,0.3,-5.6017999
+05_048,0,0,least important,0.5,-7.7173592
+05_049,0,0,least important,0.1,-3.0428144
+05_049,0,0,least important,0.2,-4.782404
+05_049,0,0,least important,0.3,-4.3130132
+05_049,0,0,least important,0.5,-6.7443342
+05_054,0,0,least important,0.1,-2.7346123
+05_054,0,0,least important,0.2,-4.249962
+05_054,0,0,least important,0.3,-5.3651637
+05_054,0,0,least important,0.5,-8.253497
+05_056,0,0,least important,0.1,-2.2778729
+05_056,0,0,least important,0.2,-3.8019549
+05_056,0,0,least important,0.3,-4.7756602
+05_056,0,0,least important,0.5,-6.9689754
+05_057,0,0,least important,0.1,-2.6554437
+05_057,0,0,least important,0.2,-4.4987163
+05_057,0,0,least important,0.3,-5.6196354
+05_057,0,0,least important,0.5,-8.5336636
+05_058,0,0,least important,0.1,-1.7718544
+05_058,0,0,least important,0.2,-3.1456132
+05_058,0,0,least important,0.3,-4.3680872
+05_058,0,0,least important,0.5,-6.8414175
+05_060,0,0,least important,0.1,-2.2174428
+05_060,0,0,least important,0.2,-4.02691
+05_060,0,0,least important,0.3,-5.6479122
+05_060,0,0,least important,0.5,-8.9326492
+05_061,0,0,least important,0.1,-2.8275288
+05_061,0,0,least important,0.2,-4.2537524
+05_061,0,0,least important,0.3,-5.6746462
+05_061,0,0,least important,0.5,-7.6356579
+05_062,0,0,least important,0.1,-2.3057662
+05_062,0,0,least important,0.2,-3.3672487
+05_062,0,0,least important,0.3,-5.8742933
+05_062,0,0,least important,0.5,-8.814322
+05_064,0,0,least important,0.1,-2.7261406
+05_064,0,0,least important,0.2,-4.3392443
+05_064,0,0,least important,0.3,-5.7552181
+05_064,0,0,least important,0.5,-8.4111051
+05_065,0,0,least important,0.1,-1.7009258
+05_065,0,0,least important,0.2,-3.1052937
+05_065,0,0,least important,0.3,-4.2407561
+05_065,0,0,least important,0.5,-6.2360093
+06_003,0,0,least important,0.1,-1.6067077
+06_003,0,0,least important,0.2,-2.3777381
+06_003,0,0,least important,0.3,-3.3828555
+06_003,0,0,least important,0.5,-5.0676135
+06_006,0,0,least important,0.1,-3.6200147
+06_006,0,0,least important,0.2,-4.8330062
+06_006,0,0,least important,0.3,-5.817772
+06_006,0,0,least important,0.5,-11.680989
+06_009,0,0,least important,0.1,-2.1498641
+06_009,0,0,least important,0.2,-4.2833387
+06_009,0,0,least important,0.3,-6.7696041
+06_009,0,0,least important,0.5,-9.3771424
+06_011,0,0,least important,0.1,-3.0278862
+06_011,0,0,least important,0.2,-3.827021
+06_011,0,0,least important,0.3,-4.0220544
+06_011,0,0,least important,0.5,-5.6793877
+06_0144,1,0,least important,0.1,-3.6147054
+06_0144,1,0,least important,0.2,-4.4049408
+06_0144,1,0,least important,0.3,-5.4523956
+06_0144,1,0,least important,0.5,-7.5865008
+06_015,0,0,least important,0.1,-1.7957337
+06_015,0,0,least important,0.2,-2.7106305
+06_015,0,0,least important,0.3,-3.0645964
+06_015,0,0,least important,0.5,-3.9210004
+06_0153,1,1,least important,0.1,-0.81065572
+06_0153,1,1,least important,0.2,-1.2681669
+06_0153,1,1,least important,0.3,-1.4355971
+06_0153,1,1,least important,0.5,-0.7003768
+06_017,0,0,least important,0.1,-1.4460787
+06_017,0,0,least important,0.2,-4.135142
+06_017,0,0,least important,0.3,-4.749773
+06_017,0,0,least important,0.5,-7.4116939
+06_018,0,0,least important,0.1,-1.8922311
+06_018,0,0,least important,0.2,-1.4803135
+06_018,0,0,least important,0.3,-2.2671534
+06_018,0,0,least important,0.5,-3.3572906
+06_020,0,0,least important,0.1,-1.4029868
+06_020,0,0,least important,0.2,-1.7161777
+06_020,0,0,least important,0.3,-2.3217314
+06_020,0,0,least important,0.5,-2.5638258
+06_021,0,0,least important,0.1,-1.1208785
+06_021,0,0,least important,0.2,-1.790553
+06_021,0,0,least important,0.3,-2.4487597
+06_021,0,0,least important,0.5,-5.1346564
+06_022,0,0,least important,0.1,-1.2509601
+06_022,0,0,least important,0.2,-2.0623276
+06_022,0,0,least important,0.3,-2.5598244
+06_022,0,0,least important,0.5,-3.7307622
+06_026,0,0,least important,0.1,-1.8432236
+06_026,0,0,least important,0.2,-2.7135489
+06_026,0,0,least important,0.3,-4.1180433
+06_026,0,0,least important,0.5,-7.504449
+06_028,0,0,least important,0.1,-1.1629832
+06_028,0,0,least important,0.2,-1.5194441
+06_028,0,0,least important,0.3,-2.7862559
+06_028,0,0,least important,0.5,-5.9165417
+06_029,0,0,least important,0.1,-0.69944938
+06_029,0,0,least important,0.2,-1.5328336
+06_029,0,0,least important,0.3,-2.2006204
+06_029,0,0,least important,0.5,-4.0991832
+06_030,0,0,least important,0.1,-0.97088874
+06_030,0,0,least important,0.2,-1.1512546
+06_030,0,0,least important,0.3,-2.5130118
+06_030,0,0,least important,0.5,-3.3351688
+07_0006,1,1,least important,0.1,-0.86111359
+07_0006,1,1,least important,0.2,-1.2680635
+07_0006,1,1,least important,0.3,-1.5337296
+07_0006,1,1,least important,0.5,-1.4300639
+07_0008,1,1,least important,0.1,-3.4564696
+07_0008,1,1,least important,0.2,-4.0236647
+07_0008,1,1,least important,0.3,-4.3793729
+07_0008,1,1,least important,0.5,-4.7552136
+07_002,0,0,least important,0.1,-2.5176875
+07_002,0,0,least important,0.2,-3.7308905
+07_002,0,0,least important,0.3,-4.8551423
+07_002,0,0,least important,0.5,-6.7001567
+07_0048,1,1,least important,0.1,-1.2304669
+07_0048,1,1,least important,0.2,-1.0166746
+07_0048,1,1,least important,0.3,-1.0814683
+07_0048,1,1,least important,0.5,0.48535106
+07_005,0,0,least important,0.1,-1.8690206
+07_005,0,0,least important,0.2,-2.684697
+07_005,0,0,least important,0.3,-4.1605431
+07_005,0,0,least important,0.5,-4.8440255
+07_008,0,0,least important,0.1,-3.1772788
+07_008,0,0,least important,0.2,-4.3761475
+07_008,0,0,least important,0.3,-4.6428644
+07_008,0,0,least important,0.5,-7.0860656
+08_001,0,0,least important,0.1,-1.6296212
+08_001,0,0,least important,0.2,-2.9170199
+08_001,0,0,least important,0.3,-4.0620369
+08_001,0,0,least important,0.5,-7.1262065
+08_002,0,0,least important,0.1,-2.323721
+08_002,0,0,least important,0.2,-3.1690587
+08_002,0,0,least important,0.3,-3.9398989
+08_002,0,0,least important,0.5,-4.955378
+08_004,0,0,least important,0.1,-0.69335032
+08_004,0,0,least important,0.2,-0.73515115
+08_004,0,0,least important,0.3,-0.90561596
+08_004,0,0,least important,0.5,-1.8560933
+08_0058,1,1,least important,0.1,-0.95760242
+08_0058,1,1,least important,0.2,-1.1605612
+08_0058,1,1,least important,0.3,-1.498131
+08_0058,1,1,least important,0.5,-0.31288207
+08_006,0,0,least important,0.1,-1.3619948
+08_006,0,0,least important,0.2,-1.9625927
+08_006,0,0,least important,0.3,-2.3319184
+08_006,0,0,least important,0.5,-4.8470395
+08_007,0,0,least important,0.1,-4.0422156
+08_007,0,0,least important,0.2,-4.9629163
+08_007,0,0,least important,0.3,-5.8136314
+08_007,0,0,least important,0.5,-4.7915111
+08_0077,1,1,least important,0.1,-0.68115335
+08_0077,1,1,least important,0.2,-1.0295006
+08_0077,1,1,least important,0.3,-1.2290049
+08_0077,1,1,least important,0.5,-0.93449601
+08_008,0,0,least important,0.1,-2.1663392
+08_008,0,0,least important,0.2,-0.74011861
+08_008,0,0,least important,0.3,-0.23608243
+08_008,0,0,least important,0.5,-3.0643603
+08_0080,1,1,least important,0.1,-1.6433378
+08_0080,1,1,least important,0.2,-1.7218679
+08_0080,1,1,least important,0.3,-1.692576
+08_0080,1,1,least important,0.5,0.050343634
+08_010,0,0,least important,0.1,-2.006891
+08_010,0,0,least important,0.2,-3.824399
+08_010,0,0,least important,0.3,-4.3839394
+08_010,0,0,least important,0.5,-5.5463024
+08_011,0,0,least important,0.1,-2.3022666
+08_011,0,0,least important,0.2,-2.6376921
+08_011,0,0,least important,0.3,-3.1454068
+08_011,0,0,least important,0.5,-4.6141043
+08_0157,1,1,least important,0.1,-1.3195596
+08_0157,1,1,least important,0.2,-1.2032108
+08_0157,1,1,least important,0.3,-0.43708512
+08_0157,1,1,least important,0.5,1.1771717
+08_0158,1,1,least important,0.1,-0.95760242
+08_0158,1,1,least important,0.2,-1.1605612
+08_0158,1,1,least important,0.3,-1.498131
+08_0158,1,1,least important,0.5,-0.31288207
+08_016,0,0,least important,0.1,-1.3625664
+08_016,0,0,least important,0.2,-2.4538666
+08_016,0,0,least important,0.3,-3.6081782
+08_016,0,0,least important,0.5,-6.2228404
+08_021,0,0,least important,0.1,-0.83992607
+08_021,0,0,least important,0.2,-1.1873897
+08_021,0,0,least important,0.3,-2.0015741
+08_021,0,0,least important,0.5,-3.3513736
+08_023,0,0,least important,0.1,-1.838559
+08_023,0,0,least important,0.2,-3.1891275
+08_023,0,0,least important,0.3,-4.2625228
+08_023,0,0,least important,0.5,-8.1996997
+08_024,0,0,least important,0.1,-1.888408
+08_024,0,0,least important,0.2,-2.4544225
+08_024,0,0,least important,0.3,-3.425621
+08_024,0,0,least important,0.5,-4.7647554
+08_025,0,0,least important,0.1,-0.72857773
+08_025,0,0,least important,0.2,-1.2938336
+08_025,0,0,least important,0.3,-2.2051393
+08_025,0,0,least important,0.5,-2.8471265
+08_028,0,0,least important,0.1,-1.7410894
+08_028,0,0,least important,0.2,-2.3989601
+08_028,0,0,least important,0.3,-3.3399938
+08_028,0,0,least important,0.5,-4.7389428
+08_029,0,0,least important,0.1,-1.2802207
+08_029,0,0,least important,0.2,-1.8186075
+08_029,0,0,least important,0.3,-2.4773014
+08_029,0,0,least important,0.5,-3.9017124
+08_030,0,0,least important,0.1,-2.4161329
+08_030,0,0,least important,0.2,-3.5717238
+08_030,0,0,least important,0.3,-3.8363873
+08_030,0,0,least important,0.5,-2.8705427
+08_032,0,0,least important,0.1,-2.593796
+08_032,0,0,least important,0.2,-3.4497602
+08_032,0,0,least important,0.3,-3.7491072
+08_032,0,0,least important,0.5,-4.0217978
+08_034,0,0,least important,0.1,-2.5131131
+08_034,0,0,least important,0.2,-3.1593119
+08_034,0,0,least important,0.3,-4.100204
+08_034,0,0,least important,0.5,-4.4364772
+08_037,0,0,least important,0.1,-1.5572373
+08_037,0,0,least important,0.2,-2.4268796
+08_037,0,0,least important,0.3,-2.8090026
+08_037,0,0,least important,0.5,-5.1982011
+08_043,0,0,least important,0.1,-1.9030548
+08_043,0,0,least important,0.2,-2.3432578
+08_043,0,0,least important,0.3,-2.6676139
+08_043,0,0,least important,0.5,-4.441404
+08_045,0,0,least important,0.1,-1.3901781
+08_045,0,0,least important,0.2,-3.0091222
+08_045,0,0,least important,0.3,-2.5210554
+08_045,0,0,least important,0.5,-3.8028427
+08_046,0,0,least important,0.1,-2.7943849
+08_046,0,0,least important,0.2,-2.1555779
+08_046,0,0,least important,0.3,-2.2392086
+08_046,0,0,least important,0.5,-1.5159124
+08_047,0,0,least important,0.1,-1.5273738
+08_047,0,0,least important,0.2,-2.3689181
+08_047,0,0,least important,0.3,-2.9992014
+08_047,0,0,least important,0.5,-3.9174261
+08_048,0,0,least important,0.1,-0.80417312
+08_048,0,0,least important,0.2,-1.4788691
+08_048,0,0,least important,0.3,-2.1362235
+08_048,0,0,least important,0.5,-3.8500274
+09_002,0,0,least important,0.1,-1.7555311
+09_002,0,0,least important,0.2,-2.673259
+09_002,0,0,least important,0.3,-2.1517058
+09_002,0,0,least important,0.5,-4.3866079
+09_003,0,0,least important,0.1,-2.3797623
+09_003,0,0,least important,0.2,-3.299389
+09_003,0,0,least important,0.3,-4.6143988
+09_003,0,0,least important,0.5,-8.4013767
+09_005,0,0,least important,0.1,-2.4901679
+09_005,0,0,least important,0.2,-4.3829193
+09_005,0,0,least important,0.3,-5.6561305
+09_005,0,0,least important,0.5,-6.5117998
+09_007,0,0,least important,0.1,-2.5677331
+09_007,0,0,least important,0.2,-3.6230477
+09_007,0,0,least important,0.3,-4.8558381
+09_007,0,0,least important,0.5,-5.7242531
+10_0038,1,1,least important,0.1,-0.54838822
+10_0038,1,1,least important,0.2,-0.76988939
+10_0038,1,1,least important,0.3,-0.89068653
+10_0038,1,1,least important,0.5,0.5708665
+10_004,0,0,least important,0.1,-2.9453796
+10_004,0,0,least important,0.2,-3.6576147
+10_004,0,0,least important,0.3,-3.7842102
+10_004,0,0,least important,0.5,-6.7549638
+10_0042,1,1,least important,0.1,-0.46592607
+10_0042,1,1,least important,0.2,-0.54690114
+10_0042,1,1,least important,0.3,-0.49034503
+10_0042,1,1,least important,0.5,1.1492366
+10_005,0,0,least important,0.1,-2.4689404
+10_005,0,0,least important,0.2,-3.5330449
+10_005,0,0,least important,0.3,-4.6577936
+10_005,0,0,least important,0.5,-6.3073274
+10_008,0,1,least important,0.1,-0.88373951
+10_008,0,1,least important,0.2,-1.1727899
+10_008,0,1,least important,0.3,-0.88870992
+10_008,0,1,least important,0.5,0.26517373
+10_009,0,1,least important,0.1,-0.76095272
+10_009,0,1,least important,0.2,-0.70904308
+10_009,0,1,least important,0.3,-0.87648627
+10_009,0,1,least important,0.5,1.9980117
+10_011,0,0,least important,0.1,-2.0076115
+10_011,0,0,least important,0.2,-3.2844441
+10_011,0,0,least important,0.3,-4.5951311
+10_011,0,0,least important,0.5,-6.3588429
+11_003,0,0,least important,0.1,-1.5197776
+11_003,0,0,least important,0.2,-2.3244527
+11_003,0,0,least important,0.3,-3.0108211
+11_003,0,0,least important,0.5,-4.2882909
+11_004,0,0,least important,0.1,-0.32208055
+11_004,0,0,least important,0.2,-0.74410319
+11_004,0,0,least important,0.3,-0.71853362
+11_004,0,0,least important,0.5,-0.71781002
+11_005,0,0,least important,0.1,-1.2529954
+11_005,0,0,least important,0.2,-1.7310097
+11_005,0,0,least important,0.3,-2.2203789
+11_005,0,0,least important,0.5,-3.8274751
+11_006,0,0,least important,0.1,-1.6814517
+11_006,0,0,least important,0.2,-1.8263778
+11_006,0,0,least important,0.3,-2.5240502
+11_006,0,0,least important,0.5,-2.513357
+12_001,0,0,least important,0.1,-1.7177196
+12_001,0,0,least important,0.2,-2.8562989
+12_001,0,0,least important,0.3,-4.0137801
+12_001,0,0,least important,0.5,-5.6735459
+12_004,0,0,least important,0.1,-1.130717
+12_004,0,0,least important,0.2,-1.9487069
+12_004,0,0,least important,0.3,-1.4474352
+12_004,0,0,least important,0.5,-3.4229219
+12_007,0,0,least important,0.1,-2.5152526
+12_007,0,0,least important,0.2,-3.5354289
+12_007,0,0,least important,0.3,-4.2193284
+12_007,0,0,least important,0.5,-5.3472596
+12_008,0,0,least important,0.1,-2.3748594
+12_008,0,0,least important,0.2,-2.742425
+12_008,0,0,least important,0.3,-3.2131119
+12_008,0,0,least important,0.5,-3.0824881
+12_011,0,0,least important,0.1,-3.0620106
+12_011,0,0,least important,0.2,-2.824538
+12_011,0,0,least important,0.3,-3.2803826
+12_011,0,0,least important,0.5,-5.5685394
+12_012,0,0,least important,0.1,-3.0856693
+12_012,0,0,least important,0.2,-4.1860995
+12_012,0,0,least important,0.3,-4.9713587
+12_012,0,0,least important,0.5,-6.6304501
+12_0142,1,0,least important,0.1,-1.702817
+12_0142,1,0,least important,0.2,-2.2400771
+12_0142,1,0,least important,0.3,-3.4080971
+12_0142,1,0,least important,0.5,-6.7833299
+12_015,0,0,least important,0.1,-2.2572311
+12_015,0,0,least important,0.2,-3.0880744
+12_015,0,0,least important,0.3,-4.1475713
+12_015,0,0,least important,0.5,-5.7421858
+12_0151,1,1,least important,0.1,-0.71323796
+12_0151,1,1,least important,0.2,-0.98005845
+12_0151,1,1,least important,0.3,-0.84729568
+12_0151,1,1,least important,0.5,-0.40789745
+12_0173,1,1,least important,0.1,-2.0674399
+12_0173,1,1,least important,0.2,-2.8965898
+12_0173,1,1,least important,0.3,-2.925331
+12_0173,1,1,least important,0.5,-2.0266617
+12_0174,1,0,least important,0.1,-1.5002765
+12_0174,1,0,least important,0.2,-2.2438943
+12_0174,1,0,least important,0.3,-2.9235384
+12_0174,1,0,least important,0.5,-4.5456393
+13_001,0,0,least important,0.1,-2.4111648
+13_001,0,0,least important,0.2,-3.1778277
+13_001,0,0,least important,0.3,-4.0480033
+13_001,0,0,least important,0.5,-4.1120664
+13_005,0,0,least important,0.1,-1.81935
+13_005,0,0,least important,0.2,-2.3572916
+13_005,0,0,least important,0.3,-2.2750274
+13_005,0,0,least important,0.5,-3.7310354
+13_006,0,0,least important,0.1,-2.0985818
+13_006,0,0,least important,0.2,-1.0543533
+13_006,0,0,least important,0.3,-2.0545731
+13_006,0,0,least important,0.5,-3.3750027

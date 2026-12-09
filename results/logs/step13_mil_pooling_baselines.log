@@ -1,0 +1,66 @@
+device: cpu
+
+---- shanghaitech | input: scene (768 numbers per frame) ----
+   fold 1/13 done in 82s
+   fold 2/13 done in 84s
+   fold 4/13 done in 93s
+   fold 5/13 done in 95s
+   fold 6/13 done in 94s
+   fold 7/13 done in 94s
+   fold 9/13 done in 98s
+   fold 10/13 done in 98s
+   fold 11/13 done in 99s
+   fold 12/13 done in 100s
+   fold 13/13 done in 99s
+   H0 mean+std, linear [paper]    AUC 0.9359 (0.8683-0.9732) | vs paper recipe +0.0000 (+0.0000 to +0.0000) reference    | bal. acc 0.822 | false alarms  8.4% | detections 72.7% | alerts 45 | parameters -
+   H1 mean, linear                AUC 0.9301 (0.8573-0.9718) | vs paper recipe -0.0059 (-0.0288 to +0.0155) inconclusive | bal. acc 0.825 | false alarms 12.3% | detections 77.3% | alerts 53 | parameters -
+   H2 top-k MIL                   AUC 0.9065 (0.8398-0.9675) | vs paper recipe -0.0295 (-0.0738 to +0.0385) inconclusive | bal. acc 0.694 | false alarms 61.3% | detections 100.0% | alerts 139 | parameters 769
+   H3 attention MIL               AUC 0.8735 (0.7804-0.9447) | vs paper recipe -0.0625 (-0.1280 to -0.0064) worse        | bal. acc 0.808 | false alarms 31.6% | detections 93.2% | alerts 90 | parameters 99266
+   H4 temporal transformer        AUC 0.8979 (0.8295-0.9632) | vs paper recipe -0.0380 (-0.0732 to +0.0162) inconclusive | bal. acc 0.812 | false alarms 23.9% | detections 86.4% | alerts 75 | parameters 233089
+
+---- shanghaitech | input: scene + crops (1537 numbers per frame) ----
+   fold 1/13 done in 102s
+   fold 2/13 done in 116s
+   fold 3/13 done in 121s
+   fold 4/13 done in 129s
+   fold 5/13 done in 129s
+   fold 6/13 done in 131s
+   fold 7/13 done in 133s
+   fold 8/13 done in 132s
+   fold 9/13 done in 134s
+   fold 10/13 done in 135s
+   fold 11/13 done in 135s
+   fold 12/13 done in 135s
+   fold 13/13 done in 139s
+   H0 mean+std, linear [paper]    AUC 0.9616 (0.9152-0.9885) | vs paper recipe +0.0000 (+0.0000 to +0.0000) reference    | bal. acc 0.906 | false alarms  5.2% | detections 86.4% | alerts 46 | parameters -
+   H1 mean, linear                AUC 0.9748 (0.9451-0.9969) | vs paper recipe +0.0132 (-0.0057 to +0.0503) retained     | bal. acc 0.893 | false alarms  7.7% | detections 86.4% | alerts 50 | parameters -
+   H2 top-k MIL                   AUC 0.9529 (0.9014-0.9910) | vs paper recipe -0.0087 (-0.0419 to +0.0445) inconclusive | bal. acc 0.681 | false alarms 63.9% | detections 100.0% | alerts 143 | parameters 1538
+   H3 attention MIL               AUC 0.9125 (0.8203-0.9691) | vs paper recipe -0.0491 (-0.1251 to +0.0049) inconclusive | bal. acc 0.861 | false alarms  5.2% | detections 77.3% | alerts 42 | parameters 198467
+   H4 temporal transformer        AUC 0.9497 (0.8773-0.9840) | vs paper recipe -0.0119 (-0.0607 to +0.0143) inconclusive | bal. acc 0.879 | false alarms 17.4% | detections 93.2% | alerts 68 | parameters 331521
+
+---- ucf_crime | input: scene (768 numbers per frame) ----
+   fold 1/5 done in 130s
+   fold 2/5 done in 131s
+   fold 3/5 done in 130s
+   fold 4/5 done in 129s
+   fold 5/5 done in 129s
+   H0 mean+std, linear [paper]    AUC 0.9848 (0.9721-0.9949) | vs paper recipe +0.0000 (+0.0000 to +0.0000) reference    | bal. acc 0.930 | false alarms 11.2% | detections 97.3% | alerts 262 | parameters -
+   H1 mean, linear                AUC 0.9863 (0.9766-0.9942) | vs paper recipe +0.0015 (-0.0045 to +0.0101) retained     | bal. acc 0.920 | false alarms 13.8% | detections 97.7% | alerts 265 | parameters -
+   H2 top-k MIL                   AUC 0.9894 (0.9805-0.9967) | vs paper recipe +0.0046 (-0.0012 to +0.0139) retained     | bal. acc 0.943 | false alarms  3.8% | detections 92.3% | alerts 243 | parameters 769
+   H3 attention MIL               AUC 0.9834 (0.9694-0.9940) | vs paper recipe -0.0014 (-0.0098 to +0.0087) retained     | bal. acc 0.926 | false alarms  2.5% | detections 87.7% | alerts 230 | parameters 99266
+   H4 temporal transformer        AUC 0.9824 (0.9698-0.9929) | vs paper recipe -0.0025 (-0.0131 to +0.0090) inconclusive | bal. acc 0.916 | false alarms 12.5% | detections 95.8% | alerts 259 | parameters 233089
+
+---- ucf_crime | input: scene + crops (1537 numbers per frame) ----
+   fold 1/5 done in 191s
+   fold 2/5 done in 190s
+   fold 3/5 done in 188s
+   fold 4/5 done in 191s
+   fold 5/5 done in 190s
+   H0 mean+std, linear [paper]    AUC 0.9853 (0.9746-0.9942) | vs paper recipe +0.0000 (+0.0000 to +0.0000) reference    | bal. acc 0.937 | false alarms 10.0% | detections 97.3% | alerts 261 | parameters -
+   H1 mean, linear                AUC 0.9794 (0.9631-0.9918) | vs paper recipe -0.0059 (-0.0143 to +0.0007) inconclusive | bal. acc 0.916 | false alarms 13.8% | detections 96.9% | alerts 263 | parameters -
+   H2 top-k MIL                   AUC 0.9807 (0.9638-0.9932) | vs paper recipe -0.0046 (-0.0142 to +0.0037) inconclusive | bal. acc 0.944 | false alarms  5.0% | detections 93.8% | alerts 248 | parameters 1538
+   H3 attention MIL               AUC 0.9623 (0.9311-0.9845) | vs paper recipe -0.0230 (-0.0507 to -0.0044) worse        | bal. acc 0.932 | false alarms  7.5% | detections 93.8% | alerts 250 | parameters 198467
+   H4 temporal transformer        AUC 0.9851 (0.9735-0.9945) | vs paper recipe -0.0002 (-0.0094 to +0.0076) retained     | bal. acc 0.937 | false alarms  8.8% | detections 96.2% | alerts 257 | parameters 331521
+
+Saved CSV files in /kaggle/working/step13
+

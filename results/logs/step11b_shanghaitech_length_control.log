@@ -1,0 +1,56 @@
+Looking for the input files:
+  clip/shanghaitech_step2b.npz: <kaggle-input>/all-backbones/backbones/clip/shanghaitech_step2b.npz
+  shanghaitech_perturbed.npz: <kaggle-input>/3d-b-shortcut/step3d_clip_shortcut/shanghaitech_perturbed.npz
+ShanghaiTech: 199 videos, 44 abnormal, 13 scenes; frame sizes: {(856, 480): 199}
+
+Final model out-of-fold scores (CLIP scene+crops, edit-augmented, leave-one-scene-out) ...
+  final model AUC 0.9600 (0.9170-0.9883)   (the paper reports 0.9600)
+
+================ 1. Per scene: class counts, length, file size, and within-scene AUC ================
+scene  normal  abn.  frames normal (median)  frames abn.  KB normal  KB abn.  AUC final  AUC length*  AUC KB*
+01         41    16                     808          373       32.4     89.0      0.994        0.988    1.000
+02          7     1                     302          337       54.3    102.9      1.000        0.429    1.000
+03          2     4                     414          421       55.0    101.7      0.750        0.375    1.000
+04          9     4                     627          445       54.1    115.0      0.806        0.722    1.000
+05         32     3                     769          649       79.3    127.8      1.000        0.755    1.000
+06         14     2                     725          229       44.9    103.4      1.000        1.000    1.000
+07          3     3                     727          385       86.4    120.2      1.000        0.778    1.000
+08         24     5                     800          337       74.1    140.5      1.000        1.000    1.000
+09          4     0                     676          nan       64.0      nan        nan          nan      nan
+10          5     2                    1227          337       56.6    103.3      1.000        1.000    1.000
+11          4     0                     614          nan       66.5      nan        nan          nan      nan
+12          7     4                     852          313       53.7    100.8      0.929        0.964    1.000
+13          3     0                     458          nan       75.8      nan        nan          nan      nan
+  * AUC length: shorter video = abnormal; AUC KB: larger file = abnormal (so values near 0.5 mean no cue, below 0.5 the opposite direction)
+  pooled within-scene pairwise AUC, final model                  0.985 over 998 same-scene pairs
+  pooled within-scene pairwise AUC, length (shorter = abnormal)  0.946 over 998 same-scene pairs
+  pooled within-scene pairwise AUC, frame file size (KB)         1.000 over 998 same-scene pairs
+
+================ 2. Probes on ShanghaiTech (leave-one-scene-out) ================
+  number of frames                             AUC 0.896 (0.782-0.956)
+  file size of 8 frames (mean KB)              AUC 0.910 (0.825-1.000)
+  frames and file size                         AUC 0.985 (0.970-1.000)
+  frames, file size, first-frame file size     AUC 0.979 (0.958-1.000)
+
+================ 3. Final model against length and file size ================
+  inside the normal class (n=155): Spearman correlation of the model score with log frames -0.14, with file size +0.21
+  inside the abnormal class (n=44): Spearman correlation of the model score with log frames -0.00, with file size +0.14
+  shortest third  frames 193-554     n= 67 (39 abnormal, 28 normal)  AUC 0.897 (0.830-0.983)
+  middle third    frames 568-798     n= 68 (4 abnormal, 64 normal)  too few of one class
+  longest third   frames 801-1852    n= 64 (1 abnormal, 63 normal)  too few of one class
+  length-matched pairs (within a factor 1.28): 924 pairs | pairwise AUC 0.936 (95% CI 0.885-0.981)
+  length-matched pairs (within a factor 1.65): 2000 pairs | pairwise AUC 0.939 (95% CI 0.893-0.981)
+  length-matched pairs (within a factor 1.28, same scene): 115 pairs | pairwise AUC 0.965 (95% CI 0.818-1.000)
+  length-matched pairs (within a factor 1.65, same scene): 254 pairs | pairwise AUC 0.969 (95% CI 0.828-0.999)
+
+================ 4. Final model trained with length-blind weights (classes balanced inside four length bins) ================
+  clips per bin (normal / abnormal) and weight kept: {0: (15, 35), 1: (44, 7), 2: (46, 2), 3: (50, 0)} | clips with weight 0: 50
+  length-blind training: AUC 0.9541 (0.9041-0.9856)  (final model: 0.9600)
+  paired difference (length-blind minus final): -0.0059 (95% CI -0.0245 to +0.0061)
+  length-matched pairs (within a factor 1.28): 924 pairs | pairwise AUC 0.936 (95% CI 0.880-0.978)
+  length-matched pairs (within a factor 1.65): 2000 pairs | pairwise AUC 0.941 (95% CI 0.891-0.980)
+  length-matched pairs (within a factor 1.65, same scene): 254 pairs | pairwise AUC 0.969 (95% CI 0.828-0.999)
+  pooled within-scene pairwise AUC 0.984 over 998 pairs
+
+Saved CSV files in /kaggle/working/step11b
+

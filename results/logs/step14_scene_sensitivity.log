@@ -1,0 +1,104 @@
+Looking for the input files:
+  clip/shanghaitech_step2b.npz: <kaggle-input>/all-backbones/backbones/clip/shanghaitech_step2b.npz
+  shanghaitech_perturbed.npz: <kaggle-input>/3d-b-shortcut/step3d_clip_shortcut/shanghaitech_perturbed.npz
+  step5c_clip_scores.csv: <kaggle-input>/step5c-speed-accuracy-paired/step5c/step5c_clip_scores.csv
+ShanghaiTech: 199 videos, 44 abnormal, 13 scenes
+
+Fitting 13 outer models and 78 pair models (each leaves out one or two scenes) ...
+CHECK: pooled AUC with C = 0.1: 0.9600   (the paper reports 0.9600)
+
+================ A1. Per scene (final model, threshold 0, each scene scored by the model that did not see it) ================
+scene  normal  abn.   TN   FP   FN   TP  false-alarm %  detection %  within-scene AUC  median score N  median score A
+01         41    16   41    0    6   10            0.0         62.5             0.994           -6.80            0.26
+02          7     1    7    0    0    1            0.0        100.0             1.000           -2.30            5.08
+03          2     4    1    1    0    4           50.0        100.0             0.750           -1.06            2.92
+04          9     4    6    3    0    4           33.3        100.0             0.806           -0.98            1.01
+05         32     3   32    0    0    3            0.0        100.0             1.000           -5.83            2.19
+06         14     2   14    0    1    1            0.0         50.0             1.000          -12.43           -1.24
+07          3     3    3    0    0    3            0.0        100.0             1.000           -2.68            2.00
+08         24     5   24    0    0    5            0.0        100.0             1.000           -5.53            1.46
+09          4     0    4    0    0    0            0.0          nan               nan           -4.18             nan
+10          5     2    3    2    0    2           40.0        100.0             1.000           -0.27            4.61
+11          4     0    4    0    0    0            0.0          nan               nan           -6.39             nan
+12          7     4    7    0    2    2            0.0         50.0             0.929           -1.95            0.38
+13          3     0    3    0    0    0            0.0          nan               nan          -14.67             nan
+  total: false alarms 6 of 155 normal (3.9%), missed 9 of 44 abnormal (20.5%), balanced accuracy 0.878
+  scenes with both classes: 10 | unweighted mean of within-scene AUC 0.948 (min 0.750) | pair-weighted 0.985 | pooled over scenes 0.960
+  scenes with only normal videos: ['09', '11', '13']
+
+================ A2. Score scales and a score transformation fitted inside the training folds ================
+  median score of the normal videos of a held-out scene, over the 13 models: min -14.67, median -4.18, max -0.27
+  median score of the abnormal videos: min -1.24, median 1.73, max 5.08
+  pooled AUC, raw scores: 0.9600 | after Platt scaling fitted on inner leave-one-scene-out scores of the training scenes: 0.9573 | paired difference -0.0026 (95% CI -0.0101 to +0.0000)
+  raw, threshold 0                       balanced accuracy 0.878 | false alarms 3.9% | detections 79.5%
+  after the transformation, threshold 0  balanced accuracy 0.908 | false alarms 11.6% | detections 93.2%
+  macro within-scene AUC does not compare scores between models: 0.948 (see A1)
+
+================ A3. Influence of each scene on the pooled AUC ================
+scene left out   videos  abn.   AUC, fixed predictions   AUC, models refitted without it
+01                   57    16                   0.9668                            0.9461
+02                    8     1                   0.9606                            0.9584
+03                    6     4                   0.9618                            0.9538
+04                   13     4                   0.9695                            0.9649
+05                   35     3                   0.9486                            0.9506
+06                   16     2                   0.9588                            0.9532
+07                    6     3                   0.9576                            0.9544
+08                   29     5                   0.9511                            0.9231
+09                    4     0                   0.9592                            0.9559
+10                    7     2                   0.9684                            0.9662
+11                    4     0                   0.9600                            0.9603
+12                   11     4                   0.9623                            0.9598
+13                    3     0                   0.9592                            0.9590
+  fixed predictions: range 0.9486 (05 left out) to 0.9695 (04 left out) | refitted: range 0.9231 to 0.9662 | all-scene value 0.9600
+
+================ A4. Scene bootstrap WITH REFITTING (200 resamples; models are fitted on the sampled scenes and scored on the scenes not sampled) ================
+  valid resamples: 200 (mean number of unsampled scenes: 4.6)
+  final model (scene + crops):  AUC median 0.950 (2.5th-97.5th percentile 0.828-1.000)
+  scene features only:          AUC median 0.938 (0.798-0.995)
+  paired difference (final minus scene only): mean +0.012, median +0.009 (95% interval -0.103 to +0.121) | final higher in 64% of resamples, above the margin of -0.01 in 72%
+
+================ B. Tracker and stride variants: operating point at threshold 0 (ShanghaiTech, scores of Step 5c) ================
+configuration             AUC  bal.acc.  false alarms  detections   FP   FN  alerts  within-scene AUC
+deepsort_s1             0.957     0.838          5.2%       72.7%    8   12      40             0.982
+deepsort_s2             0.956     0.792          5.2%       63.6%    8   16      36             0.989
+deepsort_s4             0.943     0.815          5.2%       68.2%    8   14      38             0.975
+deepsort_s8             0.919     0.740          6.5%       54.5%   10   20      34             0.971
+deepsort-allconf_s1     0.957     0.838          5.2%       72.7%    8   12      40             0.982
+deepsort-allconf_s2     0.956     0.792          5.2%       63.6%    8   16      36             0.989
+deepsort-allconf_s4     0.943     0.812          5.8%       68.2%    9   14      39             0.975
+deepsort-allconf_s8     0.919     0.740          6.5%       54.5%   10   20      34             0.971
+iou_s1                  0.956     0.861          5.2%       77.3%    8   10      42             0.982
+iou_s2                  0.956     0.789          5.8%       63.6%    9   16      37             0.990
+iou_s4                  0.937     0.812          5.8%       68.2%    9   14      39             0.964
+iou_s8                  0.901     0.744          5.8%       54.5%    9   20      33             0.943
+
+  Paired scene resampling (same resamples for all); difference A - B with 95% interval:
+  iou_s1       - deepsort_s1  | AUC -0.001 [-0.007, +0.007] | bal.acc. +0.023 [+0.000, +0.050] | false-alarm rate +0.000 [+0.000, +0.000] | detection rate +0.045 [+0.000, +0.100]
+  iou_s2       - deepsort_s2  | AUC +0.000 [-0.003, +0.006] | bal.acc. -0.003 [-0.014, +0.000] | false-alarm rate +0.006 [+0.000, +0.028] | detection rate +0.000 [+0.000, +0.000]
+  iou_s4       - deepsort_s4  | AUC -0.005 [-0.014, +0.013] | bal.acc. -0.003 [-0.014, +0.000] | false-alarm rate +0.006 [+0.000, +0.027] | detection rate +0.000 [+0.000, +0.000]
+  iou_s8       - deepsort_s8  | AUC -0.018 [-0.043, +0.017] | bal.acc. +0.003 [-0.040, +0.086] | false-alarm rate -0.006 [-0.057, +0.037] | detection rate +0.000 [-0.080, +0.136]
+  deepsort_s2  - deepsort_s1  | AUC -0.001 [-0.009, +0.008] | bal.acc. -0.045 [-0.094, +0.019] | false-alarm rate +0.000 [-0.023, +0.023] | detection rate -0.091 [-0.192, +0.046]
+  deepsort_s4  - deepsort_s1  | AUC -0.014 [-0.044, -0.003] | bal.acc. -0.023 [-0.047, +0.009] | false-alarm rate +0.000 [-0.021, +0.022] | detection rate -0.045 [-0.090, +0.000]
+  deepsort_s8  - deepsort_s1  | AUC -0.038 [-0.090, -0.009] | bal.acc. -0.097 [-0.153, -0.058] | false-alarm rate +0.013 [+0.000, +0.047] | detection rate -0.182 [-0.276, -0.108]
+  iou_s2       - iou_s1       | AUC -0.001 [-0.007, +0.012] | bal.acc. -0.071 [-0.109, -0.011] | false-alarm rate +0.006 [+0.000, +0.027] | detection rate -0.136 [-0.214, +0.000]
+  iou_s4       - iou_s1       | AUC -0.019 [-0.039, -0.007] | bal.acc. -0.049 [-0.081, +0.000] | false-alarm rate +0.006 [-0.016, +0.037] | detection rate -0.091 [-0.152, +0.000]
+  iou_s8       - iou_s1       | AUC -0.055 [-0.106, -0.018] | bal.acc. -0.117 [-0.175, -0.027] | false-alarm rate +0.006 [-0.042, +0.061] | detection rate -0.227 [-0.318, -0.069]
+
+  False alarms and misses per scene, deepsort_s1 against iou_s1:
+  scene  normal  abn.   deepsort_s1 FP/FN     iou_s1 FP/FN
+  01         41    16   0/7                   0/6
+  02          7     1   1/0                   1/0
+  03          2     4   1/0                   1/0
+  04          9     4   3/1                   3/0
+  05         32     3   0/0                   0/0
+  06         14     2   0/2                   0/2
+  07          3     3   0/0                   0/0
+  08         24     5   0/0                   0/0
+  09          4     0   0/0                   0/0
+  10          5     2   3/0                   3/0
+  11          4     0   0/0                   0/0
+  12          7     4   0/2                   0/2
+  13          3     0   0/0                   0/0
+
+Saved CSV files in /kaggle/working/step14
+

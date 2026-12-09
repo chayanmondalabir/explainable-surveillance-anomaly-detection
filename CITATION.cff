@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code or the released tables, please cite the paper."
+title: "Explainable Surveillance Video Anomaly Detection Using Tracked-Object Evidence and Frozen CLIP Features with Leakage-Aware Evaluation"
+type: software
+authors:
+  - family-names: Abir
+    given-names: Chayan Mondal
+    affiliation: "SRM Institute of Science and Technology, Kattankulathur, Tamil Nadu, India"
+  - family-names: Balamurugan
+    given-names: G.
+    affiliation: "SRM Institute of Science and Technology, Kattankulathur, Tamil Nadu, India"
+repository-code: "https://github.com/<GITHUB-USER>/explainable-surveillance-anomaly-detection"
+license: MIT
+keywords:
+  - video anomaly detection
+  - explainable AI
+  - multi-object tracking
+  - CLIP
+  - leakage-aware evaluation
+  - smart surveillance

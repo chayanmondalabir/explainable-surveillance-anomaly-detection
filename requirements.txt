@@ -1,0 +1,13 @@
+# Tested with Python 3.10-3.12. Pin the versions you ran with (pip freeze) when you tag a release.
+numpy
+scipy
+pandas
+scikit-learn
+matplotlib
+Pillow
+opencv-python
+torch
+torchvision
+transformers
+ultralytics
+deep-sort-realtime

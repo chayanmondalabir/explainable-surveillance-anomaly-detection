@@ -1,0 +1,77 @@
+=========== shanghaitech ===========
+clips 199 | anomalous 44 | alerts (score>0) 41  of which true alerts 35, false alerts 6
+alerts by number of confirmed crops: 0 crops 0 | 1 crop 0 | >=2 crops (eligible for the deletion test) 41
+clips (all) by crops: 0 crops 0 | 1 crop 0 | >=2 199
+crops per eligible alert: median 47, mean 44.1, min 18, max 60
+number of crops removed per fraction (k = max(1, ceil(f*M))), mean over eligible alerts, and mean removed share of the crops:
+   f=0.1: k mean 4.80, removed share 0.111, clips where k=1: 0
+   f=0.2: k mean 9.12, removed share 0.208, clips where k=1: 0
+   f=0.3: k mean 13.61, removed share 0.310, clips where k=1: 0
+   f=0.5: k mean 22.32, removed share 0.507, clips where k=1: 0
+explanation coverage among alerts: score split (scene/object/bias) 100% | crop-level and track-level evidence (>=1 crop) 100.0% | deletion test (>=2 crops) 100.0%
+
+by scene:
+group  clips  anomalous  alerts  alerts_0_crops  alerts_1_crop  eligible_alerts  clips_without_crops
+   01     57         16      10               0              0               10                    0
+   02      8          1       1               0              0                1                    0
+   03      6          4       5               0              0                5                    0
+   04     13          4       7               0              0                7                    0
+   05     35          3       3               0              0                3                    0
+   06     16          2       1               0              0                1                    0
+   07      6          3       3               0              0                3                    0
+   08     29          5       5               0              0                5                    0
+   09      4          0       0               0              0                0                    0
+   10      7          2       4               0              0                4                    0
+   11      4          0       0               0              0                0                    0
+   12     11          4       2               0              0                2                    0
+   13      3          0       0               0              0                0                    0
+
+step4b deletion table (alerts): mean drop over the four fractions and flip% at 20%:
+             method  n  mean_drop  flip%@20
+ attribution (ours) 41      3.841    75.610
+           box size 41      0.987    26.829
+detector confidence 41      1.566    36.585
+             random 41      1.323    26.829
+    least important 41     -1.582     0.000
+
+=========== ucf_crime ===========
+clips 340 | anomalous 260 | alerts (score>0) 258  of which true alerts 251, false alerts 7
+alerts by number of confirmed crops: 0 crops 9 | 1 crop 13 | >=2 crops (eligible for the deletion test) 236
+clips (all) by crops: 0 crops 9 | 1 crop 13 | >=2 318
+crops per eligible alert: median 24, mean 28.0, min 2, max 60
+number of crops removed per fraction (k = max(1, ceil(f*M))), mean over eligible alerts, and mean removed share of the crops:
+   f=0.1: k mean 3.21, removed share 0.137, clips where k=1: 43
+   f=0.2: k mean 6.00, removed share 0.230, clips where k=1: 18
+   f=0.3: k mean 8.83, removed share 0.332, clips where k=1: 9
+   f=0.5: k mean 14.22, removed share 0.513, clips where k=1: 7
+explanation coverage among alerts: score split (scene/object/bias) 100% | crop-level and track-level evidence (>=1 crop) 96.5% | deletion test (>=2 crops) 91.5%
+CLIPS WITHOUT ANY CONFIRMED CROP: n=9, anomalous 8, normal 1; correct 8/9 ; recall of anomalous 1.000; specificity 0.000
+   AUC within these clips 1.000
+   for comparison, clips with >=1 crop: n=331, AUC 0.988, balanced accuracy 0.944
+
+by UCF-Crime class folder:
+        group  clips  anomalous  alerts  alerts_0_crops  alerts_1_crop  eligible_alerts  clips_without_crops
+        Abuse     20         20      20               1              0               19                    1
+       Arrest     20         20      18               0              0               18                    0
+        Arson     20         20      20               3              4               13                    3
+      Assault     20         20      19               0              0               19                    0
+     Burglary     20         20      20               0              3               17                    0
+    Explosion     20         20      18               3              3               12                    3
+     Fighting     20         20      20               0              1               19                    0
+       Normal     80          0       7               1              0                6                    1
+RoadAccidents     20         20      20               1              0               19                    1
+      Robbery     20         20      19               0              1               18                    0
+     Shooting     20         20      20               0              0               20                    0
+  Shoplifting     20         20      19               0              0               19                    0
+     Stealing     20         20      20               0              0               20                    0
+    Vandalism     20         20      18               0              1               17                    0
+
+step4b deletion table (alerts): mean drop over the four fractions and flip% at 20%:
+             method   n  mean_drop  flip%@20
+ attribution (ours) 236      0.736     2.119
+           box size 236      0.115     0.424
+detector confidence 236     -0.079     0.000
+             random 236     -0.090     0.000
+    least important 236     -0.863     0.000
+
+saved to /kaggle/working/step6f

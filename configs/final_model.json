@@ -1,0 +1,24 @@
+{
+  "version": "1.0.0",
+  "description": "Final model of the paper: frozen CLIP ViT-B/16, scene + tracked-object crop features, edit-augmented training, linear classifier.",
+  "detector": {"model": "YOLO11n (COCO weights, not fine-tuned)", "confidence_threshold": 0.25, "classes": ["person", "car", "backpack", "handbag", "suitcase"]},
+  "tracker": {"final_model": "DeepSORT", "max_age_frames": 30, "real_time_configuration": "greedy IoU tracker, frame stride 2"},
+  "frames": {"sampled_per_clip": 16, "sampling": "evenly spaced"},
+  "crops": {"max_per_frame": 4, "selection": "largest detections whose IoU with a confirmed track is at least 0.5", "iou_threshold": 0.5, "padding": 0.10},
+  "encoder": {"model": "openai/clip-vit-base-patch16 (CLIPVisionModel)", "output": "768-d pooler_output", "frozen": true, "precision_gpu": "float16"},
+  "clip_feature": {"scene": "mean and standard deviation of the 16 frame embeddings (1536)", "objects": "mean and standard deviation over frames of the per-frame mean crop embedding (1536); zeros when a clip has no crop", "dimension": 3072},
+  "classifier": {"pipeline": "StandardScaler + LogisticRegression(class_weight='balanced', max_iter=3000)", "C_grid": [0.001, 0.01, 0.1], "inner_cv": "GroupKFold(3), groups = clip index (edited copies of a clip stay together)", "inner_scoring": "f1_macro", "alert_rule": "score > 0"},
+  "edit_augmentation": {
+    "training_regime": "R1: original clips plus all edited copies",
+    "black_bars": "black band of 12% of the frame height above and below the frame",
+    "fake_timestamp": "black box over the top 9% of the height and the left 48% of the width, with the white text '2018-06-14 15:32:07'",
+    "border_strip_ucf_only": "cut outer rows and columns whose maximum pixel value is at most 20, unless less than 40% of the frame would remain"
+  },
+  "evaluation": {
+    "shanghaitech": {"clips": 199, "abnormal": 44, "groups": 13, "outer_cv": "GroupKFold(13) = leave-one-scene-out", "scene": "video name before the first underscore"},
+    "ucf_crime": {"clips": 340, "anomalous": 260, "groups": 333, "outer_cv": "StratifiedGroupKFold(5, shuffle=True, random_state=42)", "group_rule": "connected components of cosine similarity > 0.97 between L2-normalised mean ViT-B (ImageNet-21k) frame embeddings"},
+    "bootstrap": {"unit": "scene or duplicate group", "interval": "2.5 and 97.5 percentiles", "seed": 0},
+    "paired_margin_auc": 0.010
+  },
+  "explanation": {"deletion_fractions": [0.1, 0.2, 0.3, 0.5], "random_orderings": 20, "orderings": ["attribution (ours)", "box size", "detector confidence", "random", "least important"]}
+}

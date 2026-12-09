@@ -1,0 +1,295 @@
+annotation: <kaggle-datasets>/anomaly/ShanghaiTech/SHANGHAI/SHANGHAI_Test/SHANGHAI_test.txt | models: <kaggle-input>/xai-4b/step4b/shanghaitech_models.npz
+199 clips (44 anomalous); configurations [('deepsort', 1), ('iou', 2)]; window 16 samples x 8 frames, hop 8 samples
+device: cuda
+Creating new Ultralytics Settings v0.0.8 file ✅ 
+View Ultralytics Settings with 'yolo settings' or at '/root/.config/Ultralytics/settings.json'
+Update Settings with 'yolo settings key=value', i.e. 'yolo settings runs_dir=path/to/dir'. For help see https://docs.ultralytics.com/usage/settings
+Downloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo11n.pt to 'yolo11n.pt': 100% ━━━━━━━━━━━━ 5.4MB 40.4MB/s 0.1s.1s<0.1s
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+config.json: 100%
+ 4.10k/4.10k [00:00<00:00, 368kB/s]
+pytorch_model.bin: reconstructing file: 100%
+  599MB /  599MB, 54.1MB/s  
+pytorch_model.bin: downloading bytes: 
+  429MB, 38.3MB/s  
+Loading weights: 100%
+ 199/199 [00:00<00:00, 7667.76it/s]
+[transformers] CLIPVisionModel LOAD REPORT from: openai/clip-vit-base-patch16
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...11}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+text_projection.weight                                       | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+visual_projection.weight                                     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+/usr/local/lib/python3.13/dist-packages/deep_sort_realtime/embedder/embedder_pytorch.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+model.safetensors: reconstructing file: 100%
+  599MB /  599MB, 54.5MB/s  
+model.safetensors: downloading bytes: 
+  429MB, 38.1MB/s  
+  [1/199] 01_001: 11 windows per configuration, 98 s
+  [2/199] 01_0015: 5 windows per configuration, 154 s
+  [3/199] 01_0025: 8 windows per configuration, 238 s
+  [4/199] 01_0027: 5 windows per configuration, 293 s
+  [5/199] 01_0028: 6 windows per configuration, 349 s
+  [6/199] 01_004: 11 windows per configuration, 455 s
+  [7/199] 01_0051: 4 windows per configuration, 501 s
+  [8/199] 01_0052: 4 windows per configuration, 551 s
+  [9/199] 01_0053: 6 windows per configuration, 619 s
+  [10/199] 01_0055: 4 windows per configuration, 662 s
+  [11/199] 01_0056: 7 windows per configuration, 738 s
+  [12/199] 01_006: 7 windows per configuration, 797 s
+  [13/199] 01_0064: 3 windows per configuration, 838 s
+  [14/199] 01_008: 14 windows per configuration, 969 s
+  [15/199] 01_012: 10 windows per configuration, 1069 s
+  [16/199] 01_0135: 5 windows per configuration, 1118 s
+  [17/199] 01_0136: 7 windows per configuration, 1194 s
+  [18/199] 01_0139: 2 windows per configuration, 1224 s
+  [19/199] 01_0141: 4 windows per configuration, 1258 s
+  [20/199] 01_0162: 2 windows per configuration, 1284 s
+  [21/199] 01_0177: 4 windows per configuration, 1326 s
+  [22/199] 01_018: 12 windows per configuration, 1433 s
+  [23/199] 01_021: 14 windows per configuration, 1568 s
+  [24/199] 01_026: 10 windows per configuration, 1668 s
+  [25/199] 01_027: 13 windows per configuration, 1768 s
+  [26/199] 01_028: 13 windows per configuration, 1873 s
+  [27/199] 01_030: 14 windows per configuration, 1991 s
+  [28/199] 01_032: 17 windows per configuration, 2138 s
+  [29/199] 01_034: 13 windows per configuration, 2251 s
+  [30/199] 01_038: 6 windows per configuration, 2317 s
+  [31/199] 01_039: 14 windows per configuration, 2433 s
+  [32/199] 01_040: 17 windows per configuration, 2581 s
+  [33/199] 01_043: 12 windows per configuration, 2698 s
+  [34/199] 01_045: 8 windows per configuration, 2774 s
+  [35/199] 01_047: 15 windows per configuration, 2906 s
+  [36/199] 01_050: 11 windows per configuration, 3011 s
+  [37/199] 01_052: 14 windows per configuration, 3131 s
+  [38/199] 01_053: 16 windows per configuration, 3276 s
+  [39/199] 01_055: 10 windows per configuration, 3361 s
+  [40/199] 01_056: 14 windows per configuration, 3492 s
+  [41/199] 01_057: 10 windows per configuration, 3596 s
+  [42/199] 01_058: 10 windows per configuration, 3691 s
+  [43/199] 01_059: 10 windows per configuration, 3795 s
+  [44/199] 01_061: 13 windows per configuration, 3912 s
+  [45/199] 01_064: 9 windows per configuration, 4003 s
+  [46/199] 01_065: 8 windows per configuration, 4092 s
+  [47/199] 01_071: 15 windows per configuration, 4219 s
+  [48/199] 01_072: 15 windows per configuration, 4359 s
+  [49/199] 01_074: 15 windows per configuration, 4496 s
+  [50/199] 01_075: 7 windows per configuration, 4574 s
+  [51/199] 01_076: 7 windows per configuration, 4638 s
+  [52/199] 01_077: 10 windows per configuration, 4730 s
+  [53/199] 01_078: 15 windows per configuration, 4858 s
+  [54/199] 01_079: 10 windows per configuration, 4961 s
+  [55/199] 01_080: 11 windows per configuration, 5074 s
+  [56/199] 01_081: 11 windows per configuration, 5176 s
+  [57/199] 01_082: 11 windows per configuration, 5303 s
+  [58/199] 02_001: 13 windows per configuration, 5437 s
+  [59/199] 02_003: 10 windows per configuration, 5545 s
+  [60/199] 02_007: 3 windows per configuration, 5588 s
+  [61/199] 02_008: 3 windows per configuration, 5632 s
+  [62/199] 02_009: 8 windows per configuration, 5727 s
+  [63/199] 02_012: 2 windows per configuration, 5759 s
+  [64/199] 02_015: 2 windows per configuration, 5790 s
+  [65/199] 02_0161: 4 windows per configuration, 5837 s
+  [66/199] 03_002: 5 windows per configuration, 5882 s
+  [67/199] 03_0031: 7 windows per configuration, 5942 s
+  [68/199] 03_0032: 5 windows per configuration, 5991 s
+  [69/199] 03_0033: 4 windows per configuration, 6026 s
+  [70/199] 03_005: 5 windows per configuration, 6078 s
+  [71/199] 03_0059: 5 windows per configuration, 6134 s
+  [72/199] 04_0004: 12 windows per configuration, 6241 s
+  [73/199] 04_0011: 4 windows per configuration, 6283 s
+  [74/199] 04_0012: 4 windows per configuration, 6328 s
+  [75/199] 04_002: 13 windows per configuration, 6466 s
+  [76/199] 04_0046: 7 windows per configuration, 6533 s
+  [77/199] 04_005: 14 windows per configuration, 6650 s
+  [78/199] 04_007: 5 windows per configuration, 6712 s
+  [79/199] 04_008: 25 windows per configuration, 6944 s
+  [80/199] 04_011: 7 windows per configuration, 7018 s
+  [81/199] 04_014: 8 windows per configuration, 7110 s
+  [82/199] 04_016: 4 windows per configuration, 7145 s
+  [83/199] 04_017: 6 windows per configuration, 7201 s
+  [84/199] 04_018: 9 windows per configuration, 7271 s
+  [85/199] 05_0017: 5 windows per configuration, 7327 s
+  [86/199] 05_0019: 9 windows per configuration, 7412 s
+  [87/199] 05_0023: 11 windows per configuration, 7509 s
+  [88/199] 05_004: 8 windows per configuration, 7581 s
+  [89/199] 05_005: 8 windows per configuration, 7660 s
+  [90/199] 05_009: 12 windows per configuration, 7768 s
+  [91/199] 05_010: 18 windows per configuration, 7935 s
+  [92/199] 05_013: 11 windows per configuration, 8044 s
+  [93/199] 05_016: 7 windows per configuration, 8114 s
+  [94/199] 05_018: 11 windows per configuration, 8227 s
+  [95/199] 05_021: 15 windows per configuration, 8369 s
+  [96/199] 05_023: 10 windows per configuration, 8467 s
+  [97/199] 05_025: 10 windows per configuration, 8570 s
+  [98/199] 05_026: 7 windows per configuration, 8635 s
+  [99/199] 05_028: 12 windows per configuration, 8751 s
+  [100/199] 05_030: 7 windows per configuration, 8832 s
+  [101/199] 05_033: 17 windows per configuration, 8995 s
+  [102/199] 05_034: 14 windows per configuration, 9115 s
+  [103/199] 05_038: 6 windows per configuration, 9182 s
+  [104/199] 05_039: 11 windows per configuration, 9283 s
+  [105/199] 05_041: 11 windows per configuration, 9397 s
+  [106/199] 05_043: 11 windows per configuration, 9507 s
+  [107/199] 05_044: 11 windows per configuration, 9598 s
+  [108/199] 05_045: 11 windows per configuration, 9694 s
+  [109/199] 05_048: 10 windows per configuration, 9797 s
+  [110/199] 05_049: 10 windows per configuration, 9896 s
+  [111/199] 05_054: 10 windows per configuration, 10004 s
+  [112/199] 05_056: 10 windows per configuration, 10107 s
+  [113/199] 05_057: 10 windows per configuration, 10213 s
+  [114/199] 05_058: 10 windows per configuration, 10335 s
+  [115/199] 05_060: 15 windows per configuration, 10501 s
+  [116/199] 05_061: 15 windows per configuration, 10664 s
+  [117/199] 05_062: 15 windows per configuration, 10833 s
+  [118/199] 05_064: 6 windows per configuration, 10900 s
+  [119/199] 05_065: 15 windows per configuration, 11034 s
+  [120/199] 06_003: 15 windows per configuration, 11148 s
+  [121/199] 06_006: 10 windows per configuration, 11222 s
+  [122/199] 06_009: 5 windows per configuration, 11278 s
+  [123/199] 06_011: 3 windows per configuration, 11308 s
+  [124/199] 06_0144: 2 windows per configuration, 11335 s
+  [125/199] 06_015: 12 windows per configuration, 11425 s
+  [126/199] 06_0153: 2 windows per configuration, 11451 s
+  [127/199] 06_017: 10 windows per configuration, 11528 s
+  [128/199] 06_018: 10 windows per configuration, 11603 s
+  [129/199] 06_020: 10 windows per configuration, 11683 s
+  [130/199] 06_021: 10 windows per configuration, 11767 s
+  [131/199] 06_022: 10 windows per configuration, 11849 s
+  [132/199] 06_026: 19 windows per configuration, 12019 s
+  [133/199] 06_028: 10 windows per configuration, 12119 s
+  [134/199] 06_029: 10 windows per configuration, 12204 s
+  [135/199] 06_030: 10 windows per configuration, 12283 s
+  [136/199] 07_0006: 5 windows per configuration, 12339 s
+  [137/199] 07_0008: 6 windows per configuration, 12401 s
+  [138/199] 07_002: 11 windows per configuration, 12501 s
+  [139/199] 07_0048: 2 windows per configuration, 12529 s
+  [140/199] 07_005: 10 windows per configuration, 12617 s
+  [141/199] 07_008: 3 windows per configuration, 12654 s
+  [142/199] 08_001: 11 windows per configuration, 12798 s
+  [143/199] 08_002: 19 windows per configuration, 12947 s
+  [144/199] 08_004: 11 windows per configuration, 13041 s
+  [145/199] 08_0058: 4 windows per configuration, 13096 s
+  [146/199] 08_006: 11 windows per configuration, 13199 s
+  [147/199] 08_007: 11 windows per configuration, 13300 s
+  [148/199] 08_0077: 6 windows per configuration, 13371 s
+  [149/199] 08_008: 11 windows per configuration, 13473 s
+  [150/199] 08_0080: 3 windows per configuration, 13512 s
+  [151/199] 08_010: 10 windows per configuration, 13611 s
+  [152/199] 08_011: 10 windows per configuration, 13707 s
+  [153/199] 08_0157: 4 windows per configuration, 13749 s
+  [154/199] 08_0158: 4 windows per configuration, 13804 s
+  [155/199] 08_016: 13 windows per configuration, 13965 s
+  [156/199] 08_021: 19 windows per configuration, 14134 s
+  [157/199] 08_023: 11 windows per configuration, 14269 s
+  [158/199] 08_024: 10 windows per configuration, 14371 s
+  [159/199] 08_025: 10 windows per configuration, 14465 s
+  [160/199] 08_028: 16 windows per configuration, 14608 s
+  [161/199] 08_029: 13 windows per configuration, 14716 s
+  [162/199] 08_030: 13 windows per configuration, 14832 s
+  [163/199] 08_032: 11 windows per configuration, 14929 s
+  [164/199] 08_034: 11 windows per configuration, 15018 s
+  [165/199] 08_037: 16 windows per configuration, 15173 s
+  [166/199] 08_043: 17 windows per configuration, 15325 s
+  [167/199] 08_045: 11 windows per configuration, 15431 s
+  [168/199] 08_046: 11 windows per configuration, 15533 s
+  [169/199] 08_047: 11 windows per configuration, 15634 s
+  [170/199] 08_048: 11 windows per configuration, 15733 s
+  [171/199] 09_002: 12 windows per configuration, 15846 s
+  [172/199] 09_003: 7 windows per configuration, 15919 s
+  [173/199] 09_005: 6 windows per configuration, 15977 s
+  [174/199] 09_007: 23 windows per configuration, 16199 s
+  [175/199] 10_0038: 2 windows per configuration, 16234 s
+  [176/199] 10_004: 27 windows per configuration, 16491 s
+  [177/199] 10_0042: 5 windows per configuration, 16553 s
+  [178/199] 10_005: 28 windows per configuration, 16828 s
+  [179/199] 10_008: 18 windows per configuration, 17006 s
+  [180/199] 10_009: 8 windows per configuration, 17099 s
+  [181/199] 10_011: 11 windows per configuration, 17207 s
+  [182/199] 11_003: 9 windows per configuration, 17292 s
+  [183/199] 11_004: 3 windows per configuration, 17317 s
+  [184/199] 11_005: 16 windows per configuration, 17429 s
+  [185/199] 11_006: 7 windows per configuration, 17493 s
+  [186/199] 12_001: 5 windows per configuration, 17554 s
+  [187/199] 12_004: 15 windows per configuration, 17691 s
+  [188/199] 12_007: 12 windows per configuration, 17799 s
+  [189/199] 12_008: 10 windows per configuration, 17896 s
+  [190/199] 12_011: 24 windows per configuration, 18121 s
+  [191/199] 12_012: 8 windows per configuration, 18202 s
+  [192/199] 12_0142: 8 windows per configuration, 18285 s
+  [193/199] 12_015: 15 windows per configuration, 18417 s
+  [194/199] 12_0151: 3 windows per configuration, 18458 s
+  [195/199] 12_0173: 2 windows per configuration, 18484 s
+  [196/199] 12_0174: 4 windows per configuration, 18522 s
+  [197/199] 13_001: 8 windows per configuration, 18591 s
+  [198/199] 13_005: 5 windows per configuration, 18633 s
+  [199/199] 13_006: 6 windows per configuration, 18687 s
+
+199 clips, 13 scenes; windows: deepsort:1 1943, iou:2 1943
+window length 4.0 s (median); hop 2.1 s; shared part of two adjacent windows 2.1 s
+
+================ Per configuration (value, 95% interval over scenes, denominator) ================
+measure                                                                                                                     deepsort:1                             iou:2
+windows of NORMAL clips with an alert (false-alert rate)                                                  0.211 (0.101-0.506) n=1728        0.209 (0.099-0.504) n=1728  
+windows of ABNORMAL clips with an alert (whole-clip label; includes normal parts)                         0.865 (0.824-0.932) n=215         0.860 (0.820-0.922) n=215   
+normal clips with at least one alert                                                                      0.477 (0.348-0.731) n=155         0.465 (0.335-0.716) n=155   
+abnormal clips with at least one alert                                                                    0.977 (0.955-1.000) n=44          0.977 (0.955-1.000) n=44    
+alerts with at least one confirmed crop in the window                                                     0.902 (0.743-0.982) n=550         0.896 (0.724-0.982) n=546   
+alerts whose top-ranked crop supports the verdict (usable crop-level explanation)                         0.895 (0.732-0.975) n=550         0.890 (0.719-0.975) n=546   
+alerts whose explanation can name a persistent track                                                      0.902 (0.743-0.982) n=550         0.000 (0.000-0.000) n=546   
+adjacent window pairs with the same verdict                                                               0.910 (0.854-0.936) n=1744        0.907 (0.850-0.935) n=1744  
+alert pairs: same top-ranked crop in the shared frames                                                    0.665 (0.621-0.724) n=373         0.675 (0.619-0.740) n=366   
+   chance level of the line above (two random picks)                                                      0.053 (0.042-0.068) n=373         0.054 (0.042-0.069) n=366   
+alert pairs: share of crops of the first window in the shared frames that are also crops of the second      1.000 (1.000-1.001) n=373         1.000 (1.000-1.001) n=366   
+alert pairs: same key track identity                                                                      0.532 (0.439-0.599) n=374                              n/a (0)
+alert pairs: key track of the first window is still present in the second                                 0.976 (0.961-0.989) n=374                              n/a (0)
+alert pairs: Spearman correlation of crop importance over matched crops (mean)                            0.848 (0.827-0.876) n=367         0.846 (0.828-0.875) n=360   
+
+================ Paired difference deepsort:1 minus iou:2 (same scene resamples) ================
+  windows of NORMAL clips with an alert (false-alert rate)                                          +0.002 [-0.002, +0.006]
+  windows of ABNORMAL clips with an alert (whole-clip label; includes normal parts)                 +0.005 [-0.024, +0.036]
+  normal clips with at least one alert                                                              +0.013 [+0.000, +0.035]
+  abnormal clips with at least one alert                                                            +0.000 [+0.000, +0.000]
+  alerts with at least one confirmed crop in the window                                             +0.006 [+0.000, +0.021]
+  alerts whose top-ranked crop supports the verdict (usable crop-level explanation)                 +0.004 [+0.000, +0.014]
+  alerts whose explanation can name a persistent track                                              +0.902 [+0.743, +0.982]
+  adjacent window pairs with the same verdict                                                       +0.003 [-0.001, +0.007]
+  alert pairs: same top-ranked crop in the shared frames                                            -0.010 [-0.040, +0.020]
+     chance level of the line above (two random picks)                                              -0.001 [-0.001, +0.000]
+  alert pairs: share of crops of the first window in the shared frames that are also crops of the second-0.000 [-0.000, +0.000]
+  alert pairs: Spearman correlation of crop importance over matched crops (mean)                    +0.002 [-0.002, +0.005]
+
+================ Agreement of the two configurations on the same window ================
+  windows with the same verdict                               0.993 (0.986-0.997), n=1943
+  windows alerted by both: same top-ranked crop               0.831 (0.745-0.896), n=486
+  correlation of the window scores of the two configurations: 0.993 (1943 windows)
+
+================ Per scene (alerted windows / windows, usable explanations) ================
+  deepsort:1 01:75/85 02:17/17 03:23/25 04:81/84 05:55/55 06:3/31 07:13/13 08:28/37 09:15/15 10:93/93 11:1/7 12:88/88 13:0/0
+  iou:2 01:75/85 02:17/17 03:23/25 04:83/86 05:52/52 06:3/33 07:12/12 08:28/37 09:15/15 10:92/92 11:0/6 12:86/86 13:0/0
+
+Saved /kaggle/working/step15 (step15_windows.csv, clips/*.pkl)

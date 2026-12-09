@@ -1,0 +1,65 @@
+================ ShanghaiTech (leave-one-scene-out) ================
+sanity (should match Step 3e, R1): AUC 0.9600  balAcc 0.8784
+explanation cost: 38 ms per clip (CPU, includes object-, track- and frame-level attributions)
+evidence for the predicted class (mean, logit units): scene +1.24 | tracked objects +1.68 | bias +2.38; objects' share of |evidence| = 58%
+
+DELETION TEST on 199 clips with >=2 crops: mean drop of confidence in the predicted class (logit units) after deleting the top fraction of crops
+  (bigger = the ranking found the crops the model really relies on; 'random' = average of random orders)
+  fraction deleted:              10%      20%      30%      50%     100%      mean(AUC-like)
+  attribution (ours)           1.70     2.26     2.58     2.42     5.58          2.908
+  box size                     0.18     0.21     0.19     0.28     5.58          1.287
+  detector confidence          0.00    -0.14    -0.31    -0.61     5.58          0.906
+  random                      -0.20    -0.38    -0.60    -0.91     5.58          0.699
+  least important             -1.78    -2.54    -3.18    -4.31     5.58         -1.247
+  attribution minus random              : mean-drop difference +2.209 [+2.101, +2.312]
+  attribution minus box size            : mean-drop difference +1.622 [+1.475, +1.780]
+  attribution minus detector confidence : mean-drop difference +2.003 [+1.873, +2.135]
+  prediction flips (%), deleting 20% / 50% of crops:  attribution (ours): 24/26 | box size: 6/10 | detector confidence: 8/14 | random: 6/13 | least important: 0/1
+  NOTE: single-object removal scores are, by construction, a strong ranking for this test; the informative comparisons are vs box-size and detector-confidence rankings.
+
+concentration: in a typical clip the single most influential object accounts for 60% of the positive object evidence (median)
+mean evidence per crop by object class (positive = supports the predicted label):
+  person     n= 7558  mean -0.040
+  backpack   n=   92  mean -0.167
+  car        n=   70  mean -0.118
+  handbag    n=   15  mean -0.085
+  suitcase   n=    3  mean -0.003
+
+example explanation texts:
+  - 01_001 | Normal (score -9.55). Scene context contributes -0.89, tracked objects -4.39. Most influential object: person track #27 (removing it changes the score by +2.91; it supports this verdict; frames 611-764). Most influential frames: [662, 713, 50].
+  - 01_0015 | Normal (score -1.72). Scene context contributes +1.47, tracked objects +1.08. Most influential object: person track #2 (removing it changes the score by +0.33; it supports this verdict; frames 28-403). Most influential frames: [345, 28, 403].
+  - 01_0025 | ANOMALY (score +0.08). Scene context contributes +1.87, tracked objects +2.48. Most influential object: person track #2 (removing it changes the score by -0.81; it supports this verdict; frames 440-600). Most influential frames: [160, 280, 360].
+figures saved
+
+================ UCF-Crime (grouped CV) ================
+sanity (should match Step 3e, R1): AUC 0.9874  balAcc 0.9389
+explanation cost: 29 ms per clip (CPU, includes object-, track- and frame-level attributions)
+evidence for the predicted class (mean, logit units): scene +2.81 | tracked objects +1.18 | bias +2.01; objects' share of |evidence| = 36%
+
+DELETION TEST on 318 clips with >=2 crops: mean drop of confidence in the predicted class (logit units) after deleting the top fraction of crops
+  (bigger = the ranking found the crops the model really relies on; 'random' = average of random orders)
+  fraction deleted:              10%      20%      30%      50%     100%      mean(AUC-like)
+  attribution (ours)           0.51     0.72     0.89     1.04     1.44          0.920
+  box size                     0.10     0.13     0.17     0.24     1.44          0.416
+  detector confidence          0.01     0.02     0.03     0.02     1.44          0.303
+  random                      -0.00    -0.02    -0.01    -0.04     1.44          0.273
+  least important             -0.49    -0.72    -0.88    -1.12     1.44         -0.353
+  attribution minus random              : mean-drop difference +0.647 [+0.617, +0.678]
+  attribution minus box size            : mean-drop difference +0.504 [+0.465, +0.546]
+  attribution minus detector confidence : mean-drop difference +0.617 [+0.580, +0.658]
+  prediction flips (%), deleting 20% / 50% of crops:  attribution (ours): 3/6 | box size: 1/2 | detector confidence: 1/2 | random: 1/1 | least important: 0/0
+  NOTE: single-object removal scores are, by construction, a strong ranking for this test; the informative comparisons are vs box-size and detector-confidence rankings.
+
+concentration: in a typical clip the single most influential object accounts for 60% of the positive object evidence (median)
+mean evidence per crop by object class (positive = supports the predicted label):
+  person     n= 6395  mean +0.001
+  car        n= 3649  mean -0.006
+  suitcase   n=  316  mean -0.017
+  handbag    n=   35  mean -0.058
+  backpack   n=   33  mean -0.010
+
+example explanation texts:
+  - Abuse/Abuse1.mp4 | ANOMALY (score +5.46). Scene context contributes +1.53, tracked objects +0.56. Most influential object: person track #8 (removing it changes the score by -1.33; it supports this verdict; frames 210-245). Most influential frames: [210, 245, 175].
+  - Abuse/Abuse10.mp4 | ANOMALY (score +4.92). Scene context contributes -0.95, tracked objects +1.18. Most influential object: person track #17 (removing it changes the score by -0.21; it supports this verdict; frames 245-307). Most influential frames: [163, 40, 245].
+  - Abuse/Abuse11.mp4 | ANOMALY (score +14.78). Scene context contributes +6.57, tracked objects +3.47. Most influential object: person track #16 (removing it changes the score by -1.07; it supports this verdict; frames 140-300). Most influential frames: [20, 240, 220].
+figures saved
