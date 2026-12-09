@@ -9,7 +9,7 @@ authors:
   - family-names: Balamurugan
     given-names: G.
     affiliation: "SRM Institute of Science and Technology, Kattankulathur, Tamil Nadu, India"
-repository-code: "https://github.com/<GITHUB-USER>/explainable-surveillance-anomaly-detection"
+repository-code: "https://github.com/chayanmondalabir/explainable-surveillance-anomaly-detection"
 license: MIT
 keywords:
   - video anomaly detection
