@@ -1,0 +1,15 @@
+dataset,group,clips,anomalous,alerts,alerts_0_crops,alerts_1_crop,eligible_alerts,clips_without_crops
+ucf_crime,Abuse,20,20,20,1,0,19,1
+ucf_crime,Arrest,20,20,18,0,0,18,0
+ucf_crime,Arson,20,20,20,3,4,13,3
+ucf_crime,Assault,20,20,19,0,0,19,0
+ucf_crime,Burglary,20,20,20,0,3,17,0
+ucf_crime,Explosion,20,20,18,3,3,12,3
+ucf_crime,Fighting,20,20,20,0,1,19,0
+ucf_crime,Normal,80,0,7,1,0,6,1
+ucf_crime,RoadAccidents,20,20,20,1,0,19,1
+ucf_crime,Robbery,20,20,19,0,1,18,0
+ucf_crime,Shooting,20,20,20,0,0,20,0
+ucf_crime,Shoplifting,20,20,19,0,0,19,0
+ucf_crime,Stealing,20,20,20,0,0,20,0
+ucf_crime,Vandalism,20,20,18,0,1,17,0

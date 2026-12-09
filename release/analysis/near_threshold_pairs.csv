@@ -1,0 +1,14 @@
+clip_a,clip_b,cosine_vit,cosine_clip,label_a,label_b,same_folder,merged_at_0.97,both_normal_or_both_anomalous
+Normal/Normal29.mp4,Normal/Normal70.mp4,0.9884742,0.9808368,Normal,Normal,True,True,True
+Normal/Normal24.mp4,Normal/Normal56.mp4,0.9879488,0.9879694,Normal,Normal,True,True,True
+Normal/Normal27.mp4,Normal/Normal69.mp4,0.9822898,0.9840926,Normal,Normal,True,True,True
+Normal/Normal4.mp4,Normal/Normal77.mp4,0.9796903,0.98672736,Normal,Normal,True,True,True
+Normal/Normal6.mp4,Normal/Normal79.mp4,0.9773458,0.9855947,Normal,Normal,True,True,True
+Normal/Normal2.mp4,Normal/Normal75.mp4,0.9707706,0.9830672,Normal,Normal,True,True,True
+Normal/Normal5.mp4,Normal/Normal78.mp4,0.9701009,0.98262197,Normal,Normal,True,True,True
+Normal/Normal25.mp4,Normal/Normal57.mp4,0.9652159,0.982347,Normal,Normal,True,False,True
+Normal/Normal3.mp4,Normal/Normal76.mp4,0.9651003,0.96976006,Normal,Normal,True,False,True
+Normal/Normal1.mp4,Normal/Normal74.mp4,0.95819354,0.96600544,Normal,Normal,True,False,True
+Normal/Normal30.mp4,Normal/Normal71.mp4,0.95657027,0.9821441,Normal,Normal,True,False,True
+Normal/Normal18.mp4,Normal/Normal80.mp4,0.9497739,0.9539187,Normal,Normal,True,False,True
+Normal/Normal23.mp4,Normal/Normal55.mp4,0.9449996,0.95331097,Normal,Normal,True,False,True
