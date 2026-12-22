@@ -1,0 +1,10 @@
+﻿Analysis,Result,Interval or range
+"Pooled AUC, raw scores (Table 4)",0.9600,0.9170–0.9883
+"Pooled AUC, Platt scaling fitted inside the training folds",0.9573,difference −0.0026 (−0.0101 to +0.0000)
+"Threshold 0, raw scores: BA / false alarms / detections",0.878 / 3.9% / 79.5%,n/a
+"Threshold 0, scaled scores: BA / false alarms / detections",0.908 / 11.6% / 93.2%,n/a
+"One scene removed, predictions fixed",0.9486–0.9695,range over 13 scenes
+"One scene removed, models refitted",0.9231–0.9662,range over 13 scenes
+"Bootstrap with refitting, final model (median AUC)",0.950,0.828–1.000 (2.5th–97.5th percentile)
+"Bootstrap with refitting, scene features only (median AUC)",0.938,0.798–0.995
+"Difference, final minus scene only (mean)",+0.012,"−0.103 to +0.121; higher in 64%, above margin in 72%"

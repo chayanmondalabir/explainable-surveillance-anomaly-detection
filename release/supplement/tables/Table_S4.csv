@@ -1,0 +1,12 @@
+﻿Comparison,Δ AUC (95% CI),Verdict
+"IoU − DeepSORT, k=1",−0.0006 (−0.0070 to +0.0065),retained
+"IoU − DeepSORT, k=2",+0.0001 (−0.0026 to +0.0064),retained
+"IoU − DeepSORT, k=4",−0.0051 (−0.0141 to +0.0124),inconclusive
+"IoU − DeepSORT, k=8",−0.0176 (−0.0416 to +0.0170),inconclusive
+"DeepSORT, k=2 − k=1",−0.0013 (−0.0090 to +0.0074),retained
+"DeepSORT, k=4 − k=1",−0.0144 (−0.0429 to −0.0029),worse
+"DeepSORT, k=8 − k=1",−0.0378 (−0.0873 to −0.0086),worse
+"IoU, k=2 − k=1",−0.0006 (−0.0069 to +0.0109),retained
+"IoU, k=4 − k=1",−0.0189 (−0.0379 to −0.0081),worse
+"IoU, k=8 − k=1",−0.0548 (−0.1013 to −0.0176),worse
+IoU k=2 − DeepSORT k=1,−0.0012 (−0.0075 to +0.0109),retained

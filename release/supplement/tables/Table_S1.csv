@@ -1,0 +1,5 @@
+﻿,Changed (%),,AUC,,
+Features,Bars,Time,Clean,Bars,Time
+CLIP scene only,33.7,19.6,0.936,0.844,0.906
+CLIP scene + crops,9.5,9.0,0.960,0.941,0.962
+"CLIP scene + crops, edit before detection",9.0,8.0,0.960,0.929,0.960

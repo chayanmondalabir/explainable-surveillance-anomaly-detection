@@ -1,0 +1,9 @@
+﻿Configuration,AUC,Balanced accuracy,False alarms,Detections,FA / M,Within-scene AUC
+"DeepSORT, stride 1",0.957,0.838,5.2%,72.7%,8 / 12,0.982
+"DeepSORT, stride 2",0.956,0.792,5.2%,63.6%,8 / 16,0.989
+"DeepSORT, stride 4",0.943,0.815,5.2%,68.2%,8 / 14,0.975
+"DeepSORT, stride 8",0.919,0.740,6.5%,54.5%,10 / 20,0.971
+"IoU, stride 1",0.956,0.861,5.2%,77.3%,8 / 10,0.982
+"IoU, stride 2",0.956,0.789,5.8%,63.6%,9 / 16,0.990
+"IoU, stride 4",0.937,0.812,5.8%,68.2%,9 / 14,0.964
+"IoU, stride 8",0.901,0.744,5.8%,54.5%,9 / 20,0.943

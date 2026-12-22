@@ -1,0 +1,7 @@
+﻿,T4,M4,M4
+Stage,DeepSORT,DeepSORT,IoU
+Detection per frame,12.4 (14.6),29.4 (35.4)†,12.1 (13.2)
+Tracking per frame,20.9 (96.3),405.0 (478.5),0.01
+Scene embedding per clip,104.5,451.1,322
+Crop embedding per clip,231.9,1135.7,967
+"RTF, full pipeline",1.38 (1.80),12.93 (14.79),0.50 (0.53)
