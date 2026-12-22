@@ -11,7 +11,7 @@ The tables and figures below were moved out of the paper to keep it short. Numbe
 | Table S1 | Effect of non-content edits on ShanghaiTech (share of changed predictions and AUC); last row: edit applied to the pixels before detection. | `tables/Table_S1.csv` |
 | Table S2 | Grad-CAM compared with the removal-based attribution. | `tables/Table_S2.csv` |
 | Table S3 | Per-stage latency, median (95th percentile) in ms, on 8 normal UCF-Crime clips; IoU column at stride 1. †Slow post-processing in the first run (22.8 ms), 12.1 ms when repeated. | `tables/Table_S3.csv` |
-| Table S4 | Paired AUC differences between the configurations of Table 9 (k: frame stride). | `tables/Table_S4.csv` |
+| Table S4 | Paired AUC differences between the configurations of Table 5 (k: frame stride). | `tables/Table_S4.csv` |
 | Table S5 | Pixel-level masking of one track: fall of the confidence in logits (share of alerts with a changed verdict) and paired difference to a random track (95% CI). | `tables/Table_S5.csv` |
 | Table S6 | Alternative heads on the same frozen CLIP features: AUC (H0) or paired difference to H0 (95% CI) with verdict [r] retained, [i] inconclusive, [w] worse. | `tables/Table_S6.csv` |
 | Table S7 | Final model on ShanghaiTech by scene (threshold 0). n/a: only one class in the scene. | `tables/Table_S7.csv` |
