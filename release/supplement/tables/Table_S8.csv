@@ -1,5 +1,5 @@
 ﻿Analysis,Result,Interval or range
-"Pooled AUC, raw scores (Table 4)",0.9600,0.9170–0.9883
+"Pooled AUC, raw scores (Table 3)",0.9600,0.9170–0.9883
 "Pooled AUC, Platt scaling fitted inside the training folds",0.9573,difference −0.0026 (−0.0101 to +0.0000)
 "Threshold 0, raw scores: BA / false alarms / detections",0.878 / 3.9% / 79.5%,n/a
 "Threshold 0, scaled scores: BA / false alarms / detections",0.908 / 11.6% / 93.2%,n/a
